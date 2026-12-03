@@ -3,46 +3,267 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Devinons</title>
+<title>Devinons · le quiz en famille, dès 4 ans</title>
+<meta name="description" content="Devinons, le quiz qui réunit toute la famille, dès 4 ans : chacun son niveau, des mondes à explorer dans l'Expédition, et des parties à plusieurs sur les téléphones et la télé.">
+<meta name="theme-color" content="#F7F1E3">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Devinons">
+<meta property="og:url" content="https://devinons.fr/">
+<meta property="og:title" content="Devinons · le quiz en famille, dès 4 ans">
+<meta property="og:description" content="Petits et grands jouent ensemble, chacun à son niveau : Tour à tour, On se connaît, l'Expédition et des parties sur la télé.">
+<meta property="og:image" content="https://devinons.fr/img/post-jeu.png">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="Trois écrans de Devinons : une question, le podium de la famille et le mode On se connaît.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gluten:wght@800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
 <style>
-/* Accueil de devinons.fr : choisir entre la télé et le téléphone.
-   Gros boutons, navigables à la télécommande (flèches + OK). */
+/* Accueil de devinons.fr : la vitrine du jeu.
+   En haut, les deux gros boutons (télé et téléphone), navigables à la
+   télécommande (flèches + OK) ; dessous, la présentation du jeu.
+   Mêmes encres que l'appli (lib/core/theme/app_colors.dart) et même fond
+   (lib/core/widgets/fond_papier.dart) : papier crème granuleux, trame riso
+   rose en haut à droite et jaune en bas à gauche.
+   Aucun cookie, aucun traceur, rien d'externe hors polices. */
+:root {
+  --papier: #F7F1E3; --encre: #1D2B4F;
+  --rose: #FF48B0; --bleu: #0078BF; --jaune: #FFE800; --vert: #00A95C;
+  --ombre: 4px 5px 0 rgba(255,72,176,.55);
+  --titre: "Gluten", system-ui, sans-serif;
+  --texte: "Atkinson Hyperlegible", system-ui, sans-serif;
+  /* Grain du papier : un bruit SVG minuscule, répété. */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .11 0 0 0 0 .17 0 0 0 0 .31 .22 0 0 0 -.06'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  color-scheme: light;
+}
 * { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; font-size: clamp(17px, .6vw + 13px, 26px); }
 body {
-  margin: 0; min-height: 100vh; display: grid; place-items: center;
-  background: #F7F1E3; color: #1D2B4F; font: 18px/1.5 "Atkinson Hyperlegible", system-ui, sans-serif;
-  padding: 24px 16px;
+  margin: 0; background: var(--papier) var(--grain); color: var(--encre);
+  font: 1rem/1.5 var(--texte); padding: 20px 16px 32px; overflow-x: hidden;
 }
-main { width: min(100%, 760px); display: grid; gap: 22px; text-align: center; }
-h1 { font: 800 clamp(44px, 9vw, 84px)/1 "Gluten", system-ui, sans-serif; margin: 0; }
-h1 span { background: #FFE800; padding: 0 .2em; border-radius: 10px; box-shadow: 4px 5px 0 rgba(255,72,176,.55); }
-p.sous { margin: 0; font-size: clamp(18px, 2.4vw, 24px); }
-.boutons { display: grid; gap: 16px; }
+main { width: min(100%, 64rem); margin: 0 auto; display: grid; gap: clamp(28px, 4vw, 56px); }
+h1 { font: 800 clamp(48px, 9vw, 104px)/1 var(--titre); margin: 0; }
+h1 span { background: var(--jaune); padding: 0 .2em; border-radius: 10px; box-shadow: var(--ombre); }
+h2 { font: 800 clamp(28px, 3.6vw, 48px)/1.1 var(--titre); margin: 0 0 .5em; text-align: center; }
+h3 { font: 800 1.2em/1.15 var(--titre); margin: 0 0 .3em; }
+p { margin: 0 0 .6em; }
+a { color: var(--encre); }
+a:focus-visible, a:hover { outline: 5px solid var(--bleu); outline-offset: 4px; }
+
+/* Bannière : le fond de l'appli, avec quelques papiers découpés. */
+.banniere {
+  position: relative; overflow: hidden; isolation: isolate; text-align: center;
+  background: var(--papier) var(--grain); border: 3px solid var(--encre); border-radius: 28px;
+  box-shadow: var(--ombre); padding: clamp(34px, 6vw, 72px) 18px clamp(30px, 5vw, 60px);
+}
+.trame { position: absolute; z-index: -1; border-radius: 50%; mix-blend-mode: multiply; pointer-events: none; }
+.trame.rose {
+  width: 380px; height: 380px; top: -110px; right: -140px; opacity: .5;
+  background: radial-gradient(circle, var(--rose) 2.6px, transparent 3.1px) 0 0 / 9px 9px;
+  -webkit-mask-image: radial-gradient(circle, #000 20%, transparent 70%); mask-image: radial-gradient(circle, #000 20%, transparent 70%);
+}
+.trame.jaune {
+  width: 340px; height: 340px; bottom: -130px; left: -150px; opacity: .55;
+  background: radial-gradient(circle, #F2C500 2.4px, transparent 2.9px) 0 0 / 8px 8px;
+  -webkit-mask-image: radial-gradient(circle, #000 20%, transparent 70%); mask-image: radial-gradient(circle, #000 20%, transparent 70%);
+}
+.deco { position: absolute; z-index: -1; filter: drop-shadow(3px 4px 0 rgba(29,43,79,.85)); }
+.deco.bulle { width: clamp(56px, 8vw, 110px); left: 4%; top: 12%; transform: rotate(-10deg); }
+.deco.etoile { width: clamp(40px, 5vw, 70px); right: 7%; bottom: 14%; transform: rotate(12deg); }
+.deco.rond { width: clamp(30px, 3.6vw, 52px); right: 15%; top: 10%; }
+.deco.carre { width: clamp(30px, 3.6vw, 50px); left: 14%; bottom: 12%; transform: rotate(8deg); }
+.banniere .sous { margin: .9em 0 0; font-size: clamp(19px, 2.6vw, 34px); font-weight: 700; }
+.banniere .mots { margin: .4em 0 0; font-size: clamp(16px, 1.8vw, 24px); }
+
+/* Les deux boutons du haut (télécommande). */
+.boutons { display: grid; gap: 16px; width: min(100%, 40rem); margin: 0 auto; text-align: center; }
 a.bouton {
-  display: grid; gap: 4px; text-decoration: none; color: #1D2B4F; background: #fff;
-  border: 3px solid #1D2B4F; border-radius: 20px; padding: 20px 22px;
-  box-shadow: 4px 5px 0 rgba(255,72,176,.55);
-  font: 800 clamp(24px, 3.4vw, 36px)/1.15 "Gluten", system-ui, sans-serif;
+  display: grid; gap: 4px; text-decoration: none; color: var(--encre); background: #fff;
+  border: 3px solid var(--encre); border-radius: 20px; padding: 20px 22px;
+  box-shadow: var(--ombre);
+  font: 800 clamp(24px, 3.4vw, 40px)/1.15 var(--titre);
 }
-a.bouton small { font: 400 clamp(16px, 2vw, 20px)/1.3 "Atkinson Hyperlegible", system-ui, sans-serif; }
-a.bouton.tele { background: #FFE800; }
-a.bouton:focus-visible, a.bouton:hover { outline: 5px solid #0078BF; outline-offset: 4px; }
-footer { font-size: 16px; }
-footer a { color: #1D2B4F; }
+a.bouton small { font: 400 clamp(16px, 2vw, 22px)/1.3 var(--texte); }
+a.bouton.tele { background: var(--jaune); }
+
+/* Cartes en papier découpé. */
+.carte {
+  background: #fff; border: 3px solid var(--encre); border-radius: 18px 8px 20px 10px / 10px 18px 8px 20px;
+  box-shadow: var(--ombre); padding: 1.1em 1.2em;
+}
+.grille { display: grid; gap: 22px; }
+@media (min-width: 760px) { .grille.trois { grid-template-columns: repeat(3, 1fr); } }
+
+.etapes { list-style: none; margin: 0; padding: 0; counter-reset: etape; }
+.etapes > li { position: relative; padding-top: 1.7em; }
+.etapes > li::before {
+  counter-increment: etape; content: counter(etape);
+  position: absolute; top: -.75em; left: .9em; width: 1.9em; height: 1.9em; display: grid; place-items: center;
+  font: 800 1.3em/1 var(--titre); background: var(--jaune); border: 3px solid var(--encre); border-radius: 50%;
+}
+.etapes > li:nth-child(2)::before { background: #9FD9FF; }
+.etapes > li:nth-child(3)::before { background: #9FE5BF; }
+.modes { margin: .3em 0 0; padding-left: 1.1em; }
+.modes li { margin: .15em 0; }
+
+.avec-image { display: grid; gap: 26px; align-items: center; }
+@media (min-width: 760px) { .avec-image { grid-template-columns: 1fr minmax(220px, 34%); } }
+.ecran { width: min(100%, 340px); height: auto; margin: 0 auto; display: block; border-radius: 22px; transform: rotate(1.5deg); filter: drop-shadow(5px 6px 0 rgba(255,72,176,.55)); }
+.note { font-size: .85em; text-align: center; margin: .8em 0 0; }
+
+/* Les 5 niveaux, du plus facile au plus difficile. */
+.niveaux { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+@media (min-width: 900px) { .niveaux { grid-template-columns: repeat(5, 1fr); align-items: end; } }
+.niveaux li { border-top: 14px solid var(--c); }
+@media (min-width: 900px) {
+  .niveaux li:nth-child(2) { margin-bottom: 14px; }
+  .niveaux li:nth-child(3) { margin-bottom: 28px; }
+  .niveaux li:nth-child(4) { margin-bottom: 42px; }
+  .niveaux li:nth-child(5) { margin-bottom: 56px; }
+}
+.niveaux p { margin: 0; font-size: .92em; }
+.chapo { text-align: center; max-width: 46em; margin: 0 auto 1.4em; }
+
+/* Mondes de l'Expédition. */
+.mondes { list-style: none; margin: .6em 0 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12.5em), 1fr)); }
+.mondes li {
+  display: flex; align-items: center; gap: .6em; background: #fff; border: 2px solid var(--encre);
+  border-radius: 12px 6px 12px 6px; padding: .45em .7em; font-weight: 700; line-height: 1.25;
+}
+.mondes li::before { content: ""; flex: none; width: 1.1em; height: 1.1em; border-radius: 4px; background: var(--c); border: 2px solid var(--encre); transform: rotate(-6deg); }
+.mondes li.saison { background: #E6EEF9; }
+
+.plusieurs .carte { text-align: center; }
+.plusieurs .emoji { font-size: 2.2em; line-height: 1; margin: 0 0 .2em; }
+
+.play { text-align: center; background: var(--jaune); }
+a.bouton-play {
+  display: inline-flex; align-items: center; gap: .55em; margin: .4em 0 .6em; text-decoration: none;
+  background: var(--encre); color: #fff; border-radius: 16px; padding: .7em 1.3em;
+  font: 800 clamp(22px, 2.8vw, 36px)/1.1 var(--titre); box-shadow: var(--ombre);
+}
+a.bouton-play svg { width: 1.1em; height: 1.1em; flex: none; }
+
+footer { font-size: 16px; text-align: center; }
+@media (max-width: 520px) {
+  .deco.rond, .deco.carre { display: none; }
+  .deco.bulle { width: 40px; left: 10px; top: 10px; }
+  .deco.etoile { width: 30px; right: 10px; bottom: 8px; }
+  .trame.rose { width: 230px; height: 230px; top: -80px; right: -100px; }
+  .trame.jaune { width: 210px; height: 210px; bottom: -90px; left: -100px; }
+}
 </style>
 </head>
 <body>
 <main>
-  <h1><span>Devinons</span></h1>
-  <p class="sous">Le quiz en famille, dès 4 ans.</p>
+  <header class="banniere">
+    <div class="trame rose" aria-hidden="true"></div>
+    <div class="trame jaune" aria-hidden="true"></div>
+    <svg class="deco bulle" viewBox="0 0 100 90" aria-hidden="true"><path d="M10 6h80a6 6 0 0 1 6 6v46a6 6 0 0 1-6 6H44L24 84l4-20H10a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#0078BF"/><text x="50" y="52" text-anchor="middle" font-family="Gluten, sans-serif" font-weight="800" font-size="46" fill="#fff">?</text></svg>
+    <svg class="deco etoile" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l13 30 32 3-24 21 7 32-28-17-28 17 7-32L5 37l32-3z" fill="#FF48B0"/></svg>
+    <svg class="deco rond" viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="22" fill="#00A95C"/></svg>
+    <svg class="deco carre" viewBox="0 0 50 50" aria-hidden="true"><rect x="4" y="4" width="42" height="42" rx="6" fill="#FFE800"/></svg>
+    <h1><span>Devinons</span></h1>
+    <p class="sous">Le quiz en famille, dès 4 ans.</p>
+    <p class="mots">Petits et grands à la même partie, chacun à son niveau.</p>
+  </header>
+
   <div class="boutons">
     <a class="bouton tele" href="ecran.html" autofocus>📺 Afficher une partie sur la télé
       <small>On joue sur les téléphones, la télé montre les questions et les scores.</small></a>
     <a class="bouton" href="partie.html">📱 Rejoindre une partie
       <small>Sur un téléphone sans Devinons, iPhone compris : rien à installer.</small></a>
   </div>
+
+  <section aria-labelledby="t-comment">
+    <h2 id="t-comment">Comment on joue</h2>
+    <div class="avec-image">
+      <ol class="etapes grille">
+        <li class="carte">
+          <h3>Installez Devinons</h3>
+          <p>Sur un téléphone Android, puis ajoutez les joueurs de la famille : les enfants, les parents, les grands-parents.</p>
+        </li>
+        <li class="carte">
+          <h3>Choisissez comment jouer</h3>
+          <ul class="modes">
+            <li><strong>Tour à tour</strong> : le téléphone circule, chacun répond à son tour.</li>
+            <li><strong>On se connaît</strong> : devinez les réponses secrètes de vos proches.</li>
+            <li><strong>Jouer seul</strong>, le <strong>Défi du jour</strong> et l'<strong>Expédition</strong>.</li>
+          </ul>
+        </li>
+        <li class="carte">
+          <h3>Devinez ensemble</h3>
+          <p>Chacun choisit son niveau à chaque question. À la fin, toute la famille se retrouve sur le podium.</p>
+        </li>
+      </ol>
+      <img class="ecran" src="img/vitrine-question.jpg" width="440" height="704" loading="lazy"
+           alt="Une question de Devinons sur un téléphone : « Quel peintre américain projetait la peinture sur la toile posée au sol ? ». La bonne réponse, Jackson Pollock, est en vert.">
+    </div>
+  </section>
+
+  <section aria-labelledby="t-niveaux">
+    <h2 id="t-niveaux">Cinq niveaux, de 4 ans aux adultes</h2>
+    <p class="chapo">À chaque question, chacun choisit le sien et peut en changer quand il veut. Les petits, les grands et les grands-parents jouent à la même partie.</p>
+    <ol class="niveaux">
+      <li class="carte" style="--c:#00A95C"><h3>Petit curieux</h3><p>Les questions les plus simples. Ici, on ne perd jamais de points.</p></li>
+      <li class="carte" style="--c:#0078BF"><h3>Petit malin</h3><p>Un cran au-dessus, pour ceux qui en savent déjà beaucoup.</p></li>
+      <li class="carte" style="--c:#FFB511"><h3>Esprit vif</h3><p>Des questions qui font réfléchir toute la tablée.</p></li>
+      <li class="carte" style="--c:#FF6C2F"><h3>Champion de la maison</h3><p>Pour ceux qui aiment les questions corsées.</p></li>
+      <li class="carte" style="--c:#914E72"><h3>Légende de la famille</h3><p>Le plus difficile. Qui osera ?</p></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="t-expedition">
+    <h2 id="t-expedition">L'Expédition : des mondes à explorer</h2>
+    <div class="avec-image">
+      <div>
+        <p class="chapo" style="text-align:left;margin:0">Traversez un monde étape par étape : des énigmes, des coffres et un boss à vaincre au sommet de la carte.</p>
+        <ul class="mondes">
+      <li style="--c:#FFC928">Le Désert du Sphinx</li>
+      <li style="--c:#2BB3C0">L'Archipel des Énigmes</li>
+      <li style="--c:#12A150">La Forêt des Murmures</li>
+      <li style="--c:#2E3F94">La Cité des Étoiles</li>
+      <li style="--c:#E6F0FA">La Montagne des Échos</li>
+      <li style="--c:#FF7EC4">Le Volcan des Gourmandises</li>
+      <li style="--c:#9C93C9">Le Château des Fantômes Chatouilleux</li>
+      <li style="--c:#2F7A62">La Bibliothèque des Livres Volants</li>
+      <li style="--c:#C8344B">Le Studio des Films Perdus</li>
+      <li style="--c:#D9A47A">La Jungle du Temple Perdu</li>
+      <li style="--c:#3D2C8D">Les Abysses Lumineuses</li>
+      <li style="--c:#F5862A">Le Jardin des Géants</li>
+      <li style="--c:#A35BD6">Les Mines de Cristal</li>
+      <li style="--c:#A3264F">Le Cirque des Automates</li>
+      <li style="--c:#19A7B8">Le Marais des Brumes</li>
+      <li style="--c:#8CCB6E">La Vallée des Dinos Dormeurs</li>
+      <li style="--c:#5B9BE6">Le Royaume des Nuages</li>
+      <li class="saison" style="--c:#E8323C">En décembre : Le Village des Neiges</li>
+        </ul>
+      </div>
+      <img class="ecran" src="img/vitrine-expedition.jpg" width="440" height="544" loading="lazy"
+           alt="Le Désert du Sphinx dans l'Expédition : le Sphinx, boss du monde, attend devant sa pyramide sous la lune.">
+    </div>
+  </section>
+
+  <section class="plusieurs" aria-labelledby="t-plusieurs">
+    <h2 id="t-plusieurs">À plusieurs, sur les téléphones et la télé</h2>
+    <div class="grille trois">
+      <div class="carte"><p class="emoji" aria-hidden="true">📱</p><h3>On lance la partie</h3><p>Sur un téléphone Android avec Devinons.</p></div>
+      <div class="carte"><p class="emoji" aria-hidden="true">🙋</p><h3>Chacun rejoint</h3><p>Avec l'appli, ou dans le navigateur d'un autre téléphone, iPhone compris : rien à installer.</p></div>
+      <div class="carte"><p class="emoji" aria-hidden="true">📺</p><h3>La télé affiche tout</h3><p>Ouvrez devinons.fr sur la télé et choisissez « Afficher une partie sur la télé » : questions et scores pour tout le salon.</p></div>
+    </div>
+  </section>
+
+  <section class="carte play" aria-labelledby="t-play">
+    <h2 id="t-play">Devinons sur Android</h2>
+    <a class="bouton-play" href="https://play.google.com/store/apps/details?id=com.leduniste.devinons" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="#FFE800"/></svg>
+      Disponible sur Google Play</a>
+    <p>Pas d'Android ? Sur iPhone, rejoignez une partie dans le navigateur.</p>
+  </section>
+
   <footer><a href="confidentialite.html">Politique de confidentialité</a> · <a href="conditions.html">Conditions</a> · <a href="mentions-legales.html">Mentions légales</a> · contactdevinons@gmail.com</footer>
 </main>
 <script>document.querySelector('a.tele').focus();</script>
