@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gluten:wght@800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
 <style>
 /* Accueil de devinons.fr : la vitrine du jeu.
-   En haut, les deux gros boutons (télé et téléphone), navigables à la
+   En haut, le bouton Google Play puis les deux gros boutons (télé et téléphone), navigables à la
    télécommande (flèches + OK) ; dessous, la présentation du jeu.
    Mêmes encres que l'appli (lib/core/theme/app_colors.dart) et même fond
    (lib/core/widgets/fond_papier.dart) : papier crème granuleux, trame riso
@@ -79,6 +79,7 @@ a:focus-visible, a:hover { outline: 5px solid var(--bleu); outline-offset: 4px; 
 .banniere .mots { margin: .4em 0 0; font-size: clamp(16px, 1.8vw, 24px); }
 
 /* Les deux boutons du haut (télécommande). */
+.banniere .boutons { margin-top: .4em; }
 .boutons { display: grid; gap: 16px; width: min(100%, 40rem); margin: 0 auto; text-align: center; }
 a.bouton {
   display: grid; gap: 4px; text-decoration: none; color: var(--encre); background: #fff;
@@ -139,11 +140,10 @@ a.bouton.tele { background: var(--jaune); }
 .plusieurs .carte { text-align: center; }
 .plusieurs .emoji { font-size: 2.2em; line-height: 1; margin: 0 0 .2em; }
 
-.play { text-align: center; background: var(--jaune); }
 a.bouton-play {
-  display: inline-flex; align-items: center; gap: .55em; margin: .4em 0 .6em; text-decoration: none;
-  background: var(--encre); color: #fff; border-radius: 16px; padding: .7em 1.3em;
-  font: 800 clamp(22px, 2.8vw, 36px)/1.1 var(--titre); box-shadow: var(--ombre);
+  display: inline-flex; align-items: center; justify-content: center; gap: .55em; margin: 1.2em 0 1em; text-decoration: none;
+  background: var(--encre); color: #fff; border-radius: 16px; padding: .8em 1.5em;
+  font: 800 clamp(24px, 3.6vw, 46px)/1.1 var(--titre); box-shadow: var(--ombre);
 }
 a.bouton-play svg { width: 1.1em; height: 1.1em; flex: none; }
 
@@ -169,14 +169,16 @@ footer { font-size: 16px; text-align: center; }
     <h1><span>Devinons</span></h1>
     <p class="sous">Le quiz en famille, dès 4 ans.</p>
     <p class="mots">Petits et grands dans la même partie, chacun avec ses questions.</p>
-  </header>
-
+    <a class="bouton-play" href="https://play.google.com/store/apps/details?id=com.leduniste.devinons" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="#FFE800"/></svg>
+      Disponible sur Google Play</a>
   <div class="boutons">
     <a class="bouton tele" href="ecran.html" autofocus>📺 Afficher une partie sur la télé
       <small>On joue sur les téléphones, la télé montre les questions et les scores.</small></a>
     <a class="bouton" href="partie.html">📱 Rejoindre une partie
       <small>Sur un téléphone sans Devinons, iPhone compris : rien à installer.</small></a>
   </div>
+  </header>
 
   <section aria-labelledby="t-comment">
     <h2 id="t-comment">Comment on joue</h2>
@@ -184,7 +186,7 @@ footer { font-size: 16px; text-align: center; }
       <ol class="etapes grille">
         <li class="carte">
           <h3>Installez Devinons</h3>
-          <p>Sur un téléphone Android, puis ajoutez les joueurs de la famille : les enfants, les parents, les grands-parents.</p>
+          <p>Sur un téléphone Android, <a href="https://play.google.com/store/apps/details?id=com.leduniste.devinons" rel="noopener">depuis Google Play</a>, puis ajoutez les joueurs de la famille : les enfants, les parents, les grands-parents.</p>
         </li>
         <li class="carte">
           <h3>Choisissez comment jouer</h3>
@@ -196,7 +198,7 @@ footer { font-size: 16px; text-align: center; }
         </li>
         <li class="carte">
           <h3>Devinez ensemble</h3>
-          <p>Chacun choisit son niveau à chaque question. À la fin, toute la famille se retrouve sur le podium.</p>
+          <p>À la fin, toute la famille se retrouve sur le podium.</p>
         </li>
       </ol>
       <img class="ecran" src="img/vitrine-question.jpg" width="440" height="704" loading="lazy"
@@ -250,18 +252,10 @@ footer { font-size: 16px; text-align: center; }
   <section class="plusieurs" aria-labelledby="t-plusieurs">
     <h2 id="t-plusieurs">À plusieurs, sur les téléphones et la télé</h2>
     <div class="grille trois">
-      <div class="carte"><p class="emoji" aria-hidden="true">📱</p><h3>On lance la partie</h3><p>Sur un téléphone Android avec Devinons.</p></div>
-      <div class="carte"><p class="emoji" aria-hidden="true">🙋</p><h3>Chacun rejoint</h3><p>Avec l'appli, ou dans le navigateur d'un autre téléphone, iPhone compris : rien à installer.</p></div>
-      <div class="carte"><p class="emoji" aria-hidden="true">📺</p><h3>La télé affiche tout</h3><p>Ouvrez devinons.fr sur la télé et choisissez « Afficher une partie sur la télé » : questions et scores pour tout le salon.</p></div>
+      <div class="carte"><p class="emoji" aria-hidden="true">📱</p><h3>On lance la partie</h3><p>Depuis l'appli, on crée la partie.</p></div>
+      <div class="carte"><p class="emoji" aria-hidden="true">🙋</p><h3>Chacun rejoint</h3><p>Avec l'appli, ou dans le navigateur d'un autre téléphone.</p></div>
+      <div class="carte"><p class="emoji" aria-hidden="true">📺</p><h3>La télé affiche tout</h3><p>Questions et scores pour tout le salon.</p></div>
     </div>
-  </section>
-
-  <section class="carte play" aria-labelledby="t-play">
-    <h2 id="t-play">Devinons sur Android</h2>
-    <a class="bouton-play" href="https://play.google.com/store/apps/details?id=com.leduniste.devinons" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="#FFE800"/></svg>
-      Disponible sur Google Play</a>
-    <p>Pas d'Android ? Sur iPhone, rejoignez une partie dans le navigateur.</p>
   </section>
 
   <footer><a href="confidentialite.html">Politique de confidentialité</a> · <a href="conditions.html">Conditions</a> · <a href="mentions-legales.html">Mentions légales</a> · contactdevinons@gmail.com</footer>
