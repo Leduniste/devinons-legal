@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Devinons – Espace réservé</title>
+<style>
+  :root { --papier: #F7F1E3; --encre: #1D2B4F; --rose: #FF48B0; --jaune: #FFE800; --carte: #FFFFFF; }
+  @media (prefers-color-scheme: dark) { :root { --papier: #14192B; --encre: #EDE7D8; --carte: #1E2540; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--papier); color: var(--encre);
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 24px; }
+  form { background: var(--carte); border: 3px solid var(--encre); border-radius: 18px; padding: 28px 24px; width: min(360px, 100%);
+         box-shadow: 6px 6px 0 var(--rose); }
+  h1 { margin: 0 0 6px; font-size: 1.4rem; }
+  p { margin: 0 0 18px; opacity: .8; }
+  input { width: 100%; font: inherit; font-size: 1.2rem; letter-spacing: .12em; text-transform: uppercase; padding: 12px 14px;
+          border: 2px solid var(--encre); border-radius: 12px; background: var(--papier); color: var(--encre); }
+  button { margin-top: 14px; width: 100%; font: inherit; font-weight: 700; font-size: 1.1rem; padding: 12px; border: 2px solid var(--encre);
+           border-radius: 12px; background: var(--jaune); color: #1D2B4F; cursor: pointer; }
+  #message { min-height: 1.4em; margin: 12px 0 0; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<form id="acces" autocomplete="off">
+  <h1>🔒 Espace réservé</h1>
+  <p>Entrez le code d'accès.</p>
+  <input id="code" aria-label="Code d'accès" autofocus spellcheck="false">
+  <button type="submit">Entrer</button>
+  <p id="message" role="status"></p>
+  <p><a href="./">← Retour à Devinons</a></p>
+</form>
+<script>
+// L'adresse de l'espace n'est pas écrite ici : elle est chiffrée, et seul le bon code la déchiffre.
+const COFFRE = {"sel": "TBLM69upDmBOZLPN4mQLIw==", "iv": "egvTvgTAfsQXleQC", "ct": "72StZwFyEFed9GF14DRH5BPk3A4Y3s4gYg1V7Dipvm3RfQ=="};
+const octets = b => Uint8Array.from(atob(b), x => x.charCodeAt(0));
+document.getElementById('acces').addEventListener('submit', async e => {
+  e.preventDefault();
+  const message = document.getElementById('message');
+  const code = document.getElementById('code').value.toUpperCase().replace(/[\s-]/g, '');
+  message.textContent = '…';
+  try {
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(code), 'PBKDF2', false, ['deriveKey']);
+    const cle = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: octets(COFFRE.sel), iterations: 250000, hash: 'SHA-256' },
+      base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    const clair = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: octets(COFFRE.iv) }, cle, octets(COFFRE.ct));
+    location.href = new TextDecoder().decode(clair);
+  } catch {
+    message.textContent = 'Ce code ne fonctionne pas.';
+  }
+});
+</script>
+</body>
+</html>
