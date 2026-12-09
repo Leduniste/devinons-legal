@@ -1,0 +1,1608 @@
+{
+ "_lisezmoi": "Énigmes du Désert du Sphinx (carte des mondes), thème histoire et Égypte ancienne. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première (« bonne »: 0), l'appli mélange. « boss »: true = coup final du boss. Contrôle : test/domain/carte/enigmes_test.dart. Énigmes à faire juger : voir enigmes_douteuses dans le rapport de l'agent AV.",
+ "monde": "desert",
+ "enigmes": [
+  {
+   "id": "desert-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je vis dans le désert.",
+    "J'ai une ou deux bosses sur le dos.",
+    "Je peux marcher longtemps sans boire.",
+    "On monte sur mon dos pour traverser les dunes."
+   ],
+   "propositions": [
+    "Le chameau",
+    "L'éléphant",
+    "Le cheval",
+    "La girafe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis très, très grande et très vieille.",
+    "Je suis faite de gros blocs de pierre.",
+    "J'ai quatre côtés en triangle qui se rejoignent en pointe.",
+    "Les pharaons d'Égypte en ont fait construire."
+   ],
+   "propositions": [
+    "Une pyramide",
+    "Un château fort",
+    "Une tour",
+    "Un igloo"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je vis dans le grand fleuve d'Égypte, le Nil.",
+    "J'ai beaucoup de dents pointues.",
+    "Ma peau est verte et pleine d'écailles.",
+    "Je nage en ne laissant dépasser que mes yeux."
+   ],
+   "propositions": [
+    "Le crocodile",
+    "Le dauphin",
+    "La grenouille",
+    "Le canard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis très, très ancienne.",
+    "On m'a enveloppée dans de longues bandes de tissu.",
+    "On me trouve couchée dans un sarcophage.",
+    "Je viens de l'Égypte ancienne et je fais un peu peur dans les films."
+   ],
+   "propositions": [
+    "Une momie",
+    "Un fantôme",
+    "Un robot",
+    "Un pirate"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Les Égyptiens m'adoraient comme un dieu.",
+    "Je me lève le matin et je me couche le soir.",
+    "Je suis jaune et très chaud.",
+    "Je brille dans le ciel pendant la journée."
+   ],
+   "propositions": [
+    "Le soleil",
+    "La lune",
+    "Un nuage",
+    "Une étoile filante"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "En Égypte ancienne, j'étais un animal sacré.",
+    "J'aime chasser les souris.",
+    "J'ai des moustaches et je ronronne.",
+    "Je fais « miaou »."
+   ],
+   "propositions": [
+    "Le chat",
+    "Le chien",
+    "Le lapin",
+    "La vache"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je pousse dans l'oasis, au milieu du désert.",
+    "Je donne des fruits sucrés : les dattes.",
+    "J'ai un grand tronc tout droit.",
+    "Mes longues feuilles sont tout en haut, comme un plumeau."
+   ],
+   "propositions": [
+    "Le palmier",
+    "Le sapin",
+    "Le pommier",
+    "Le chêne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-b1",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "J'ai un corps de lion.",
+    "J'ai une tête d'homme.",
+    "Je suis couché devant les pyramides.",
+    "Je suis le gardien du désert : c'est moi le boss !"
+   ],
+   "propositions": [
+    "Le Sphinx",
+    "Le dragon",
+    "La licorne",
+    "Le loup-garou"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-b2",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "On dit que je suis le roi des animaux.",
+    "J'ai une grande crinière autour de la tête.",
+    "Je rugis très fort.",
+    "Le Sphinx a le même corps que moi."
+   ],
+   "propositions": [
+    "Le lion",
+    "Le tigre",
+    "L'ours",
+    "Le zèbre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-b3",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "J'étais le roi de l'Égypte.",
+    "Je portais une coiffe rayée bleu et or.",
+    "On m'enterrait avec des trésors.",
+    "On m'appelait le pharaon."
+   ],
+   "propositions": [
+    "Le pharaon",
+    "Le chevalier",
+    "Le cow-boy",
+    "Le pirate"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je traverse l'Égypte du sud au nord.",
+    "Sans moi, il n'y aurait presque que du désert.",
+    "Chaque année, mes crues rendaient la terre fertile.",
+    "Je suis l'un des plus longs fleuves du monde."
+   ],
+   "propositions": [
+    "Le Nil",
+    "La Seine",
+    "L'Amazone",
+    "Le Danube"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Les Égyptiens m'utilisaient pour écrire.",
+    "Je suis fait de petits dessins.",
+    "On me trouve gravé sur les murs des temples.",
+    "Champollion a réussi à me déchiffrer."
+   ],
+   "propositions": [
+    "Les hiéroglyphes",
+    "Les émojis",
+    "Le braille",
+    "Le morse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'étais un pharaon très jeune.",
+    "Je suis devenu roi vers 9 ans.",
+    "Mon tombeau a été découvert en 1922, plein de trésors.",
+    "Mon masque funéraire en or est très célèbre."
+   ],
+   "propositions": [
+    "Toutânkhamon",
+    "Ramsès II",
+    "Cléopâtre",
+    "Jules César"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une plante qui pousse au bord du Nil.",
+    "Les Égyptiens me coupaient en fines lamelles.",
+    "En me pressant, on obtenait une sorte de feuille.",
+    "On écrivait sur moi bien avant l'invention du papier."
+   ],
+   "propositions": [
+    "Le papyrus",
+    "Le bambou",
+    "Le coton",
+    "Le lin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une grande boîte.",
+    "Je suis souvent décoré de peintures et de dorures.",
+    "On me fermait avec un lourd couvercle.",
+    "La momie du pharaon reposait à l'intérieur de moi."
+   ],
+   "propositions": [
+    "Le sarcophage",
+    "Le coffre-fort",
+    "L'armoire",
+    "Le tonneau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un petit animal sacré pour les Égyptiens.",
+    "On me sculptait en pierre pour faire des porte-bonheur.",
+    "Je roule une boule devant moi.",
+    "Je suis un insecte avec une carapace."
+   ],
+   "propositions": [
+    "Le scarabée",
+    "La coccinelle",
+    "L'abeille",
+    "Le papillon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'ai été la dernière reine de l'Égypte ancienne.",
+    "J'ai connu Jules César.",
+    "Je parlais plusieurs langues.",
+    "Mon nom commence par « Cléo »."
+   ],
+   "propositions": [
+    "Cléopâtre",
+    "Néfertiti",
+    "Marie-Antoinette",
+    "Jeanne d'Arc"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-b1",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Nous sommes trois grandes pyramides.",
+    "Le Sphinx monte la garde devant nous.",
+    "Nous sommes tout près du Caire.",
+    "Notre plateau porte le nom de Gizeh."
+   ],
+   "propositions": [
+    "Gizeh",
+    "Louxor",
+    "Abou Simbel",
+    "Karnak"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-b2",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Les Égyptiens faisaient cela pour garder le corps après la mort.",
+    "On retirait certains organes.",
+    "On séchait le corps avec un sel appelé natron.",
+    "On l'enveloppait ensuite de bandelettes."
+   ],
+   "propositions": [
+    "La momification",
+    "La vaccination",
+    "La teinture",
+    "La cuisson"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-b3",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Le matin, je marche à quatre pattes.",
+    "À midi, je marche sur deux jambes.",
+    "Le soir, je marche à trois pattes.",
+    "Le soir, ma troisième « patte » est une canne."
+   ],
+   "propositions": [
+    "L'être humain",
+    "Le chat",
+    "Le cheval",
+    "La tortue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis né en 1790 à Figeac.",
+    "Je connaissais de nombreuses langues anciennes.",
+    "J'ai étudié la pierre de Rosette.",
+    "En 1822, j'ai annoncé avoir déchiffré les hiéroglyphes."
+   ],
+   "propositions": [
+    "Jean-François Champollion",
+    "Howard Carter",
+    "Napoléon Bonaparte",
+    "Auguste Mariette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "J'ai été découverte en 1799, pendant l'expédition de Bonaparte.",
+    "Je suis une stèle de pierre sombre.",
+    "Le même texte y est écrit avec trois écritures.",
+    "Je suis exposée au British Museum, à Londres."
+   ],
+   "propositions": [
+    "La pierre de Rosette",
+    "Le code d'Hammurabi",
+    "L'obélisque de Louxor",
+    "Le zodiaque de Dendérah"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Ma pyramide est la plus grande de Gizeh.",
+    "Elle a longtemps été le plus haut monument construit par l'homme.",
+    "Elle fait partie des Sept Merveilles du monde antique.",
+    "C'est la seule de ces merveilles encore debout."
+   ],
+   "propositions": [
+    "Khéops",
+    "Khéphren",
+    "Mykérinos",
+    "Djéser"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un dieu égyptien.",
+    "Je protégeais les morts et les embaumeurs.",
+    "Je surveillais la pesée du cœur des défunts.",
+    "J'ai une tête de chacal."
+   ],
+   "propositions": [
+    "Anubis",
+    "Horus",
+    "Râ",
+    "Osiris"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis taillé dans un seul bloc de granit.",
+    "Je viens du temple de Louxor.",
+    "J'ai été offert à la France au XIXe siècle.",
+    "Je me dresse place de la Concorde, à Paris."
+   ],
+   "propositions": [
+    "L'obélisque de la Concorde",
+    "L'Arc de triomphe",
+    "La colonne Vendôme",
+    "La pyramide du Louvre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "J'ai régné pendant environ 66 ans.",
+    "J'ai fait construire les temples d'Abou Simbel.",
+    "J'ai combattu les Hittites à la bataille de Qadesh.",
+    "Ma momie est venue à Paris en 1976 pour être soignée."
+   ],
+   "propositions": [
+    "Ramsès II",
+    "Toutânkhamon",
+    "Akhenaton",
+    "Khéops"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis le fils d'Isis et d'Osiris.",
+    "On me représente avec une tête de faucon.",
+    "Mon œil est un symbole de protection.",
+    "Le pharaon était considéré comme mon incarnation sur terre."
+   ],
+   "propositions": [
+    "Horus",
+    "Anubis",
+    "Thot",
+    "Seth"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-b1",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "J'ai été sculpté directement dans la roche du plateau.",
+    "Je mesure environ 73 mètres de long.",
+    "Mon nez a disparu depuis des siècles.",
+    "J'ai un corps de lion et une tête de pharaon."
+   ],
+   "propositions": [
+    "Le grand Sphinx de Gizeh",
+    "Le colosse de Rhodes",
+    "Les colosses de Memnon",
+    "Le lion de Belfort"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-b2",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis un héros de la mythologie grecque.",
+    "Sur la route de Thèbes, un sphinx m'a posé une énigme.",
+    "J'ai répondu : « l'être humain ».",
+    "Mon nom commence par « Œ »."
+   ],
+   "propositions": [
+    "Œdipe",
+    "Ulysse",
+    "Thésée",
+    "Persée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-b3",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis un archéologue anglais.",
+    "J'ai cherché pendant des années dans la Vallée des Rois.",
+    "En 1922, j'ai trouvé un tombeau presque intact.",
+    "C'était celui de Toutânkhamon."
+   ],
+   "propositions": [
+    "Howard Carter",
+    "Jean-François Champollion",
+    "Indiana Jones",
+    "Auguste Mariette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis l'une des rares femmes à avoir régné comme pharaon.",
+    "On me représentait parfois avec une barbe postiche.",
+    "J'ai envoyé une expédition vers le pays de Pount.",
+    "Mon temple funéraire se trouve à Deir el-Bahari."
+   ],
+   "propositions": [
+    "Hatchepsout",
+    "Néfertiti",
+    "Cléopâtre VII",
+    "Néfertari"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'ai régné au XIVe siècle avant notre ère.",
+    "J'ai voulu imposer le culte d'un seul dieu, Aton.",
+    "J'ai fondé une nouvelle capitale, Amarna.",
+    "Néfertiti était mon épouse."
+   ],
+   "propositions": [
+    "Akhenaton",
+    "Ramsès II",
+    "Thoutmôsis III",
+    "Séthi Ier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'étais le vizir du pharaon Djéser.",
+    "On me considère comme l'un des premiers architectes connus.",
+    "J'ai conçu la pyramide à degrés de Saqqarah.",
+    "Les Grecs m'ont plus tard assimilé à leur dieu de la médecine."
+   ],
+   "propositions": [
+    "Imhotep",
+    "Hémiounou",
+    "Sénènmout",
+    "Ptahhotep"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un sel naturel.",
+    "On me récoltait notamment dans le Ouadi Natroun.",
+    "Je servais à dessécher les corps.",
+    "Les embaumeurs en recouvraient le défunt pendant une quarantaine de jours."
+   ],
+   "propositions": [
+    "Le natron",
+    "Le salpêtre",
+    "Le kaolin",
+    "Le bitume"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis située sur la rive ouest du Nil.",
+    "Je fais face à l'ancienne Thèbes, l'actuelle Louxor.",
+    "On y a creusé plus de soixante tombes.",
+    "Les pharaons du Nouvel Empire s'y faisaient enterrer."
+   ],
+   "propositions": [
+    "La Vallée des Rois",
+    "Saqqarah",
+    "Gizeh",
+    "Abydos"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un ovale allongé.",
+    "Un trait me ferme à une extrémité.",
+    "J'entoure le nom des pharaons dans les hiéroglyphes.",
+    "Grâce à moi, Champollion a repéré les noms de Ptolémée et de Cléopâtre."
+   ],
+   "propositions": [
+    "Le cartouche",
+    "Le pschent",
+    "L'ânkh",
+    "Le djed"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Nous sommes deux temples creusés dans la falaise.",
+    "Quatre statues géantes de Ramsès II gardent l'un de nous.",
+    "Dans les années 1960, on nous a découpés et déplacés.",
+    "Sans cela, le lac du haut barrage d'Assouan nous aurait engloutis."
+   ],
+   "propositions": [
+    "Abou Simbel",
+    "Karnak",
+    "Edfou",
+    "Dendérah"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-b1",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je manque au visage le plus célèbre de Gizeh.",
+    "Une légende accuse les soldats de Bonaparte de m'avoir fait tomber.",
+    "Des dessins plus anciens que 1798 montrent pourtant que j'avais déjà disparu.",
+    "Je mesurais sans doute environ un mètre de large."
+   ],
+   "propositions": [
+    "Le nez du Sphinx",
+    "La barbe du Sphinx",
+    "L'uræus du Sphinx",
+    "Les oreilles du Sphinx"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-b2",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Ma pyramide paraît la plus haute de Gizeh, car elle est bâtie sur un terrain plus élevé.",
+    "Près de son sommet, on voit encore un peu de son revêtement.",
+    "J'étais le fils de Khéops.",
+    "Beaucoup d'égyptologues pensent que le Sphinx a mon visage."
+   ],
+   "propositions": [
+    "Khéphren",
+    "Mykérinos",
+    "Khéops",
+    "Snéfrou"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-b3",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un signe hiéroglyphique.",
+    "Je ressemble à une croix surmontée d'une boucle.",
+    "Les dieux me tiennent souvent à la main.",
+    "Je symbolise la vie."
+   ],
+   "propositions": [
+    "L'ânkh",
+    "Le djed",
+    "Le sceptre ouas",
+    "L'œil oudjat"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "On me considère souvent comme le premier pharaon.",
+    "J'aurais unifié la Haute et la Basse-Égypte.",
+    "Une célèbre palette en schiste porte mon nom.",
+    "Je régnais vers 3100 avant notre ère."
+   ],
+   "propositions": [
+    "Narmer",
+    "Djéser",
+    "Snéfrou",
+    "Pépi II"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis l'un des plus anciens traités de paix connus.",
+    "J'ai été conclu vers 1259 avant notre ère.",
+    "Une copie de moi est exposée au siège de l'ONU, à New York.",
+    "J'ai mis fin aux guerres entre Ramsès II et les Hittites."
+   ],
+   "propositions": [
+    "Le traité de Qadesh",
+    "Le traité de Versailles",
+    "Le code d'Hammurabi",
+    "Les accords de Camp David"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'ai été le père de Khéops.",
+    "J'ai fait construire au moins trois pyramides.",
+    "L'une d'elles change d'angle à mi-hauteur : la pyramide rhomboïdale.",
+    "Ma pyramide rouge, à Dahchour, est la première pyramide lisse réussie."
+   ],
+   "propositions": [
+    "Snéfrou",
+    "Djéser",
+    "Khéphren",
+    "Ounas"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'ai été le dernier roi de la Ve dynastie.",
+    "Ma pyramide se trouve à Saqqarah.",
+    "Ses murs intérieurs portent les plus anciens « Textes des pyramides ».",
+    "Ces formules devaient aider le roi à rejoindre les étoiles."
+   ],
+   "propositions": [
+    "Ounas",
+    "Téti",
+    "Djedkarê",
+    "Sahourê"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un recueil de formules.",
+    "On me plaçait dans la tombe, souvent écrit sur papyrus.",
+    "Mon chapitre 125 décrit la pesée du cœur.",
+    "Les Égyptiens m'appelaient le « Livre pour sortir au jour »."
+   ],
+   "propositions": [
+    "Le Livre des morts",
+    "Les Textes des sarcophages",
+    "Le Livre des portes",
+    "Les Textes des pyramides"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un archéologue français du XIXe siècle.",
+    "J'ai découvert le Sérapéum de Saqqarah en 1850.",
+    "J'ai fondé le premier musée des antiquités du Caire.",
+    "J'ai écrit l'histoire qui a inspiré l'opéra Aïda."
+   ],
+   "propositions": [
+    "Auguste Mariette",
+    "Gaston Maspero",
+    "Jean-François Champollion",
+    "Vivant Denon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une déesse égyptienne.",
+    "Je porte une plume d'autruche sur la tête.",
+    "Je représente l'ordre, la vérité et la justice.",
+    "Pendant la pesée, le cœur du défunt est comparé à ma plume."
+   ],
+   "propositions": [
+    "Maât",
+    "Isis",
+    "Hathor",
+    "Bastet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-b1",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis une stèle de granit.",
+    "Je me dresse entre les pattes du Sphinx.",
+    "J'ai été placée par le pharaon Thoutmôsis IV.",
+    "Je raconte qu'il a dégagé le Sphinx du sable après un rêve."
+   ],
+   "propositions": [
+    "La stèle du Songe",
+    "La pierre de Rosette",
+    "La palette de Narmer",
+    "La stèle de Mérenptah"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-b2",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un nom donné au Sphinx sous le Nouvel Empire.",
+    "Je signifie « Horus dans l'horizon ».",
+    "J'associe le Sphinx au soleil levant.",
+    "Les Grecs ont fait d'un nom proche « Harmachis »."
+   ],
+   "propositions": [
+    "Horemakhet",
+    "Horemheb",
+    "Hérihor",
+    "Harsiésis"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-b3",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un monstre ailé de la mythologie grecque, à corps de lion.",
+    "Je gardais la route de Thèbes.",
+    "Je dévorais ceux qui ne résolvaient pas mon énigme.",
+    "Vaincue par Œdipe, je me suis jetée du haut d'un rocher."
+   ],
+   "propositions": [
+    "La Sphinx de Thèbes",
+    "La Chimère",
+    "Méduse",
+    "Le Minotaure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je vis dans le désert.",
+    "J'ai d'énormes oreilles pointues.",
+    "Je suis un petit animal couleur de sable.",
+    "Mes grandes oreilles me gardent au frais."
+   ],
+   "propositions": [
+    "Le fennec",
+    "Le lapin",
+    "L'éléphant",
+    "La souris"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je me cache sous une pierre pendant la journée.",
+    "J'ai huit pattes et deux grosses pinces.",
+    "Ma queue se relève, avec un piquant au bout.",
+    "Attention ! Je pique avec ma queue."
+   ],
+   "propositions": [
+    "Le scorpion",
+    "Le crabe",
+    "L'araignée",
+    "Le homard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un petit coin de verdure.",
+    "Autour de moi, il n'y a que du sable.",
+    "Il y a de l'eau, des palmiers et de l'ombre.",
+    "Les voyageurs du désert s'arrêtent chez moi pour boire."
+   ],
+   "propositions": [
+    "Une oasis",
+    "Une forêt",
+    "Une piscine",
+    "Un jardin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-11",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis tout petit, mais il y en a des millions comme moi.",
+    "Je suis doré et je coule entre tes doigts.",
+    "Je fais les dunes, dans le désert.",
+    "Sur la plage, tu construis des châteaux avec moi."
+   ],
+   "propositions": [
+    "Le sable",
+    "La neige",
+    "La farine",
+    "Le sel"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-12",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis faite de grands morceaux de tissu.",
+    "On me monte avec des piquets et des cordes.",
+    "Des voyageurs du désert dorment dessous, la nuit.",
+    "Je suis une maison en toile, facile à plier."
+   ],
+   "propositions": [
+    "La tente",
+    "Le château",
+    "La cabane en bois",
+    "L'igloo"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-13",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je n'ai pas de pattes.",
+    "Je me déplace en rampant sur le sable chaud.",
+    "Je change de peau quand je grandis.",
+    "Je fais « ssss » et j'ai une langue fourchue."
+   ],
+   "propositions": [
+    "Le serpent",
+    "Le lézard",
+    "Le ver de terre",
+    "La tortue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-b4",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis un grand animal du désert.",
+    "Je porte une seule bosse sur le dos.",
+    "Dans ma bosse, je garde de la graisse pour avoir de l'énergie.",
+    "Mon cousin le chameau a deux bosses, et moi une seule."
+   ],
+   "propositions": [
+    "Le dromadaire",
+    "Le cheval",
+    "L'éléphant",
+    "Le lama"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pc-b5",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je change de forme quand le vent souffle.",
+    "Je suis une grosse colline toute douce.",
+    "Je suis faite de millions de grains tout petits.",
+    "Je suis une colline de sable, dans le désert."
+   ],
+   "propositions": [
+    "Une dune",
+    "Une vague",
+    "Une falaise",
+    "Un volcan"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un dieu de l'Égypte ancienne.",
+    "On me représente avec une tête d'animal du fleuve.",
+    "J'ai une gueule pleine de dents et une peau d'écailles.",
+    "J'ai une tête de crocodile."
+   ],
+   "propositions": [
+    "Sobek",
+    "Anubis",
+    "Horus",
+    "Rê"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une déesse de l'Égypte ancienne.",
+    "On me représente avec un corps de femme.",
+    "J'ai une tête d'animal à moustaches.",
+    "On me représente avec une tête de chat."
+   ],
+   "propositions": [
+    "Bastet",
+    "Sekhmet",
+    "Isis",
+    "Hathor"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un dieu de l'Égypte ancienne.",
+    "Je suis le dieu de l'écriture et du savoir.",
+    "Les scribes pensaient à moi avant d'écrire.",
+    "J'ai une tête d'oiseau au long bec : l'ibis."
+   ],
+   "propositions": [
+    "Thot",
+    "Seth",
+    "Amon",
+    "Osiris"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-11",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je travaille assis par terre, les jambes croisées.",
+    "J'utilise un roseau et de l'encre sur du papyrus.",
+    "Je connais les hiéroglyphes par cœur.",
+    "Je suis celui qui sait lire et écrire dans l'Égypte ancienne."
+   ],
+   "propositions": [
+    "Le scribe",
+    "Le soldat",
+    "Le paysan",
+    "Le boulanger"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-12",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un jeu de l'Égypte ancienne.",
+    "On me joue sur un plateau de trente cases.",
+    "On lance des bâtonnets pour faire avancer ses pions.",
+    "On a retrouvé mon plateau dans la tombe de pharaons."
+   ],
+   "propositions": [
+    "Le senet",
+    "Les échecs",
+    "Le jeu de l'oie",
+    "Les dominos"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-13",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis immense : presque aussi grand que l'Europe.",
+    "Je couvre une grande partie du nord de l'Afrique.",
+    "Je suis le plus grand désert chaud du monde.",
+    "Mon nom, en arabe, veut dire « désert »."
+   ],
+   "propositions": [
+    "Le Sahara",
+    "Le Gobi",
+    "Le Kalahari",
+    "L'Atacama"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-b4",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Nous vivons dans le Sahara depuis très longtemps.",
+    "On nous appelle parfois « les hommes bleus ».",
+    "Nous portons de longs voiles de couleur indigo, qui déteignent un peu sur la peau.",
+    "Notre peuple du désert voyage avec des dromadaires."
+   ],
+   "propositions": [
+    "Les Touaregs",
+    "Les Vikings",
+    "Les Inuits",
+    "Les Gaulois"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-pm-b5",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Nous sommes nombreux à marcher en file, l'un derrière l'autre.",
+    "Nous transportons du sel, des épices et des étoffes.",
+    "Dans le désert, nous allons d'oasis en oasis.",
+    "Nous sommes un groupe de marchands et de dromadaires qui traversent le désert."
+   ],
+   "propositions": [
+    "Une caravane",
+    "Une armée",
+    "Un cirque",
+    "Une classe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une ville fondée il y a plus de 2 300 ans.",
+    "Un conquérant venu de Macédoine m'a donné son nom.",
+    "Mon phare était l'une des Sept Merveilles du monde.",
+    "Je suis un grand port égyptien sur la Méditerranée, avec une célèbre bibliothèque."
+   ],
+   "propositions": [
+    "Alexandrie",
+    "Le Caire",
+    "Assouan",
+    "Louxor"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un immense site de temples.",
+    "Je me trouve près de Louxor, sur les rives du Nil.",
+    "Ma grande salle compte 134 colonnes géantes.",
+    "Mon grand temple était dédié au dieu Amon-Rê."
+   ],
+   "propositions": [
+    "Karnak",
+    "Gizeh",
+    "Abou Simbel",
+    "Saqqarah"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Mon métier se faisait dans un atelier spécial.",
+    "Je travaillais avec du natron et des bandelettes de lin.",
+    "Je préparais les défunts pour leur grand voyage.",
+    "Je suis celui qui fabriquait les momies."
+   ],
+   "propositions": [
+    "L'embaumeur",
+    "Le potier",
+    "Le tailleur de pierre",
+    "Le jardinier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-11",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une région au sud de l'Égypte ancienne.",
+    "Ma terre longe le Nil, vers l'actuel Soudan.",
+    "On me connaît pour mon or, mes archers et mes pyramides plus petites.",
+    "Mon nom viendrait du mot égyptien pour l'or, « nub »."
+   ],
+   "propositions": [
+    "La Nubie",
+    "La Gaule",
+    "La Perse",
+    "La Crète"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-12",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un général grec.",
+    "J'ai servi un grand conquérant, puis j'ai pris l'Égypte en main à sa mort.",
+    "Je deviens roi et je fonde une dynastie de souverains grecs.",
+    "Cléopâtre fait partie de la dynastie que j'ai fondée."
+   ],
+   "propositions": [
+    "Ptolémée Ier",
+    "Ramsès II",
+    "Toutânkhamon",
+    "Alexandre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-13",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un outil des paysans de l'Égypte ancienne.",
+    "Je ressemble à une longue perche posée en équilibre.",
+    "J'ai un seau d'un côté et un poids de l'autre.",
+    "Je sers à puiser l'eau du Nil pour arroser les champs."
+   ],
+   "propositions": [
+    "Le chadouf",
+    "Le moulin",
+    "La charrue",
+    "La brouette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-b4",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis un grand temple construit sur les bords du Nil.",
+    "Une longue allée de sphinx me relie à Karnak.",
+    "Devant moi se dressaient deux obélisques : l'un d'eux se trouve aujourd'hui à Paris.",
+    "Je porte le nom de ma ville, l'ancienne Thèbes."
+   ],
+   "propositions": [
+    "Le temple de Louxor",
+    "Le Parthénon",
+    "Le Colisée",
+    "Stonehenge"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-ev-b5",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "J'arrive chaque année, en été.",
+    "Je recouvre les champs d'eau pendant plusieurs semaines.",
+    "En me retirant, je laisse un limon noir très fertile.",
+    "Chaque année, le Nil déborde de son lit : c'est moi."
+   ],
+   "propositions": [
+    "La crue",
+    "La sécheresse",
+    "La tempête",
+    "Le tremblement de terre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un roi de Babylone.",
+    "J'ai régné il y a près de 3 800 ans.",
+    "J'ai fait graver des lois sur une grande stèle de basalte noir.",
+    "Mon code de lois, l'un des plus anciens connus, est conservé au musée du Louvre."
+   ],
+   "propositions": [
+    "Hammourabi",
+    "Nabuchodonosor",
+    "Ramsès II",
+    "Darius Ier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis l'un des berceaux de la civilisation.",
+    "On y a inventé l'écriture, sur des tablettes d'argile.",
+    "Babylone et Ninive se trouvaient chez moi.",
+    "Mon nom grec signifie « entre les fleuves » : le Tigre et l'Euphrate."
+   ],
+   "propositions": [
+    "La Mésopotamie",
+    "L'Anatolie",
+    "La Phénicie",
+    "La Perse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Autrefois, j'étais une grande ville de commerce et de savoir.",
+    "Les caravanes y échangeaient l'or et le sel, au bord du Sahara.",
+    "J'abrite d'immenses collections de manuscrits anciens.",
+    "Je suis une ville du Mali ; on dit « aller à … » pour partir très loin."
+   ],
+   "propositions": [
+    "Tombouctou",
+    "Dakar",
+    "Niamey",
+    "Ouagadougou"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-11",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un peuple de l'Antiquité.",
+    "Mon royaume se trouvait en Anatolie, dans l'actuelle Turquie.",
+    "Mes chars de guerre ont affronté ceux de l'Égypte.",
+    "Mon roi a signé la paix avec Ramsès II après la bataille de Qadesh."
+   ],
+   "propositions": [
+    "Les Hittites",
+    "Les Romains",
+    "Les Gaulois",
+    "Les Mayas"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-12",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un peuple de marins et de marchands de l'Antiquité.",
+    "Mes grandes villes étaient Tyr et Sidon, sur la côte du Liban actuel.",
+    "J'ai fondé Carthage.",
+    "Mon alphabet est l'ancêtre du nôtre."
+   ],
+   "propositions": [
+    "Les Phéniciens",
+    "Les Vikings",
+    "Les Aztèques",
+    "Les Mongols"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-13",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une écriture ancienne.",
+    "On me gravait sur de l'argile avec un roseau taillé.",
+    "Les Sumériens m'ont inventé il y a plus de 5 000 ans.",
+    "Mes signes ont la forme de petits coins, comme des clous."
+   ],
+   "propositions": [
+    "Le cunéiforme",
+    "Les hiéroglyphes",
+    "L'alphabet grec",
+    "Le braille"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-b4",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis une ville de l'Antiquité, sur les bords de l'Euphrate.",
+    "Je suis célèbre pour mes jardins suspendus.",
+    "Une grande porte bleue, dite d'Ishtar, m'entourait.",
+    "Le roi Nabuchodonosor m'a rendue célèbre et Hammourabi m'a gouvernée avant lui."
+   ],
+   "propositions": [
+    "Babylone",
+    "Athènes",
+    "Carthage",
+    "Memphis"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-cm-b5",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "J'étais une grande cité de l'Antiquité.",
+    "Les Phéniciens m'ont fondée, sur la côte nord de l'Afrique.",
+    "Mon général Hannibal a traversé les Alpes avec des éléphants.",
+    "Je me trouvais près de l'actuelle Tunis."
+   ],
+   "propositions": [
+    "Carthage",
+    "Rome",
+    "Athènes",
+    "Alexandrie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un rouleau de papyrus vieux de plus de 3 500 ans.",
+    "Un scribe nommé Ahmès m'a copié.",
+    "Je contiens des problèmes de mathématiques, avec des fractions.",
+    "Un Écossais m'a acheté à Louxor en 1858 et m'a donné son nom."
+   ],
+   "propositions": [
+    "Le papyrus Rhind",
+    "Le papyrus Ebers",
+    "Le papyrus Westcar",
+    "Le papyrus Harris"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un très long rouleau égyptien, de près de vingt mètres.",
+    "Je date d'environ 1550 avant notre ère.",
+    "Je rassemble des remèdes, des formules et des conseils de soins.",
+    "Un égyptologue allemand m'a acheté à Louxor en 1873 et m'a donné son nom."
+   ],
+   "propositions": [
+    "Le papyrus Ebers",
+    "Le papyrus Rhind",
+    "Le papyrus Westcar",
+    "Le papyrus Harris"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Avant de fouiller, j'étais homme fort dans un cirque.",
+    "Je suis né à Padoue, en Italie, en 1778.",
+    "J'ai déplacé un énorme buste de Ramsès II jusqu'à Londres.",
+    "J'ai dégagé l'entrée d'Abou Simbel et découvert la tombe de Séthi Ier en 1817."
+   ],
+   "propositions": [
+    "Giovanni Belzoni",
+    "Auguste Mariette",
+    "Karl Lepsius",
+    "Napoléon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un égyptologue français né à Paris en 1846.",
+    "J'ai dirigé le Service des antiquités d'Égypte après Mariette.",
+    "J'ai fait ouvrir plusieurs pyramides de Saqqarah, où l'on a lu les Textes des pyramides.",
+    "J'ai fait étudier la cachette de momies royales de Deir el-Bahari."
+   ],
+   "propositions": [
+    "Gaston Maspero",
+    "Pierre Montet",
+    "Jean-François Champollion",
+    "Vivant Denon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-13",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une période de l'histoire de l'Égypte.",
+    "Je commence il y a environ 4 700 ans.",
+    "J'ai vu bâtir les grandes pyramides de Gizeh.",
+    "On m'appelle « l'âge des pyramides »."
+   ],
+   "propositions": [
+    "L'Ancien Empire",
+    "Le Moyen Empire",
+    "Le Nouvel Empire",
+    "La Basse Époque"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-b4",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un peuple venu d'Asie, installé dans le delta du Nil.",
+    "Vers 1650 avant notre ère, mes rois ont gouverné le nord de l'Égypte.",
+    "Mon nom signifie « chefs des pays étrangers ».",
+    "J'ai apporté en Égypte le cheval et le char de guerre."
+   ],
+   "propositions": [
+    "Les Hyksôs",
+    "Les Nubiens",
+    "Les Perses",
+    "Les Libyens"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "desert-lg-b5",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "J'étais un lieu de savoir de l'Antiquité.",
+    "J'ai été fondée sous les premiers Ptolémées.",
+    "On y copiait des rouleaux de papyrus venus de tout le monde connu.",
+    "Une bibliothèque moderne portant mon nom a ouvert en 2002 dans ma ville."
+   ],
+   "propositions": [
+    "La bibliothèque d'Alexandrie",
+    "La bibliothèque de Pergame",
+    "La bibliothèque d'Assurbanipal",
+    "La Bibliothèque du Congrès"
+   ],
+   "bonne": 0
+  }
+ ]
+}

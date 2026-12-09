@@ -1,0 +1,996 @@
+{
+  "_lisezmoi": "Mondes de la carte (campagne solo). Ajouter un monde = ajouter une entrée ici, avec ses « recompenses » thématiques (articles légendaires du Bazar, jamais en vente ; « ou » : coffre d'étape ou coffre du boss ; leur nom, et le titre gagné contre le boss, s'écrivent dans lib/domain/bazar/catalogue.dart seulement, avec leurs formes masculine, féminine et neutre) (la carte elle-même demande un peintre de décor dans lib/features/carte/, comme decor_desert.dart pour le Désert ; un monde « bientot » n'a besoin que de sa « palette », qui colorie son aperçu dans « Vos mondes »), la même entrée dans functions/carte_regles.json, son fichier d'énigmes et ses articles légendaires au Bazar. Coordonnées des étapes dans un plan de 390 de large et « hauteur » de haut, étape 1 en bas, boss en haut. Contrôle : test/domain/carte/mondes_json_test.dart.",
+  "version": 1,
+  "mondes": [
+    {
+      "id": "desert",
+      "masque": { "nom": "Loup d'or du Sphinx", "couleur": "#FFC928", "motif": "nemes", "ornement": "lapis" },
+      "ordre": 1,
+      "nom": "Le Désert du Sphinx",
+      "theme": "Histoire · Égypte ancienne",
+      "enigmes": "assets/carte/enigmes_desert.json",
+      "decor": "desert",
+      "hauteur": 1180,
+      "palette": ["#140C2A", "#4A2D6E", "#D4607A", "#F08A5D", "#E39A5F", "#F7D3A0", "#2BB3A3", "#E8457A"],
+      "boss": {
+        "nom": "Le Sphinx",
+        "coups": 40,
+        "cosmetique": "cadreSphinx",
+        "etoiles": 15
+      },
+      "recompenses": [
+        {"article": "scarabee", "type": "accessoire", "ou": "coffre"},
+        {"article": "nemes", "type": "accessoire", "ou": "boss"},
+        {"article": "cadreSphinx", "type": "cadre", "ou": "boss"},
+        {"article": "decorDesert", "type": "decor", "ou": "boss"},
+        {"article": "titreTombeurSphinx", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "La Porte des Sables", "mode": "course", "objectif": 5, "x": 200, "y": 1090},
+        {"type": "classique", "nom": "Les Dunes chantantes", "mode": "survie", "objectif": 5, "x": 92, "y": 1008},
+        {"type": "enigme", "nom": "L'Énigme de l'Oasis", "x": 268, "y": 930},
+        {"type": "coffre", "nom": "Le Coffre du Marchand", "x": 318, "y": 838},
+        {"type": "classique", "nom": "Le Pont du Canyon", "mode": "course", "objectif": 5, "x": 186, "y": 742},
+        {"type": "classique", "nom": "Les Ruines oubliées", "mode": "survie", "objectif": 8, "x": 76, "y": 658},
+        {"type": "enigme", "nom": "L'Énigme des Étoiles", "x": 236, "y": 574, "revele": true},
+        {"type": "boss", "nom": "Le Sphinx", "x": 195, "y": 480}
+      ]
+    },
+    {
+      "id": "archipel",
+      "masque": { "nom": "Loup des vagues", "couleur": "#2BB3C0", "motif": "vagues", "ornement": "coquillage" },
+      "ordre": 2,
+      "nom": "L'Archipel des Énigmes",
+      "theme": "Mers, îles et explorateurs",
+      "enigmes": "assets/carte/enigmes_archipel.json",
+      "decor": "archipel",
+      "hauteur": 1520,
+      "palette": ["#0B2B3C", "#145C73", "#3FB8C9", "#7FD6E0", "#1E9E8F", "#F2E2B8", "#2BB3A3", "#7C5CFF"],
+      "boss": {
+        "nom": "Le Kraken Kiskoi",
+        "coups": 40,
+        "paliers": 4,
+        "victoire": "Le Kraken Kiskoi se rend en riant !",
+        "cosmetique": "cadreKraken",
+        "etoiles": 15,
+        "mystere": "Un épais brouillard couvre la mer. Quelque chose remue dessous… L'Énigme des Courants le dissipera.",
+        "revelation": "🌫️ Le brouillard se lève sur la mer…",
+        "consigne": "Le Kraken Kiskoi a 4 tentacules : 10 bonnes réponses en font tomber un, plouf ! Une attaque s'arrête à 15 questions ou 4 erreurs."
+      },
+      "recompenses": [
+        {"article": "couronneCoquillages", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreKraken", "type": "cadre", "ou": "boss"},
+        {"article": "decorArchipel", "type": "decor", "ou": "boss"},
+        {"article": "titreDompteurKraken", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "La Plage aux Coquillages", "mode": "course", "objectif": 5, "x": 200, "y": 1430},
+        {"type": "classique", "nom": "Le Récif de corail", "mode": "survie", "objectif": 5, "x": 92, "y": 1348},
+        {"type": "enigme", "nom": "L'Énigme du Phare", "x": 268, "y": 1270},
+        {"type": "classique", "nom": "La Baie de l'Épave", "mode": "course", "objectif": 5, "jeu": "memory", "x": 318, "y": 1178},
+        {"type": "classique", "nom": "Le Pont de Cordes", "mode": "survie", "objectif": 6, "x": 186, "y": 1082},
+        {"type": "coffre", "nom": "Le Coffre du Pirate", "x": 76, "y": 998},
+        {"type": "classique", "nom": "L'Île aux Perroquets", "mode": "course", "objectif": 6, "jeu": "calcul", "x": 200, "y": 913},
+        {"type": "enigme", "nom": "L'Énigme de la Bouteille", "x": 302, "y": 828},
+        {"type": "classique", "nom": "Le Banc des Dauphins", "mode": "survie", "objectif": 7, "x": 190, "y": 744},
+        {"type": "classique", "nom": "La Passe des Mouettes", "mode": "course", "objectif": 6, "jeu": "memory", "x": 86, "y": 659},
+        {"type": "enigme", "nom": "L'Énigme des Courants", "x": 236, "y": 574, "revele": true},
+        {"type": "boss", "nom": "Le Kraken Kiskoi", "x": 195, "y": 480}
+      ]
+    },
+    {
+      "id": "foret",
+      "masque": { "nom": "Loup de feuilles", "couleur": "#12A150", "motif": "nervures", "ornement": "feuilles" },
+      "ordre": 3,
+      "nom": "La Forêt des Murmures",
+      "theme": "Forêt · animaux · contes",
+      "enigmes": "assets/carte/enigmes_foret.json",
+      "decor": "foret",
+      "hauteur": 1520,
+      "palette": ["#0A1626", "#16324A", "#2E5E6E", "#5FA89A", "#1E4A3C", "#2F6B4F", "#9BE36A", "#FFC94D"],
+      "boss": {
+        "nom": "Le Hibou Brouillon",
+        "coups": 40,
+        "cosmetique": "cadreForetMurmures",
+        "etoiles": 15,
+        "pouvoir": "ebouriffer",
+        "mystere": "Deux grands yeux clignent derrière la brume… Hou hou ?",
+        "revelation": "🌫️ La brume se lève entre les arbres…",
+        "consigne": "40 coups : une bonne réponse, un coup. Il ébouriffe parfois les mots : à toi de les démêler !"
+      },
+      "recompenses": [
+        {"article": "lanterneLucioles", "type": "accessoire", "ou": "coffre"},
+        {"article": "aigrettesHibou", "type": "accessoire", "ou": "boss"},
+        {"article": "cadreForetMurmures", "type": "cadre", "ou": "boss"},
+        {"article": "decorForetMurmures", "type": "decor", "ou": "boss"},
+        {"article": "titreDemeleurHibou", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "La Lisière des Lucioles", "mode": "course", "objectif": 5, "x": 188, "y": 1432},
+        {"type": "classique", "nom": "Le Sentier des Fougères", "mode": "survie", "objectif": 6, "x": 86, "y": 1350},
+        {"type": "enigme", "nom": "L'Énigme du Vieux Chêne", "x": 262, "y": 1268},
+        {"type": "classique", "nom": "Le Terrier des Lapins", "mode": "course", "objectif": 6, "x": 314, "y": 1176},
+        {"type": "classique", "nom": "Le Pont des Racines", "mode": "survie", "objectif": 7, "x": 196, "y": 1084},
+        {"type": "coffre", "nom": "Le Coffre de l'Écureuil", "x": 82, "y": 1000},
+        {"type": "classique", "nom": "La Clairière des Champignons", "mode": "course", "objectif": 6, "x": 200, "y": 915},
+        {"type": "enigme", "nom": "L'Énigme des Lucioles", "x": 300, "y": 830},
+        {"type": "classique", "nom": "Le Bosquet des Murmures", "mode": "survie", "objectif": 8, "x": 186, "y": 745},
+        {"type": "classique", "nom": "Le Sous-bois des Hérissons", "mode": "course", "objectif": 7, "x": 90, "y": 660},
+        {"type": "enigme", "nom": "L'Énigme de la Lune", "x": 232, "y": 574, "revele": true},
+        {"type": "boss", "nom": "Le Hibou Brouillon", "x": 195, "y": 480}
+      ]
+    },
+    {
+      "id": "cite",
+      "masque": { "nom": "Loup de la nuit étoilée", "couleur": "#2E3F94", "motif": "etoiles", "ornement": "lune" },
+      "ordre": 4,
+      "nom": "La Cité des Étoiles",
+      "theme": "Ciel, étoiles et inventions",
+      "enigmes": "assets/carte/enigmes_cite.json",
+      "decor": "cite",
+      "hauteur": 1520,
+      "palette": ["#0D1030", "#232A66", "#4B4FA8", "#7C83E0", "#3B3F8C", "#C9CCF2", "#FFD98A", "#FF5C8A"],
+      "boss": {
+        "nom": "La Comète Pétille",
+        "coups": 40,
+        "paliers": 4,
+        "emojiPalier": "☄️",
+        "chutePalier": "Pfiou ! Une traînée de la Comète s'envole en étoiles",
+        "chutePaliers": "Pfiou ! {n} traînées de la Comète s'envolent en étoiles",
+        "debout": "encore brillantes",
+        "victoire": "La Comète Pétille éclate de rire !",
+        "cosmetique": "cadreConstellation",
+        "etoiles": 15,
+        "pouvoir": "eteindre",
+        "mystere": "Une lueur file derrière la brume étoilée… et on entend un petit rire. L'Énigme des Constellations la dissipera.",
+        "revelation": "✨ La brume étoilée se lève sur la Cité…",
+        "consigne": "La Comète Pétille a 4 traînées d'étoiles : 10 bonnes réponses en font envoler une. Elle éteint parfois la question, puis une réponse, qui se rallume toute seule. Une attaque s'arrête à 15 questions ou 4 erreurs."
+      },
+      "recompenses": [
+        {"article": "lunettesAstronome", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreConstellation", "type": "cadre", "ou": "boss"},
+        {"article": "decorCiteEtoiles", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiComete", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "La Porte du Crépuscule", "mode": "course", "objectif": 5, "x": 196, "y": 1432},
+        {"type": "classique", "nom": "Les Toits de cuivre", "mode": "survie", "objectif": 6, "x": 88, "y": 1350},
+        {"type": "enigme", "nom": "L'Énigme de la Lunette", "x": 264, "y": 1268},
+        {"type": "classique", "nom": "La Passerelle des Lanternes", "mode": "course", "objectif": 6, "x": 312, "y": 1176},
+        {"type": "classique", "nom": "L'Îlot des Girouettes", "mode": "survie", "objectif": 7, "x": 194, "y": 1084},
+        {"type": "coffre", "nom": "Le Coffre de l'Astronome", "x": 84, "y": 1000},
+        {"type": "classique", "nom": "Le Pont des Comètes", "mode": "course", "objectif": 7, "x": 198, "y": 915},
+        {"type": "enigme", "nom": "L'Énigme de l'Observatoire", "x": 302, "y": 830},
+        {"type": "classique", "nom": "Le Belvédère des Nuages", "mode": "survie", "objectif": 8, "x": 188, "y": 745},
+        {"type": "classique", "nom": "Le Quai des Étoiles filantes", "mode": "course", "objectif": 7, "x": 88, "y": 660},
+        {"type": "enigme", "nom": "L'Énigme des Constellations", "x": 234, "y": 574, "revele": true},
+        {"type": "boss", "nom": "La Comète Pétille", "x": 195, "y": 480}
+      ]
+    },
+    {
+      "id": "montagne",
+      "masque": { "nom": "Loup des sommets", "couleur": "#E6F0FA", "motif": "givre", "ornement": "sommet" },
+      "ordre": 5,
+      "nom": "La Montagne des Échos",
+      "theme": "Montagne, neige et échos",
+      "enigmes": "assets/carte/enigmes_montagne.json",
+      "decor": "montagne",
+      "hauteur": 1520,
+      "palette": ["#2F5D8A", "#6FA3D2", "#BFE0F5", "#F4F9FF", "#8A5A3C", "#3E7A5C", "#FFD36B", "#E8566C"],
+      "boss": {
+        "nom": "Bouboule le Yéti",
+        "coups": 40,
+        "paliers": 4,
+        "emojiPalier": "❄️",
+        "chutePalier": "Pof ! Bouboule lâche une boule de neige",
+        "chutePaliers": "Pof ! Bouboule lâche {n} boules de neige",
+        "debout": "encore dans ses bras",
+        "victoire": "Bouboule sort de derrière son rocher !",
+        "cosmetique": "cadreGivre",
+        "etoiles": 15,
+        "pouvoir": "echo",
+        "mystere": "Quelque chose de gros et tout doux se cache dans la brume de neige… et on entend un petit « ohé ». L'Énigme de l'Écho la dissipera.",
+        "revelation": "❄️ La brume de neige se lève sur la Montagne…",
+        "consigne": "Bouboule tient 4 boules de neige : 10 bonnes réponses lui en font lâcher une. Timide, il pose parfois la question en écho, mot par mot : le chrono attend la question entière. Puis une réponse reste un moment toute pâle dans l'écho. Une attaque s'arrête à 15 questions ou 4 erreurs."
+      },
+      "recompenses": [
+        {"article": "bonnetPompon", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreGivre", "type": "cadre", "ou": "boss"},
+        {"article": "decorMontagneEchos", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiYeti", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "Le Chalet du Berger", "mode": "course", "objectif": 5, "x": 196, "y": 1432},
+        {"type": "classique", "nom": "Le Pré des Marmottes", "mode": "survie", "objectif": 6, "x": 90, "y": 1350},
+        {"type": "enigme", "nom": "L'Énigme du Lac gelé", "x": 258, "y": 1268},
+        {"type": "classique", "nom": "La Gare du Téléphérique", "mode": "course", "objectif": 6, "x": 300, "y": 1176},
+        {"type": "classique", "nom": "Le Pont suspendu", "mode": "survie", "objectif": 7, "x": 190, "y": 1086},
+        {"type": "coffre", "nom": "Le Coffre du Guide", "x": 86, "y": 996},
+        {"type": "classique", "nom": "La Cascade gelée", "mode": "course", "objectif": 7, "x": 196, "y": 912},
+        {"type": "enigme", "nom": "L'Énigme du Refuge", "x": 296, "y": 830},
+        {"type": "classique", "nom": "Le Col des Fanions", "mode": "survie", "objectif": 8, "x": 188, "y": 745},
+        {"type": "classique", "nom": "Le Sentier des Chamois", "mode": "course", "objectif": 7, "x": 90, "y": 660},
+        {"type": "enigme", "nom": "L'Énigme de l'Écho", "x": 232, "y": 574, "revele": true},
+        {"type": "boss", "nom": "Le Rocher de Bouboule", "x": 195, "y": 480}
+      ]
+    },
+    {
+      "id": "volcan",
+      "masque": { "nom": "Loup en sucre glace", "couleur": "#FF7EC4", "motif": "nappage", "ornement": "cerise" },
+      "ordre": 6,
+      "nom": "Le Volcan des Gourmandises",
+      "theme": "Cuisine, desserts et volcans",
+      "enigmes": "assets/carte/enigmes_volcan.json",
+      "decor": "volcan",
+      "hauteur": 1520,
+      "palette": ["#5A2E4A", "#E86A8C", "#FFB37A", "#FFE6C7", "#6B3A22", "#C98A4B", "#FFD36B", "#FF8FB8"],
+      "boss": {
+        "nom": "Gloutonne la Dragonne",
+        "coups": 40,
+        "paliers": 4,
+        "emojiPalier": "🍰",
+        "chutePalier": "Miam ! Gloutonne avale un gâteau en entier",
+        "chutePaliers": "Miam ! Gloutonne avale {n} gâteaux en entier",
+        "debout": "encore sur le plateau",
+        "victoire": "Gloutonne partage son gâteau !",
+        "cosmetique": "cadreCaramel",
+        "etoiles": 15,
+        "pouvoir": "croquer",
+        "mystere": "Quelque chose de petit et tout rond se cache dans la fumée rose… et ça sent bon le gâteau. L'Énigme de la Fumée rose la dissipera.",
+        "revelation": "🍰 La fumée rose se lève sur le Volcan…",
+        "consigne": "Gloutonne garde 4 gâteaux : toutes les 10 bonnes réponses, elle en avale un en entier. Gourmande, elle croque parfois des lettres dans la question, et même une lettre d'une réponse : elle revient toute seule. Une attaque s'arrête à 15 questions ou 4 erreurs."
+      },
+      "recompenses": [
+        {"article": "toquePatissier", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreCaramel", "type": "cadre", "ou": "boss"},
+        {"article": "decorVolcanGourmandises", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiDragonne", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "La Rivière de chocolat", "mode": "course", "objectif": 5, "x": 196, "y": 1432},
+        {"type": "classique", "nom": "Le Pont de guimauve", "mode": "survie", "objectif": 6, "x": 90, "y": 1350},
+        {"type": "enigme", "nom": "L'Énigme de la Marmite", "x": 258, "y": 1268},
+        {"type": "classique", "nom": "La Forêt de sucres d'orge", "mode": "course", "objectif": 6, "x": 300, "y": 1176},
+        {"type": "classique", "nom": "La Grotte aux caramels", "mode": "survie", "objectif": 7, "x": 190, "y": 1086},
+        {"type": "coffre", "nom": "Le Coffre du Pâtissier", "x": 86, "y": 996},
+        {"type": "classique", "nom": "La Colline aux biscuits", "mode": "course", "objectif": 7, "jeu": "tuyaux", "x": 196, "y": 912},
+        {"type": "enigme", "nom": "L'Énigme du Fournil", "x": 296, "y": 830},
+        {"type": "classique", "nom": "Le Lac de caramel", "mode": "survie", "objectif": 8, "x": 188, "y": 745},
+        {"type": "classique", "nom": "Le Sentier des pralines", "mode": "course", "objectif": 7, "x": 90, "y": 660},
+        {"type": "enigme", "nom": "L'Énigme de la Fumée rose", "x": 232, "y": 574, "revele": true},
+        {"type": "boss", "nom": "Le Cratère de Gloutonne", "x": 195, "y": 480}
+      ]
+    },
+    {
+      "id": "chateau",
+      "ordre": 7,
+      "bientot": false,
+      "masque": { "nom": "Loup de dentelle", "couleur": "#9C93C9", "motif": "dentelle", "ornement": "panache" },
+      "nom": "Le Château des Fantômes Chatouilleux",
+      "theme": "Châteaux, chevaliers, histoire et beaux-arts",
+      "enigmes": "assets/carte/enigmes_chateau.json",
+      "decor": "chateau",
+      "hauteur": 1760,
+      "palette": ["#2A2456", "#5B4E9A", "#9C93C9", "#D9D3F0", "#7FD8C2", "#BFF3E4", "#FFD36B", "#E2557A"],
+      "boss": {
+        "nom": "Dame Plumette",
+        "coups": 55,
+        "victoire": "Plumette ouvre sa visière : elle voulait juste jouer !",
+        "cosmetique": "cadrePortraitDore",
+        "etoiles": 15,
+        "pouvoir": "chatouiller",
+        "mystere": "Derrière le grand rideau du donjon, quelque chose de très grand fait « gling, glong »… et un petit rire s'échappe.",
+        "revelation": "🪶 Le rideau du donjon s'ouvre…",
+        "consigne": "Chatouilleuse, Plumette donne parfois un fou rire à la question : les lettres sautillent un instant, puis se calment, et le chrono attend qu'elles soient sages. Ensuite, une réponse sautille encore un moment. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+        "phases": [
+          {
+            "nom": "Plumette la Timide",
+            "coups": 15,
+            "etoiles": 5,
+            "emoji": "🪶",
+            "mystere": "Dans la Salle du Trône, un grand cadre doré est vide… et le bout d'une plume rose dépasse derrière.",
+            "consigne": "Plumette la Timide : 15 coups pour la faire filer. Parfois, elle donne un fou rire à la question, puis à une réponse. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+            "victoire": "Hi hi ! Plumette file par la cheminée !",
+            "fin": "Tout là-haut, on entend « gling, glong » : Plumette s'est glissée dans une armure trois fois trop grande ! On la retrouvera au Donjon."
+          },
+          {
+            "nom": "Plumette Cuirassée",
+            "coups": 40,
+            "consigne": "Plumette Cuirassée : 40 coups, puis une énigme pour le coup final. Parfois, elle donne un fou rire à la question, puis à une réponse. Une attaque s'arrête à 15 questions ou 4 erreurs."
+          }
+        ]
+      },
+      "recompenses": [
+        {"article": "colleretteDentelle", "type": "accessoire", "ou": "coffre"},
+        {"article": "heaumePanache", "type": "accessoire", "ou": "boss"},
+        {"article": "cadrePortraitDore", "type": "cadre", "ou": "boss"},
+        {"article": "decorChateauFantomes", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiFantomes", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "La Douve aux nénuphars", "mode": "course", "objectif": 5, "x": 196, "y": 1670},
+        {"type": "classique", "nom": "Le Pont-levis qui grince", "mode": "survie", "objectif": 5, "x": 96, "y": 1590},
+        {"type": "enigme", "nom": "L'Énigme du Blason", "x": 262, "y": 1508},
+        {"type": "classique", "nom": "La Cour des Écuyers", "mode": "course", "objectif": 6, "jeu": "memory", "x": 300, "y": 1418},
+        {"type": "classique", "nom": "La Galerie des Portraits", "mode": "survie", "objectif": 6, "x": 190, "y": 1330},
+        {"type": "coffre", "nom": "Le Coffre du Chambellan", "x": 86, "y": 1244},
+        {"type": "boss", "nom": "La Salle du Trône", "manche": 1, "x": 200, "y": 1150, "revele": true},
+        {"type": "classique", "nom": "La Bibliothèque aux livres volants", "mode": "course", "objectif": 7, "jeu": "calcul", "x": 300, "y": 1058},
+        {"type": "enigme", "nom": "L'Énigme du Vitrail", "x": 196, "y": 968},
+        {"type": "classique", "nom": "Les Cuisines du Château", "mode": "survie", "objectif": 7, "x": 88, "y": 880},
+        {"type": "classique", "nom": "L'Escalier en colimaçon", "mode": "course", "objectif": 7, "jeu": "enquete", "x": 190, "y": 792},
+        {"type": "classique", "nom": "La Salle d'Armes", "mode": "survie", "objectif": 8, "x": 296, "y": 706},
+        {"type": "enigme", "nom": "L'Énigme de la Tour du Guet", "x": 210, "y": 616},
+        {"type": "boss", "nom": "Le Donjon de Plumette", "manche": 2, "x": 195, "y": 480}
+      ]
+    },
+    {
+      "id": "bibliotheque",
+      "ordre": 8,
+      "bientot": false,
+      "masque": { "nom": "Loup du marque-page", "couleur": "#2F7A62", "motif": "lignes", "ornement": "ruban" },
+      "nom": "La Bibliothèque des Livres Volants",
+      "theme": "Livres, mots, contes et lettres qui s'envolent",
+      "enigmes": "assets/carte/enigmes_bibliotheque.json",
+      "decor": "bibliotheque",
+      "hauteur": 1640,
+      "palette": ["#1E2148", "#3D4C8F", "#8FB7E8", "#F6EBD3", "#8A3B3B", "#2F7A62", "#F2B84B", "#E8556D"],
+      "boss": {
+        "nom": "Le Dicrocodile",
+        "coups": 55,
+        "victoire": "Le Dicrocodile te lit une histoire !",
+        "cosmetique": "cadreEnluminure",
+        "etoiles": 15,
+        "pouvoir": "tacher",
+        "mystere": "Tout en haut, sous la Coupole, un très gros livre dort… On entend un petit clac-clac de couverture.",
+        "revelation": "📖 La Coupole s'éclaire : le Grand Dictionnaire ouvre un œil…",
+        "consigne": "Le Dicrocodile garde ses livres dans sa grande gueule : 40 coups, puis une énigme pour le coup final. Pâtou se promène encore sur les questions, puis s'assoit sur une réponse : touche-la pour la faire sauter, le chrono l'attend. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+        "phases": [
+          {"nom": "Ruban le Marque-Page", "coups": 15, "etoiles": 5, "mystere": "Un bout de ruban rouge dépasse entre deux livres… et il frétille !", "consigne": "Ruban a volé des pages : 15 coups pour le faire filer. Farceur, il lâche parfois Pâtou, sa tache d'encre, qui se promène sur la question, puis s'assoit sur une réponse : touche-la pour la faire sauter, le chrono l'attend. Une attaque s'arrête à 15 questions ou 4 erreurs.", "victoire": "Ruban file entre les pages !", "fin": "Ruban se glisse dans le Grand Dictionnaire, tout en haut… CLAC ! Le dictionnaire se réveille : Ruban, c'était sa langue !", "emoji": "📑"},
+          {"nom": "Le Dicrocodile", "coups": 40, "consigne": "Le Dicrocodile garde ses livres dans sa grande gueule : 40 coups, puis une énigme pour le coup final. Pâtou se promène encore sur les questions, puis s'assoit sur une réponse : touche-la pour la faire sauter, le chrono l'attend. Une attaque s'arrête à 15 questions ou 4 erreurs.", "emoji": "📕"}
+        ]
+      },
+      "recompenses": [
+        {"article": "plumeEncrier", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreEnluminure", "type": "cadre", "ou": "boss"},
+        {"article": "decorBibliothequeVolante", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiDicrocodile", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "Le Hall des Rayonnages", "mode": "course", "objectif": 5, "x": 196, "y": 1552},
+        {"type": "classique", "nom": "L'Échelle à roulettes", "mode": "survie", "objectif": 6, "x": 92, "y": 1464},
+        {"type": "enigme", "nom": "L'Énigme du Catalogue", "x": 256, "y": 1378},
+        {"type": "classique", "nom": "Le Rayon des Contes", "mode": "course", "objectif": 6, "jeu": "calcul", "x": 300, "y": 1290},
+        {"type": "classique", "nom": "L'Escalier qui tourne", "mode": "survie", "objectif": 7, "x": 190, "y": 1202},
+        {"type": "coffre", "nom": "Le Coffre de l'Ex-libris", "x": 86, "y": 1116},
+        {"type": "boss", "manche": 1, "nom": "La Salle de lecture", "x": 196, "y": 1028, "revele": true},
+        {"type": "classique", "nom": "La Volière des Dictionnaires", "mode": "course", "objectif": 7, "jeu": "memory", "x": 300, "y": 940},
+        {"type": "enigme", "nom": "L'Énigme de l'Encrier", "x": 206, "y": 852},
+        {"type": "classique", "nom": "Le Pont des Pages tournées", "mode": "survie", "objectif": 8, "x": 92, "y": 766},
+        {"type": "classique", "nom": "Le Grenier aux Brouillons", "mode": "course", "objectif": 8, "jeu": "enquete", "x": 186, "y": 678},
+        {"type": "enigme", "nom": "L'Énigme de la Dernière Page", "x": 290, "y": 590},
+        {"type": "boss", "manche": 2, "nom": "La Coupole du Dicrocodile", "x": 195, "y": 486}
+      ]
+    },
+    {
+      "id": "studio",
+      "ordre": 9,
+      "bientot": false,
+      "masque": { "nom": "Loup de velours", "couleur": "#C8344B", "motif": "pellicule", "ornement": "clap" },
+      "nom": "Le Studio des Films Perdus",
+      "theme": "Cinéma, musique et bande dessinée, dans un vieux studio",
+      "enigmes": "assets/carte/enigmes_studio.json",
+      "decor": "studio",
+      "hauteur": 1950,
+      "palette": ["#2B2147", "#C8344B", "#F2B53A", "#FFF3DC", "#3A3550", "#7FD1C7", "#FF8FB8", "#5B8DEF"],
+      "boss": {
+        "nom": "Fondu",
+        "coups": 55,
+        "victoire": "Fondu voit enfin une fin de film… et il applaudit !",
+        "cosmetique": "cadrePellicule",
+        "etoiles": 15,
+        "pouvoir": "couper",
+        "mystere": "Derrière le grand rideau rouge, quelqu'un chante faux, très fort… et une note de musique dépasse.",
+        "revelation": "🎬 Le grand rideau rouge s'ouvre…",
+        "consigne": "Fondu vole la fin des films… et parfois un mot de la question, puis la fin d'une réponse : touche le clap pour les récupérer, sinon ils reviennent tout seuls, et le chrono attend la question. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+        "phases": [
+          {
+            "nom": "Fondu l'Ombre muette",
+            "coups": 15,
+            "etoiles": 5,
+            "emoji": "🎞️",
+            "mystere": "Dans la cabine du projectionniste, deux grands yeux clignent… et toutes les bobines s'arrêtent sur « À suiv… ».",
+            "consigne": "Fondu l'Ombre muette : 15 coups pour lui reprendre les fins volées. Parfois, il coupe un mot de la question, puis la fin d'une réponse : touche le clap. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+            "victoire": "« Pas la fin ! Jamais la fin ! » Fondu plonge dans le projecteur !",
+            "fin": "FLOUCH ! Il traverse le faisceau… et ressort de l'autre côté de l'écran, en couleurs, et il parle ! On le retrouvera à la Grande Première."
+          },
+          {
+            "nom": "Fondu Fortissimo",
+            "coups": 40,
+            "consigne": "Fondu Fortissimo : 40 coups, puis une énigme pour le coup final. Parfois, il coupe un mot de la question, puis la fin d'une réponse : touche le clap. Une attaque s'arrête à 15 questions ou 4 erreurs."
+          }
+        ]
+      },
+      "recompenses": [
+        {"article": "beretRealisateur", "type": "accessoire", "ou": "coffre"},
+        {"article": "lunettesEtoiles", "type": "accessoire", "ou": "boss"},
+        {"article": "cadrePellicule", "type": "cadre", "ou": "boss"},
+        {"article": "decorStudioFilmsPerdus", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiFondu", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "Le Guichet des tickets", "mode": "course", "objectif": 5, "x": 196, "y": 1860},
+        {"type": "classique", "nom": "Le Couloir des affiches", "mode": "survie", "objectif": 5, "x": 92, "y": 1770},
+        {"type": "enigme", "nom": "L'Énigme du Clap", "x": 250, "y": 1684},
+        {"type": "classique", "nom": "Le Plateau des décors en carton", "mode": "course", "objectif": 6, "jeu": "memory", "x": 300, "y": 1594},
+        {"type": "classique", "nom": "La Fosse de l'orchestre tout seul", "mode": "survie", "objectif": 6, "x": 190, "y": 1504},
+        {"type": "coffre", "nom": "Le Coffre des Accessoires", "x": 86, "y": 1414},
+        {"type": "enigme", "nom": "L'Énigme de la Salle obscure", "x": 170, "y": 1326},
+        {"type": "boss", "nom": "La Cabine du projectionniste", "manche": 1, "x": 250, "y": 1236, "revele": true},
+        {"type": "classique", "nom": "Le Ruisseau de pellicule", "mode": "course", "objectif": 7, "jeu": "calcul", "x": 170, "y": 1146},
+        {"type": "classique", "nom": "Le Studio des bruitages", "mode": "survie", "objectif": 7, "x": 86, "y": 1058},
+        {"type": "enigme", "nom": "L'Énigme de la Partition", "x": 196, "y": 968},
+        {"type": "classique", "nom": "La Rue en carton-pâte", "mode": "course", "objectif": 7, "jeu": "enquete", "x": 300, "y": 878},
+        {"type": "coffre", "nom": "Le Coffre de la Costumière", "x": 200, "y": 790},
+        {"type": "classique", "nom": "Le Grand Escalier du tapis rouge", "mode": "survie", "objectif": 8, "x": 90, "y": 700},
+        {"type": "enigme", "nom": "L'Énigme du Rideau rouge", "x": 196, "y": 610},
+        {"type": "boss", "nom": "La Grande Première", "manche": 2, "x": 195, "y": 480}
+      ]
+    },
+    {
+      "id": "jungle",
+      "ordre": 10,
+      "bientot": false,
+      "masque": { "nom": "Loup du temple", "couleur": "#D9A47A", "motif": "gravures", "ornement": "liane" },
+      "nom": "La Jungle du Temple Perdu",
+      "theme": "Jungle, animaux, plantes et pays du monde",
+      "enigmes": "assets/carte/enigmes_jungle.json",
+      "decor": "jungle",
+      "hauteur": 1860,
+      "palette": ["#1F5B4A", "#4FA36B", "#9BCB5A", "#D9A47A", "#F6E3B4", "#FFC93C", "#EF4F5B", "#4FB8D6"],
+      "boss": {
+        "nom": "Kiki",
+        "coups": 55,
+        "victoire": "Les statues bâillent et se rendorment… Kiki rend le Masque d'Or !",
+        "cosmetique": "cadreMasqueOr",
+        "etoiles": 15,
+        "pouvoir": "balancer",
+        "mystere": "Tout en haut du temple, derrière un rideau de grandes feuilles, quelque chose de très haut se dandine… et un perroquet répète : « Totem ! Totem ! »",
+        "revelation": "🍃 Le rideau de feuilles s'écarte…",
+        "consigne": "Kiki attrape parfois la question avec sa liane : elle se balance un instant, et le chrono attend qu'elle s'arrête. Touche-la pour l'attraper. Ensuite, une réponse se balance un moment. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+        "phases": [
+          {
+            "nom": "Kiki le Masqué",
+            "coups": 15,
+            "etoiles": 5,
+            "emoji": "🍌",
+            "mystere": "Derrière la Porte aux Singes, quelque chose de doré brille… et une petite queue en spirale dépasse.",
+            "consigne": "Kiki le Masqué : 15 coups pour le faire fuir. Parfois, il attrape la question avec sa liane (touche-la pour l'arrêter), puis une réponse. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+            "victoire": "Hou hou hi hi ! Kiki attrape une liane et file tout en haut du temple !",
+            "fin": "Bonk, bonk, bonk ! Là-haut, il réveille trois statues et grimpe dessus. On le retrouvera au Sanctuaire du Masque d'Or."
+          },
+          {
+            "nom": "Kiki Totem",
+            "coups": 40,
+            "consigne": "Kiki Totem : 40 coups pour endormir ses statues, puis une énigme pour le coup final. Parfois, la question se balance au bout d'une liane : touche-la pour l'attraper. Puis une réponse se balance à son tour. Une attaque s'arrête à 15 questions ou 4 erreurs."
+          }
+        ]
+      },
+      "recompenses": [
+        {"article": "chapeauExplorateur", "type": "accessoire", "ou": "coffre"},
+        {"article": "plumeToucan", "type": "accessoire", "ou": "boss"},
+        {"article": "cadreMasqueOr", "type": "cadre", "ou": "boss"},
+        {"article": "decorTemplePerdu", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiKiki", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "La Clairière des Perroquets", "mode": "course", "objectif": 5, "x": 196, "y": 1770},
+        {"type": "classique", "nom": "Le Pont de lianes", "mode": "survie", "objectif": 5, "x": 96, "y": 1678},
+        {"type": "enigme", "nom": "L'Énigme de la Statue qui cligne", "x": 236, "y": 1586},
+        {"type": "classique", "nom": "Le Gué des Tortues", "mode": "course", "objectif": 6, "jeu": "calcul", "x": 292, "y": 1494},
+        {"type": "classique", "nom": "La Cascade chantante", "mode": "survie", "objectif": 6, "x": 186, "y": 1402},
+        {"type": "coffre", "nom": "Le Coffre de l'Explorateur", "x": 84, "y": 1310},
+        {"type": "enigme", "nom": "L'Énigme des Empreintes", "x": 168, "y": 1218},
+        {"type": "boss", "nom": "La Porte aux Singes", "manche": 1, "x": 258, "y": 1126, "revele": true},
+        {"type": "classique", "nom": "Les Marches moussues", "mode": "course", "objectif": 7, "jeu": "memory", "x": 170, "y": 1034},
+        {"type": "classique", "nom": "La Serre des fleurs géantes", "mode": "survie", "objectif": 7, "x": 86, "y": 942},
+        {"type": "coffre", "nom": "Le Nid du Toucan", "x": 196, "y": 850},
+        {"type": "classique", "nom": "Le Couloir des Statues", "mode": "course", "objectif": 7, "jeu": "calcul", "x": 300, "y": 758},
+        {"type": "enigme", "nom": "L'Énigme du Grand Gong", "x": 204, "y": 666},
+        {"type": "classique", "nom": "Le Pont suspendu des nuages", "mode": "survie", "objectif": 8, "x": 96, "y": 574},
+        {"type": "boss", "nom": "Le Sanctuaire du Masque d'Or", "manche": 2, "x": 195, "y": 480}
+      ]
+    },
+    {
+      "id": "abysses",
+      "ordre": 11,
+      "bientot": false,
+      "masque": { "nom": "Loup des abysses", "couleur": "#3D2C8D", "motif": "plancton", "ornement": "lanterne" },
+      "nom": "Les Abysses Lumineuses",
+      "theme": "Fonds marins, animaux des profondeurs et sciences de la mer",
+      "enigmes": "assets/carte/enigmes_abysses.json",
+      "decor": "abysses",
+      "hauteur": 1770,
+      "palette": ["#12224F", "#1E3A78", "#2F5FA0", "#4FE3D0", "#FF8FC8", "#FFE27A", "#FF7A6B", "#C98F5A"],
+      "boss": {
+        "nom": "Lulu",
+        "coups": 55,
+        "victoire": "Pfffiou ! Lulu dégonfle tout doucement et rend toutes les lumières aux abysses !",
+        "cosmetique": "cadreAbysses",
+        "etoiles": 15,
+        "pouvoir": "buller",
+        "mystere": "Au fond de la Grotte de la Lune, une grosse lumière ronde monte… hic… et redescend.",
+        "revelation": "🫧 Le brouillard bleu de la grotte se lève…",
+        "consigne": "Lulu souffle parfois une bulle autour de la question : elle monte un instant, et le chrono attend qu'elle éclate. Puis une réponse reste un moment dans une bulle. Touche-les pour faire « plop ! ». Une attaque s'arrête à 15 questions ou 4 erreurs.",
+        "phases": [
+          {
+            "nom": "Lulu la Veilleuse",
+            "coups": 15,
+            "etoiles": 5,
+            "emoji": "💡",
+            "mystere": "Sur la coque de l'épave, une ombre immense aux deux gros yeux ronds… cligne. Et quelque chose fait « clic ».",
+            "consigne": "Lulu la Veilleuse : 15 coups pour qu'elle rende ses lumières. Parfois, elle souffle une bulle autour de la question, puis d'une réponse : touche-la pour faire « plop ! ». Une attaque s'arrête à 15 questions ou 4 erreurs.",
+            "victoire": "Clic, clic ! Lulu éteint sa lanterne et file par la cheminée de l'épave !",
+            "fin": "Tout là-haut, on entend un énorme « gloup ! »… Hic ! Lulu a avalé la plus grosse bulle de la mer. On la retrouvera dans la Grotte de la Lune."
+          },
+          {
+            "nom": "Lulu Ballon-Lune",
+            "coups": 40,
+            "consigne": "Lulu Ballon-Lune : 40 coups pour la dégonfler, puis une énigme pour le coup final. Parfois, une bulle s'échappe de son hoquet autour de la question, puis d'une réponse : touche-la pour faire « plop ! ». Une attaque s'arrête à 15 questions ou 4 erreurs."
+          }
+        ]
+      },
+      "recompenses": [
+        {"article": "casqueScaphandrier", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreAbysses", "type": "cadre", "ou": "boss"},
+        {"article": "decorAbysses", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiLulu", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type":  "classique", "nom":  "Le Jardin de Corail", "mode":  "course", "objectif":  5, "x":  196, "y":  1676},
+        {"type":  "classique", "nom":  "La Forêt de Kelp", "mode":  "survie", "objectif":  5, "x":  292, "y":  1584},
+        {"type":  "enigme", "nom":  "L'Énigme de l'Étoile de mer", "x":  176, "y":  1492},
+        {"type":  "classique", "nom":  "Le Banc des Poissons-lanternes", "mode":  "course", "objectif":  6, "jeu": "memory", "x":  86, "y":  1400},
+        {"type":  "classique", "nom":  "Le Ballet des Méduses", "mode":  "survie", "objectif":  6, "x":  180, "y":  1308},
+        {"type":  "coffre", "nom":  "Le Coffre de la Belle Sardine", "x":  300, "y":  1216},
+        {"type":  "boss", "nom":  "Le Hublot de l'Épave", "manche":  1, "x":  250, "y":  1124, "revele":  true},
+        {"type":  "classique", "nom":  "Les Cheminées à bulles", "mode":  "course", "objectif":  7, "jeu": "calcul", "x":  140, "y":  1032},
+        {"type":  "enigme", "nom":  "L'Énigme du Bernard-l'ermite", "x":  76, "y":  940},
+        {"type":  "classique", "nom":  "La Prairie des Hippocampes", "mode":  "survie", "objectif":  7, "x":  180, "y":  848},
+        {"type":  "classique", "nom":  "Le Toboggan de Courant", "mode":  "course", "objectif":  7, "jeu": "memory", "x":  296, "y":  756},
+        {"type":  "classique", "nom":  "Le Champ des Anguilles jardinières", "mode":  "survie", "objectif":  8, "x":  210, "y":  664},
+        {"type":  "enigme", "nom":  "L'Énigme de la Grande Perle", "x":  100, "y":  572},
+        {"type":  "boss", "nom":  "La Grotte de la Lune", "manche":  2, "x":  195, "y":  480}
+      ]
+    },
+    {
+      "id": "jardin",
+      "ordre": 12,
+      "bientot": false,
+      "masque": { "nom": "Loup du potager", "couleur": "#F5862A", "motif": "rosee", "ornement": "tournesol" },
+      "nom": "Le Jardin des Géants",
+      "theme": "Potager, petites bêtes, plantes et cuisine des légumes",
+      "enigmes": "assets/carte/enigmes_jardin.json",
+      "decor": "jardin",
+      "hauteur": 1680,
+      "palette": ["#FFE9B8", "#8A5A3B", "#C98F5A", "#3FAE4A", "#FFC928", "#F5862A", "#E8443A", "#8FD6F5"],
+      "boss": {
+        "nom": "Grignote",
+        "coups": 55,
+        "victoire": "Le chapeau tombe, le manteau aussi… il ne reste qu'une toute petite taupe !",
+        "cosmetique": "cadreJardin",
+        "etoiles": 15,
+        "pouvoir": "fleurir",
+        "mystere": "Tout en haut, dans la brume, un chapeau immense se penche sur la marmite. Et deux lunettes rondes clignent.",
+        "revelation": "🌾 La brume du potager se lève…",
+        "consigne": "Grignote sème parfois les réponses : elles arrivent en bourgeons et fleurissent à leur place, et une fleurit bien après les autres. Touche un bourgeon pour le faire fleurir ; le chrono attend les premières fleurs. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+        "phases": [
+          {
+            "nom": "Grignote aux Bottes",
+            "coups": 15,
+            "etoiles": 5,
+            "emoji": "🥕",
+            "mystere": "Dans la terre, des pas immenses… Et là, derrière le potiron, deux bottes jaunes viennent de passer. Toutes seules ?",
+            "consigne": "Grignote aux Bottes : 15 coups pour qu'elle rende les légumes. Parfois, elle sème les réponses, et une fleurit en dernier : touche un bourgeon pour le faire fleurir, le chrono attend les premières fleurs. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+            "victoire": "Coucou… et hop ! Grignote file dans ses bottes, ploc, ploc, ploc !",
+            "fin": "Elle file vers l'épouvantail… Tiens, il a l'air tout nu, maintenant. Une géante à chapeau de paille nous attend près de la marmite."
+          },
+          {
+            "nom": "Grignote la Géante",
+            "coups": 40,
+            "consigne": "Grignote la Géante : 40 coups pour faire tomber son déguisement, puis une énigme pour le coup final. Parfois, elle sème les réponses avec sa louche, et une fleurit en dernier : touche un bourgeon pour le faire fleurir. Une attaque s'arrête à 15 questions ou 4 erreurs."
+          }
+        ]
+      },
+      "recompenses": [
+        {"article": "chapeauPaille", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreJardin", "type": "cadre", "ou": "boss"},
+        {"article": "decorJardin", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiGrignote", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "Le Pot de Départ", "mode": "course", "objectif": 5, "x": 200, "y": 1584},
+        {"type": "classique", "nom": "La Colonne des Fourmis", "mode": "survie", "objectif": 5, "x": 140, "y": 1492},
+        {"type": "enigme", "nom": "L'Énigme de la Graine", "x": 205, "y": 1400},
+        {"type": "classique", "nom": "La Feuille aux Gouttes de rosée", "mode": "course", "objectif": 6, "jeu": "calcul", "x": 145, "y": 1308},
+        {"type": "classique", "nom": "L'Arrêt de l'Escargot-bus", "mode": "survie", "objectif": 6, "x": 210, "y": 1216},
+        {"type": "coffre", "nom": "Le Coffre de l'Arrosoir", "x": 175, "y": 1124},
+        {"type": "boss", "nom": "Les Grandes Bottes", "manche": 1, "x": 215, "y": 1032, "revele": true},
+        {"type": "classique", "nom": "L'Allée des Tournesols", "mode": "course", "objectif": 7, "jeu": "memory", "x": 150, "y": 940},
+        {"type": "enigme", "nom": "L'Énigme du Ver de terre", "x": 215, "y": 848},
+        {"type": "classique", "nom": "Le Labyrinthe des Potirons", "mode": "survie", "objectif": 7, "x": 160, "y": 756},
+        {"type": "classique", "nom": "Le Toboggan de la Feuille de chou", "mode": "course", "objectif": 8, "jeu": "tuyaux", "x": 200, "y": 664},
+        {"type": "enigme", "nom": "L'Énigme de l'Épouvantail", "x": 150, "y": 572},
+        {"type": "boss", "nom": "La Marmite des Géants", "manche": 2, "x": 195, "y": 480}
+      ]
+    },
+    {
+      "id": "mines",
+      "ordre": 13,
+      "bientot": false,
+      "masque": { "nom": "Loup de géode", "couleur": "#A35BD6", "motif": "facettes", "ornement": "geode" },
+      "nom": "Les Mines de Cristal",
+      "theme": "Mines, roches, cristaux et lumière",
+      "enigmes": "assets/carte/enigmes_mines.json",
+      "decor": "mines",
+      "hauteur": 1780,
+      "palette": ["#F7E7C6", "#3B2A4D", "#7E6080", "#C99A6A", "#A35BD6", "#3FD0C9", "#FF8FC8", "#FFC94A"],
+      "boss": {
+        "nom": "Pépite",
+        "coups": 55,
+        "victoire": "La machine s'arrête… et Pépite brille comme du cuivre neuf !",
+        "cosmetique": "cadreMines",
+        "etoiles": 15,
+        "pouvoir": "iriser",
+        "mystere": "Tout en haut, dans la brume, deux phares s'allument près du Cœur de Cristal. Et on entend une roue qui fait couic.",
+        "revelation": "💎 La brume rose se lève sur la salle du Cœur de Cristal…",
+        "consigne": "Pépite passe parfois la question dans son prisme : elle se dédouble en couleurs, puis redevient nette. Touche-la pour la mise au point ; le chrono attend. Ensuite, une réponse reste irisée un moment. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+        "phases": [
+          {
+            "nom": "Pépite en Boule",
+            "coups": 15,
+            "etoiles": 5,
+            "emoji": "💎",
+            "mystere": "Des cristaux ont disparu… et sur les rails, une traînée de paillettes. Gling, gling : quelque chose de rond roule dans les galeries.",
+            "consigne": "Pépite en Boule : 15 coups pour qu'il rende les cristaux. Parfois, il passe la question dans son prisme (touche-la pour la mise au point, le chrono attend), puis une réponse. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+            "victoire": "Gling, gling, gliiing ! La boule saute dans un wagonnet et file sur les rails !",
+            "fin": "Elle file tout là-haut… Tiens, où sont passés les wagonnets de la cantine ? Quelque chose fait couic près du Cœur de Cristal."
+          },
+          {
+            "nom": "Pépite Mécanique",
+            "coups": 40,
+            "consigne": "Pépite Mécanique : 40 coups pour arrêter sa grande machine, puis une énigme pour le coup final. Parfois, le prisme de son nez-foreuse dédouble la question (touche-la pour la mise au point), puis une réponse. Une attaque s'arrête à 15 questions ou 4 erreurs."
+          }
+        ]
+      },
+      "recompenses": [
+        {"article": "casqueMineur", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreMines", "type": "cadre", "ou": "boss"},
+        {"article": "decorMines", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiPepite", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "Le Quai du Lac souterrain", "mode": "course", "objectif": 5, "x": 150, "y": 1680},
+        {"type": "classique", "nom": "Les Stalactites en gouttes de miel", "mode": "survie", "objectif": 5, "x": 240, "y": 1592},
+        {"type": "enigme", "nom": "L'Énigme de la Barque", "x": 305, "y": 1500},
+        {"type": "classique", "nom": "L'Échelle des Taupes", "mode": "course", "objectif": 6, "jeu": "memory", "x": 245, "y": 1408},
+        {"type": "coffre", "nom": "Le Coffre du Wagonnet", "x": 160, "y": 1316},
+        {"type": "classique", "nom": "Le Tunnel des Paillettes", "mode": "survie", "objectif": 6, "x": 95, "y": 1224},
+        {"type": "boss", "nom": "La Grande Géode", "manche": 1, "x": 175, "y": 1132, "revele": true},
+        {"type": "classique", "nom": "Les Rails qui plongent", "mode": "course", "objectif": 7, "jeu": "calcul", "x": 290, "y": 1044},
+        {"type": "enigme", "nom": "L'Énigme de la Cantine", "x": 240, "y": 952},
+        {"type": "classique", "nom": "Le Pont des Champignons lumineux", "mode": "survie", "objectif": 7, "x": 300, "y": 862},
+        {"type": "classique", "nom": "La Galerie des Arcs-en-ciel", "mode": "course", "objectif": 7, "jeu": "tuyaux", "x": 170, "y": 770},
+        {"type": "enigme", "nom": "L'Énigme du Fossile", "x": 255, "y": 682},
+        {"type": "classique", "nom": "Le Monte-charge", "mode": "survie", "objectif": 8, "x": 135, "y": 598},
+        {"type": "boss", "nom": "La Salle du Cœur de Cristal", "manche": 2, "x": 200, "y": 490}
+      ]
+    },
+    {
+      "id": "cirque",
+      "ordre": 14,
+      "bientot": false,
+      "masque": { "nom": "Loup à remontoir", "couleur": "#A3264F", "motif": "ampoules", "ornement": "cle" },
+      "nom": "Le Cirque des Automates",
+      "theme": "Cirque, automates, mécanismes et musiques de fête foraine",
+      "enigmes": "assets/carte/enigmes_cirque.json",
+      "decor": "automates",
+      "hauteur": 1780,
+      "palette": ["#1E2550", "#C43D5E", "#FFE8C2", "#D9A441", "#FFD36B", "#9A6A45", "#8CC63F", "#2F8F9D"],
+      "boss": {
+        "nom": "Pistache",
+        "coups": 55,
+        "victoire": "Crr, crr, crr : Pistache est remontée… il suffisait de demander !",
+        "cosmetique": "cadreAutomates",
+        "etoiles": 15,
+        "pouvoir": "deformer",
+        "mystere": "Tout en haut, une ombrelle se balance sur le fil. Pouet ! Et une clé tourne… dans le mauvais sens.",
+        "revelation": "🎪 La poussière des cintres retombe : on voit le fil sous la lune…",
+        "consigne": "Pistache tend parfois son miroir rigolo : la question est toute tordue, puis boing, elle redevient droite. Touche-la pour la redresser ; le chrono attend. Ensuite, une réponse reste étirée un moment. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+        "phases": [
+          {
+            "nom": "Pistache à Ressort",
+            "coups": 15,
+            "etoiles": 5,
+            "emoji": "🔑",
+            "mystere": "Sur la toile, une petite ombre passe, avec une balle sur le nez. Tic… tic… tic… Et dans le noir, un trousseau de clés tinte.",
+            "consigne": "Pistache à Ressort : 15 coups pour qu'elle rende les clés. Parfois, elle tend son miroir rigolo : la question est toute tordue, puis boing, elle redevient droite. Le chrono attend. Puis une réponse reste étirée un moment. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+            "victoire": "Tic ! Pistache saute de son ballon et file vers les cintres, gling, gling, gling…",
+            "fin": "Tiens, les jongleurs n'ont plus de bras ! Et tout là-haut, sur le fil, quelque chose fait pouet."
+          },
+          {
+            "nom": "Pistache Quatre-Bras",
+            "coups": 40,
+            "consigne": "Pistache Quatre-Bras : 40 coups pour faire replier ses quatre bras, puis une énigme pour le coup final. Un des bras tend parfois le miroir rigolo : touche la question pour la redresser. Puis une réponse reste étirée un moment. Une attaque s'arrête à 15 questions ou 4 erreurs."
+          }
+        ]
+      },
+      "recompenses": [
+        {"article": "cleDansLeDos", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreAutomates", "type": "cadre", "ou": "boss"},
+        {"article": "decorAutomates", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiPistache", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "L'Entrée des Artistes", "mode": "course", "objectif": 5, "x": 150, "y": 1680},
+        {"type": "classique", "nom": "Les Malles de Voyage", "mode": "survie", "objectif": 5, "x": 250, "y": 1590},
+        {"type": "enigme", "nom": "L'Énigme du Rouage", "x": 300, "y": 1498},
+        {"type": "classique", "nom": "La Passerelle des Ampoules", "mode": "course", "objectif": 6, "jeu": "calcul", "x": 215, "y": 1408},
+        {"type": "coffre", "nom": "Le Coffre des Costumes", "x": 125, "y": 1318},
+        {"type": "classique", "nom": "Le Manège Endormi", "mode": "survie", "objectif": 6, "x": 200, "y": 1228},
+        {"type": "boss", "nom": "L'Atelier des Clés", "manche": 1, "x": 160, "y": 1134, "revele": true},
+        {"type": "classique", "nom": "La Galerie des Miroirs rigolos", "mode": "course", "objectif": 7, "jeu": "memory", "x": 270, "y": 1044},
+        {"type": "enigme", "nom": "L'Énigme de l'Orgue de Barbarie", "x": 215, "y": 952},
+        {"type": "classique", "nom": "Le Grand Ressort", "mode": "survie", "objectif": 7, "x": 115, "y": 862},
+        {"type": "classique", "nom": "Les Jongleurs Figés", "mode": "course", "objectif": 7, "jeu": "calcul", "x": 200, "y": 770},
+        {"type": "enigme", "nom": "L'Énigme de la Funambule", "x": 290, "y": 682},
+        {"type": "classique", "nom": "Le Trapèze des Cintres", "mode": "survie", "objectif": 8, "x": 200, "y": 596},
+        {"type": "boss", "nom": "Le Fil sous la Lune", "manche": 2, "x": 160, "y": 490}
+      ]
+    },
+    {
+      "id": "marais",
+      "ordre": 15,
+      "bientot": false,
+      "masque": { "nom": "Loup du marais", "couleur": "#19A7B8", "motif": "brume", "ornement": "nenuphar" },
+      "nom": "Le Marais des Brumes",
+      "theme": "Marais, zones humides, bêtes de l'eau et des roseaux, légendes de brouillard",
+      "enigmes": "assets/carte/enigmes_marais.json",
+      "decor": "marais",
+      "hauteur": 1760,
+      "palette": ["#E4EEE2", "#B9AEDB", "#1F5F66", "#58B8B0", "#5A4B33", "#4FB86A", "#FFD23F", "#FF7BA6"],
+      "boss": {
+        "nom": "Brumeau",
+        "coups": 55,
+        "victoire": "Pschiit… le brouillard se lève : dans le hublot, un tout petit crapaud tout rouge !",
+        "cosmetique": "cadreMarais",
+        "etoiles": 15,
+        "pouvoir": "embrumer",
+        "mystere": "Tout en haut, dans le brouillard, une bouilloire siffle. Deux grands yeux-lanternes se tournent vers toi, et louchent.",
+        "revelation": "🌫️ La brume du haut se lève un peu : on voit la Bouilloire des Brumes…",
+        "consigne": "Brumeau souffle parfois un nuage de brume sur la question, puis sur une réponse : essuie-les du doigt, la brume part aussi toute seule. Le chrono attend la question. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+        "phases": [
+          {
+            "nom": "Brumeau sous la Feuille",
+            "coups": 15,
+            "etoiles": 5,
+            "emoji": "🪷",
+            "mystere": "Dans la brume, de petites lumières reculent à chaque pas. Et là, entre les roseaux, deux yeux jaunes viennent de cligner. Qui se cache sous cette grande feuille ?",
+            "consigne": "Brumeau sous la Feuille : 15 coups pour qu'il sorte de sous sa feuille. Parfois, un nuage de brume passe sur la question, puis sur une réponse : essuie-les du doigt, la brume part aussi toute seule. Le chrono attend la question. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+            "victoire": "Glou ! Brumeau lâche sa lanterne et plonge dans la brume, plouf, plouf, plouf, vers la cabane.",
+            "fin": "Tiens… la grande bouilloire n'est plus là. Et au loin, on entend quelqu'un qui bricole."
+          },
+          {
+            "nom": "Brumeau le Grand Monstre",
+            "coups": 40,
+            "consigne": "Brumeau le Grand Monstre : 40 coups pour ouvrir sa bouilloire, puis une énigme pour le coup final. La brume sort parfois de la bouilloire, sur la question puis sur une réponse : essuie-la du doigt. Une attaque s'arrête à 15 questions ou 4 erreurs."
+          }
+        ]
+      },
+      "recompenses": [
+        {"article": "chapeauNenuphar", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreMarais", "type": "cadre", "ou": "boss"},
+        {"article": "decorMarais", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiBrumeau", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "Le Ponton de Départ", "mode": "course", "objectif": 5, "x": 200, "y": 1660},
+        {"type": "classique", "nom": "Les Nénuphars Sauteurs", "mode": "survie", "objectif": 5, "x": 290, "y": 1572},
+        {"type": "enigme", "nom": "L'Énigme du Roseau", "x": 215, "y": 1484},
+        {"type": "classique", "nom": "Le Chemin des Feux Follets", "mode": "course", "objectif": 6, "jeu": "memory", "x": 112, "y": 1398},
+        {"type": "classique", "nom": "La Barque du Passeur", "mode": "survie", "objectif": 6, "x": 190, "y": 1310},
+        {"type": "coffre", "nom": "Le Coffre de la Cabane sur Pilotis", "x": 292, "y": 1222},
+        {"type": "boss", "nom": "La Grande Feuille", "manche": 1, "x": 205, "y": 1130, "revele": true},
+        {"type": "classique", "nom": "Le Bois des Saules", "mode": "course", "objectif": 7, "jeu": "calcul", "x": 108, "y": 1040},
+        {"type": "enigme", "nom": "L'Énigme de la Libellule", "x": 180, "y": 950},
+        {"type": "classique", "nom": "La Tourbière qui Glougloute", "mode": "survie", "objectif": 7, "x": 288, "y": 862},
+        {"type": "classique", "nom": "Le Pont de Troncs", "mode": "course", "objectif": 8, "jeu": "memory", "x": 205, "y": 772},
+        {"type": "enigme", "nom": "L'Énigme du Héron", "x": 100, "y": 684},
+        {"type": "classique", "nom": "Le Radeau des Grenouilles", "mode": "survie", "objectif": 8, "x": 185, "y": 596},
+        {"type": "boss", "nom": "La Bouilloire des Brumes", "manche": 2, "x": 220, "y": 492}
+      ]
+    },
+    {
+      "id": "dinos",
+      "ordre": 16,
+      "bientot": false,
+      "masque": { "nom": "Loup de la vallée", "couleur": "#8CCB6E", "motif": "mouchetures", "ornement": "eclosion" },
+      "nom": "La Vallée des Dinos Dormeurs",
+      "theme": "Dinosaures, fossiles, volcans endormis et plantes d'autrefois",
+      "enigmes": "assets/carte/enigmes_dinos.json",
+      "decor": "dinos",
+      "hauteur": 1860,
+      "palette": ["#FFD9A8", "#7D6A9E", "#2F8F6B", "#8CCB6E", "#E2B36F", "#7A5238", "#6CCFC4", "#FF8A6B"],
+      "boss": {
+        "nom": "Coquillette",
+        "coups": 55,
+        "victoire": "Clac… les os tombent en tas : dedans, un bébé tricératops, sa coquille sur la tête !",
+        "cosmetique": "cadreDinos",
+        "etoiles": 15,
+        "pouvoir": "fendre",
+        "mystere": "Tout en haut, dans la fumée du volcan, une grande tête aux tout petits bras se penche sur le cratère. Et deux yeux ronds roulent.",
+        "revelation": "🌋 La fumée du volcan se lève…",
+        "consigne": "Coquillette fend parfois la question comme une coquille : touche-la pour la recoller, elle se recolle aussi toute seule. Le chrono attend. Ensuite, une réponse reste fendue un moment. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+        "phases": [
+          {
+            "nom": "Coquillette dans l'Œuf",
+            "coups": 15,
+            "etoiles": 5,
+            "emoji": "🥚",
+            "mystere": "Les nids sont vides… et là, derrière la fougère, un œuf énorme vient de passer. Tout seul ? Sur deux toutes petites pattes ?",
+            "consigne": "Coquillette dans l'Œuf : 15 coups pour qu'elle rende les œufs. Parfois, elle fend la question (touche-la pour la recoller, le chrono attend), puis une réponse. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+            "victoire": "Crac ! L'œuf se fend : une petite tête à cornes en sort… et hop, elle file vers le chantier des fossiles, tip, tap, tip !",
+            "fin": "Tiens… le grand squelette du chantier n'est plus là. Et là-haut, dans la fumée, quelque chose fait BOUM, BOUM."
+          },
+          {
+            "nom": "Coquillette Rex",
+            "coups": 40,
+            "consigne": "Coquillette Rex : 40 coups pour faire tomber son squelette, puis une énigme pour le coup final. Parfois, la mâchoire fend la question (touche-la pour la recoller), puis une réponse. Une attaque s'arrête à 15 questions ou 4 erreurs."
+          }
+        ]
+      },
+      "recompenses": [
+        {"article": "coquilleCasque", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreDinos", "type": "cadre", "ou": "boss"},
+        {"article": "decorDinos", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiCoquillette", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "Le Nid de Départ", "mode": "course", "objectif": 5, "x": 200, "y": 1770},
+        {"type": "classique", "nom": "Le Gué des Galets Chauds", "mode": "survie", "objectif": 5, "x": 144, "y": 1677},
+        {"type": "classique", "nom": "Les Empreintes Jumelles", "mode": "course", "objectif": 5, "jeu": "memory", "x": 207, "y": 1584},
+        {"type": "enigme", "nom": "L'Énigme de la Fougère", "x": 279, "y": 1491},
+        {"type": "classique", "nom": "Le Pont de la Queue", "mode": "course", "objectif": 6, "x": 232, "y": 1398},
+        {"type": "coffre", "nom": "Le Coffre de l'Ambre", "x": 146, "y": 1305},
+        {"type": "boss", "nom": "L'Œuf qui Roule", "manche": 1, "x": 207, "y": 1212, "revele": true},
+        {"type": "classique", "nom": "Le Chantier des Fossiles", "mode": "course", "objectif": 6, "jeu": "calcul", "x": 292, "y": 1119},
+        {"type": "classique", "nom": "La Sieste des Long-cous", "mode": "survie", "objectif": 6, "x": 216, "y": 1026},
+        {"type": "enigme", "nom": "L'Énigme de l'Œuf Tacheté", "x": 137, "y": 933},
+        {"type": "classique", "nom": "Les Sources qui Glougloutent", "mode": "course", "objectif": 7, "x": 195, "y": 840},
+        {"type": "classique", "nom": "La Couveuse aux Œufs Jumeaux", "mode": "course", "objectif": 8, "jeu": "memory", "x": 275, "y": 747},
+        {"type": "enigme", "nom": "L'Énigme du Volcan Endormi", "x": 220, "y": 654},
+        {"type": "classique", "nom": "La Pente de Cendre Douce", "mode": "survie", "objectif": 7, "x": 166, "y": 561},
+        {"type": "boss", "nom": "Le Cratère Douillet", "manche": 2, "x": 215, "y": 468}
+      ]
+    },
+    {
+      "id": "nuages",
+      "ordre": 17,
+      "bientot": false,
+      "masque": { "nom": "Loup des nuages", "couleur": "#5B9BE6", "motif": "nuages", "ornement": "montgolfiere" },
+      "nom": "Le Royaume des Nuages",
+      "theme": "Ciel et météo, îles flottantes, montgolfières, moulins à vent, oiseaux et courrier des airs",
+      "enigmes": "assets/carte/enigmes_nuages.json",
+      "decor": "nuages",
+      "hauteur": 1880,
+      "palette": ["#9ED3F2", "#FFF6E8", "#B8B2DC", "#7CC35A", "#C98A5A", "#FF7A5C", "#FFD23F", "#3E7CC4"],
+      "boss": {
+        "nom": "Nimbo",
+        "coups": 55,
+        "victoire": "Pffffffiiiiou… Nimbo se dégonfle comme un ballon et redevient tout petit, tout rose !",
+        "cosmetique": "cadreNuages",
+        "etoiles": 15,
+        "pouvoir": "retourner",
+        "mystere": "Tout en haut, le gros nuage gris gronde : BOUM… hic ! Et deux sourcils immenses se froncent.",
+        "revelation": "⛅ Le gros nuage du haut s'entrouvre : on voit le Palais des Tempêtes…",
+        "consigne": "Nimbo envoie parfois la question par la poste : elle arrive au dos d'une carte postale, puis une réponse aussi. Touche la carte pour la retourner, elle se retourne aussi toute seule. Le chrono attend la question. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+        "phases": [
+          {
+            "nom": "Nimbo sur la Girouette",
+            "coups": 15,
+            "etoiles": 5,
+            "emoji": "✉️",
+            "mystere": "Sur l'herbe, une petite ombre de nuage passe… mais il n'y a aucun nuage au-dessus. Et là-haut, la Grande Girouette tourne toute seule.",
+            "consigne": "Nimbo sur la Girouette : 15 coups pour qu'il rende le courrier. Parfois, il t'envoie la question par la poste, puis une réponse : touche la carte postale pour la retourner, elle se retourne aussi toute seule. Le chrono attend la question. Une attaque s'arrête à 15 questions ou 4 erreurs.",
+            "victoire": "Pfiou ! Nimbo saute de la girouette et file vers le haut, en aspirant le vent des moulins au passage.",
+            "fin": "Tiens… les ailes des moulins ne tournent plus. Et tout en haut, quelque chose est en train de gonfler."
+          },
+          {
+            "nom": "Nimbo le Gros Orage",
+            "coups": 40,
+            "consigne": "Nimbo le Gros Orage : 40 coups pour le dégonfler, puis une énigme pour le coup final. Une bourrasque apporte parfois la question au dos d'une carte postale, puis une réponse : touche-la pour la retourner. Une attaque s'arrête à 15 questions ou 4 erreurs."
+          }
+        ]
+      },
+      "recompenses": [
+        {"article": "lunettesAviateur", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreNuages", "type": "cadre", "ou": "boss"},
+        {"article": "decorNuages", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiNimbo", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"type": "classique", "nom": "Le Quai des Montgolfières", "mode": "course", "objectif": 5, "x": 200, "y": 1780},
+        {"type": "classique", "nom": "Le Pont de Corde", "mode": "survie", "objectif": 5, "x": 300, "y": 1692},
+        {"type": "enigme", "nom": "L'Énigme du Cerf-volant", "x": 210, "y": 1604},
+        {"type": "classique", "nom": "La Poste des Oiseaux", "mode": "course", "objectif": 6, "jeu": "calcul", "x": 104, "y": 1516},
+        {"type": "classique", "nom": "Les Moulins à Brise", "mode": "survie", "objectif": 6, "x": 190, "y": 1428},
+        {"type": "coffre", "nom": "Le Coffre de la Montgolfière Perdue", "x": 300, "y": 1340},
+        {"type": "boss", "nom": "La Grande Girouette", "manche": 1, "x": 210, "y": 1248, "revele": true},
+        {"type": "classique", "nom": "Le Séchoir à Nuages", "mode": "course", "objectif": 7, "jeu": "memory", "x": 100, "y": 1160},
+        {"type": "enigme", "nom": "L'Énigme du Baromètre", "x": 180, "y": 1072},
+        {"type": "classique", "nom": "L'Escalier des Grêlons", "mode": "survie", "objectif": 7, "x": 296, "y": 984},
+        {"type": "classique", "nom": "Le Pont des Couleurs", "mode": "course", "objectif": 7, "x": 210, "y": 896},
+        {"type": "classique", "nom": "La Nacelle du Lest", "mode": "course", "objectif": 8, "jeu": "calcul", "x": 100, "y": 808},
+        {"type": "enigme", "nom": "L'Énigme de la Montgolfière", "x": 190, "y": 720},
+        {"type": "classique", "nom": "La Cime des Orages", "mode": "survie", "objectif": 8, "x": 296, "y": 632},
+        {"type": "boss", "nom": "Le Palais des Tempêtes", "manche": 2, "x": 210, "y": 528}
+      ]
+    },
+    {
+      "id": "noel",
+      "masque": { "nom": "Loup du lutin", "couleur": "#E8323C", "motif": "neige", "ornement": "houx" },
+      "ordre": 90,
+      "nom": "Le Village des Neiges",
+      "theme": "Noël et l'hiver",
+      "enigmes": "assets/carte/enigmes_noel.json",
+      "decor": "noel",
+      "calendrier": {"mois": 12, "fin": "01-06", "annonce": 7},
+      "hauteur": 2500,
+      "palette": ["#0B1433", "#24467F", "#4F7DB5", "#A9C0E2", "#C9D8F0", "#F4F8FF", "#2BB3A3", "#D9344B"],
+      "boss": {
+        "nom": "Gribouille, le lutin farceur",
+        "coups": 28,
+        "victoire": "Le Père Noël est libre !",
+        "cosmetique": "cadreVillageNeiges",
+        "etoiles": 15,
+        "mystere": "Une tempête de neige cache quelqu'un… On entend un grelot. Elle se lève le 23 décembre.",
+        "phases": [
+          {"nom": "Gribouille, le lutin farceur", "coups": 16, "jour": 23, "compteur": "cadeaux remis", "fin": "Tous les cadeaux ont retrouvé leur étiquette ! Mais oups : Gribouille a emballé le Père Noël par erreur. Le paquet s'ouvre le 24 décembre.", "consigne": "Gribouille a échangé les étiquettes des cadeaux ! Chaque bonne réponse en remet une à sa place : 16 à remettre. Une attaque s'arrête à 10 questions ou 3 erreurs."},
+          {"nom": "Le Père Noël emballé", "coups": 12, "jour": 24, "compteur": "rubans dénoués", "consigne": "Oups : Gribouille a emballé le Père Noël par erreur ! Chaque bonne réponse dénoue un ruban : 12 rubans, et une énigme pour ouvrir le paquet."}
+        ]
+      },
+      "recompenses": [
+        {"article": "bonnetLutin", "type": "accessoire", "ou": "coffre"},
+        {"article": "boisRenne", "type": "accessoire", "ou": "coffre"},
+        {"article": "cadreVillageNeiges", "type": "cadre", "ou": "boss"},
+        {"article": "decorVillageNeiges", "type": "decor", "ou": "boss"},
+        {"article": "titreAmiDesLutins", "type": "titre", "ou": "boss"}
+      ],
+      "etapes": [
+        {"jour": 1, "type": "classique", "nom": "La Porte des Flocons", "mode": "course", "objectif": 4, "x": 235, "y": 2400},
+        {"jour": 2, "type": "enigme", "nom": "L'Énigme du Bonhomme de neige", "x": 309, "y": 2317},
+        {"jour": 3, "type": "classique", "nom": "La Forêt des Sapins", "mode": "survie", "objectif": 4, "x": 287, "y": 2234},
+        {"jour": 4, "type": "classique", "nom": "Le Chalet du Bûcheron", "mode": "course", "objectif": 5, "x": 188, "y": 2150},
+        {"jour": 5, "type": "coffre", "nom": "Le Coffre du Traîneau", "x": 95, "y": 2067},
+        {"jour": 6, "type": "classique", "nom": "La Colline des Luges", "mode": "survie", "objectif": 5, "x": 86, "y": 1984},
+        {"jour": 7, "type": "enigme", "nom": "L'Énigme des Rennes", "x": 168, "y": 1901},
+        {"jour": 8, "type": "classique", "nom": "Le Lac gelé", "mode": "course", "objectif": 5, "x": 273, "y": 1818},
+        {"jour": 9, "type": "classique", "nom": "La Ronde des Patineurs", "mode": "survie", "objectif": 5, "x": 312, "y": 1735},
+        {"jour": 10, "type": "coffre", "nom": "Le Coffre des Mitaines", "x": 254, "y": 1651},
+        {"jour": 11, "type": "classique", "nom": "Le Pont de Glace", "mode": "course", "objectif": 6, "x": 146, "y": 1568},
+        {"jour": 12, "type": "enigme", "nom": "L'Énigme de l'Étoile du Berger", "x": 79, "y": 1485},
+        {"jour": 13, "type": "classique", "nom": "L'Atelier des Lutins", "mode": "survie", "objectif": 6, "x": 109, "y": 1402},
+        {"jour": 14, "type": "classique", "nom": "La Fabrique de Jouets", "mode": "course", "objectif": 6, "x": 211, "y": 1319},
+        {"jour": 15, "type": "coffre", "nom": "Le Coffre en Pain d'épices", "x": 299, "y": 1235},
+        {"jour": 16, "type": "classique", "nom": "La Rue des Sucres d'orge", "mode": "survie", "objectif": 6, "x": 301, "y": 1152},
+        {"jour": 17, "type": "enigme", "nom": "L'Énigme des Chaussettes", "x": 214, "y": 1069},
+        {"jour": 18, "type": "classique", "nom": "La Poste du Père Noël", "mode": "course", "objectif": 7, "x": 111, "y": 986},
+        {"jour": 19, "type": "classique", "nom": "Le Marché de Noël", "mode": "survie", "objectif": 7, "x": 79, "y": 903},
+        {"jour": 20, "type": "coffre", "nom": "Le Coffre des Guirlandes", "x": 144, "y": 820},
+        {"jour": 21, "type": "classique", "nom": "La Place du Grand Sapin", "mode": "course", "objectif": 7, "x": 252, "y": 736},
+        {"jour": 22, "type": "enigme", "nom": "L'Énigme des Clochettes", "x": 312, "y": 653},
+        {"jour": 23, "type": "boss", "nom": "Gribouille, le lutin farceur", "x": 195, "y": 480}
+      ]
+    }
+  ]
+}

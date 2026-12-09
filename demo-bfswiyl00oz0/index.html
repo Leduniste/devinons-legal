@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Remplacé par --base-href au moment de la construction (tool/construire_demo_web.sh). -->
+  <base href="/demo-bfswiyl00oz0/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Démo privée : jamais dans les moteurs de recherche. -->
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="googlebot" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Devinons, démo">
+
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <title>Devinons · démo</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #F7F1E3; }
+    #chargement {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 12px;
+      font-family: system-ui, sans-serif; color: #1D2B4F;
+    }
+    #chargement strong { font-size: 40px; letter-spacing: 1px; }
+    #chargement span { font-size: 16px; font-weight: 600; opacity: .75; }
+  </style>
+</head>
+<body>
+  <div id="chargement"><strong>Devinons</strong><span>Chargement de la démo…</span></div>
+  <script>
+    // Le message de chargement s'efface dès la première image de l'appli.
+    window.addEventListener('flutter-first-frame', function () {
+      var c = document.getElementById('chargement');
+      if (c) c.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
