@@ -1,0 +1,1626 @@
+{
+ "_lisezmoi": "Énigmes de la Cité des Étoiles (carte des mondes), thème ciel, étoiles, planètes, astronomie, conquête spatiale, inventions et la nuit. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de la Comète Pétille. 12 étapes dont 3 énigmes : 9 énigmes d'étape et 3 de boss par niveau (Enigme.minimumPourEtapes). Contrôle : test/domain/carte/enigmes_test.dart. Énigmes à faire juger (simplifications ou faits à revérifier) : cite-pc-08 (le nom « chauve-souris » expliqué aux petits), cite-ev-09 (boussole « inventée en Chine »), cite-cm-b03 (marée « environ deux fois par jour » : vrai sur nos côtes, pas partout), cite-lf-01 (le nez de métal de Tycho Brahe), cite-lf-06 (48 constellations de l'Almageste).",
+ "monde": "cite",
+ "enigmes": [
+  {
+   "id": "cite-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je brille la nuit, mais je n'ai pas de lumière à moi.",
+    "Parfois je suis toute ronde, parfois fine comme une banane.",
+    "Des astronautes ont marché sur moi.",
+    "Quand je suis toute ronde, on dit que je suis pleine."
+   ],
+   "propositions": [
+    "La Lune",
+    "Le Soleil",
+    "Une étoile",
+    "Un nuage"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis très, très chaud.",
+    "Sans moi, les plantes ne pousseraient pas.",
+    "Je me lève le matin et je me couche le soir.",
+    "Je brille dans le ciel pendant la journée."
+   ],
+   "propositions": [
+    "Le Soleil",
+    "La Lune",
+    "Une lampe",
+    "Le feu"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis très haute et toute pointue.",
+    "Je fais un bruit énorme quand je pars.",
+    "Du feu sort de dessous moi au décollage.",
+    "J'emmène les astronautes dans l'espace."
+   ],
+   "propositions": [
+    "Une fusée",
+    "Un avion",
+    "Un bateau",
+    "Un train"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je porte un gros casque et une combinaison blanche.",
+    "Je m'entraîne très longtemps avant de partir.",
+    "Là où je vais, je flotte comme une plume.",
+    "Je voyage dans l'espace à bord d'une fusée."
+   ],
+   "propositions": [
+    "Un astronaute",
+    "Un pompier",
+    "Un plongeur",
+    "Un pilote"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "La nuit, on me voit briller tout là-haut.",
+    "Je scintille, comme si je clignais de l'œil.",
+    "On me dessine souvent avec cinq branches.",
+    "Le Soleil en est une : la plus proche de nous."
+   ],
+   "propositions": [
+    "Une étoile",
+    "Un ballon",
+    "Une fleur",
+    "Un oiseau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me met le soir, après le bain.",
+    "Je suis doux et tout confortable.",
+    "J'ai souvent un haut et un pantalon assortis.",
+    "Je t'habille pour aller dormir."
+   ],
+   "propositions": [
+    "Le pyjama",
+    "Le manteau",
+    "Le maillot de bain",
+    "Le bonnet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je tiens dans une seule main.",
+    "J'ai besoin de piles pour marcher.",
+    "Clic ! Je fais un rond de lumière.",
+    "On m'allume pour voir dans le noir."
+   ],
+   "propositions": [
+    "La lampe de poche",
+    "Le téléphone",
+    "La télécommande",
+    "Le réveil"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je dors la tête en bas.",
+    "Je sors la nuit pour manger des insectes.",
+    "J'ai des ailes, mais je ne suis pas un oiseau.",
+    "Mon nom parle d'une souris… qui n'a pas de cheveux !"
+   ],
+   "propositions": [
+    "La chauve-souris",
+    "Le pigeon",
+    "Le papillon",
+    "L'écureuil"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je reste près du lit toute la nuit.",
+    "J'ai des aiguilles ou des chiffres.",
+    "Le matin, je sonne très fort.",
+    "Je te dis qu'il est l'heure de te lever."
+   ],
+   "propositions": [
+    "Le réveil",
+    "La lampe",
+    "Le doudou",
+    "Le livre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-b01",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis ronde comme un ballon.",
+    "Vue de très loin, je suis bleue, verte et un peu blanche.",
+    "Je tourne autour du Soleil.",
+    "C'est sur moi que tu habites !"
+   ],
+   "propositions": [
+    "La Terre",
+    "La Lune",
+    "Mars",
+    "Le Soleil"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-b02",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je voyage très loin dans l'espace.",
+    "Je suis faite de glace et de poussière.",
+    "Près du Soleil, une longue queue brillante pousse derrière moi.",
+    "La Comète Pétille est l'une d'entre nous !"
+   ],
+   "propositions": [
+    "Une comète",
+    "Un avion",
+    "Un cerf-volant",
+    "Un oiseau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-b03",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis un long tube.",
+    "J'ai des verres ou des miroirs à l'intérieur.",
+    "Je fais paraître tout près ce qui est très loin.",
+    "On me pointe vers les étoiles pour bien les regarder."
+   ],
+   "propositions": [
+    "Un télescope",
+    "Un parapluie",
+    "Un tuyau",
+    "Une loupe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis la quatrième planète en partant du Soleil.",
+    "J'ai deux petites lunes : Phobos et Déimos.",
+    "Des robots roulent sur mon sol poussiéreux.",
+    "On me surnomme la planète rouge."
+   ],
+   "propositions": [
+    "Mars",
+    "Vénus",
+    "Jupiter",
+    "Mercure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis faite surtout de gaz.",
+    "Une énorme tempête, la Grande Tache rouge, tourne sur moi depuis très longtemps.",
+    "Je suis la plus grosse planète du Système solaire.",
+    "Je porte le nom du roi des dieux romains."
+   ],
+   "propositions": [
+    "Jupiter",
+    "Saturne",
+    "Neptune",
+    "Uranus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une planète géante faite surtout de gaz.",
+    "Titan est ma plus grosse lune.",
+    "Je suis la sixième planète en partant du Soleil.",
+    "Je suis célèbre pour mes magnifiques anneaux."
+   ],
+   "propositions": [
+    "Saturne",
+    "Mars",
+    "Vénus",
+    "Mercure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis né aux États-Unis en 1930.",
+    "J'étais pilote d'essai avant de devenir astronaute.",
+    "En 1969, je suis parti avec la mission Apollo 11.",
+    "J'ai été le premier homme à marcher sur la Lune."
+   ],
+   "propositions": [
+    "Neil Armstrong",
+    "Youri Gagarine",
+    "Buzz Aldrin",
+    "Thomas Pesquet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis français et je suis né à Rouen.",
+    "J'ai été pilote de ligne avant de partir dans l'espace.",
+    "J'ai vécu des mois dans la Station spatiale internationale.",
+    "Je suis un astronaute européen qui a photographié la Terre vue d'en haut."
+   ],
+   "propositions": [
+    "Thomas Pesquet",
+    "Neil Armstrong",
+    "Claudie Haigneré",
+    "Jean-Loup Chrétien"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis immense et remplie d'étoiles.",
+    "Le Soleil fait partie de moi.",
+    "Loin des villes, on me voit comme une traînée blanchâtre dans le ciel.",
+    "Je suis notre galaxie, et mon nom fait penser au lait."
+   ],
+   "propositions": [
+    "La Voie lactée",
+    "La Grande Ourse",
+    "L'arc-en-ciel",
+    "Andromède"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un groupe d'étoiles.",
+    "En France, on me voit toute l'année, vers le nord.",
+    "Sept étoiles brillantes y dessinent une sorte de casserole.",
+    "Je porte le nom d'un grand animal qui adore le miel."
+   ],
+   "propositions": [
+    "La Grande Ourse",
+    "Orion",
+    "La Croix du Sud",
+    "Le Scorpion"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'ai besoin d'électricité pour fonctionner.",
+    "Thomas Edison a beaucoup travaillé à me perfectionner.",
+    "On me visse souvent au plafond.",
+    "Je fais de la lumière quand on appuie sur l'interrupteur."
+   ],
+   "propositions": [
+    "L'ampoule",
+    "La bougie",
+    "La pile",
+    "Le fusible"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "On me voit souvent le soir, juste après le coucher du Soleil.",
+    "Je brille plus que toutes les étoiles du ciel.",
+    "En vrai, je ne suis pas une étoile mais la planète Vénus.",
+    "Les bergers me guettaient pour savoir quand rentrer leurs moutons."
+   ],
+   "propositions": [
+    "L'étoile du Berger",
+    "L'étoile Polaire",
+    "Sirius",
+    "La Lune"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-b01",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis né en Russie en 1934.",
+    "J'étais pilote dans l'armée de l'air.",
+    "En 1961, mon vaisseau Vostok a fait le tour de la Terre.",
+    "J'ai été le tout premier humain à voyager dans l'espace."
+   ],
+   "propositions": [
+    "Youri Gagarine",
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Valentina Terechkova"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-b02",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je tourne autour de la Terre à environ 400 km d'altitude.",
+    "Je fais le tour de la planète en à peu près une heure et demie.",
+    "Plusieurs pays m'ont construite morceau par morceau.",
+    "Des astronautes vivent à mon bord, en apesanteur."
+   ],
+   "propositions": [
+    "La Station spatiale internationale",
+    "Le télescope Hubble",
+    "La Lune",
+    "Le satellite Spoutnik"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-b03",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un savant italien né en 1564.",
+    "J'ai été l'un des premiers à observer le ciel avec une lunette.",
+    "J'ai découvert quatre lunes qui tournent autour de Jupiter.",
+    "J'ai défendu l'idée que la Terre tourne autour du Soleil."
+   ],
+   "propositions": [
+    "Galilée",
+    "Isaac Newton",
+    "Christophe Colomb",
+    "Léonard de Vinci"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis presque de la même taille que la Terre.",
+    "Mes nuages épais emprisonnent la chaleur : je suis la planète la plus chaude.",
+    "Je tourne sur moi-même dans l'autre sens que la plupart des planètes.",
+    "Je suis la deuxième planète et je porte le nom de la déesse romaine de l'amour."
+   ],
+   "propositions": [
+    "Vénus",
+    "Mercure",
+    "Mars",
+    "Uranus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je n'ai aucune lune.",
+    "Je suis la plus petite planète du Système solaire.",
+    "Je fais le tour du Soleil en 88 jours seulement.",
+    "Je suis la planète la plus proche du Soleil."
+   ],
+   "propositions": [
+    "Mercure",
+    "Vénus",
+    "Mars",
+    "Pluton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "J'étais une mission spatiale américaine.",
+    "Mon module lunaire s'appelait Eagle.",
+    "Michael Collins est resté en orbite pendant que ses deux compagnons descendaient.",
+    "En juillet 1969, j'ai posé les premiers hommes sur la Lune."
+   ],
+   "propositions": [
+    "Apollo 11",
+    "Apollo 13",
+    "Spoutnik 1",
+    "Gemini 4"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une boule de métal avec quatre longues antennes.",
+    "J'ai été lancé par l'Union soviétique.",
+    "Je faisais « bip-bip » en tournant autour de la Terre.",
+    "En 1957, j'ai été le tout premier satellite artificiel."
+   ],
+   "propositions": [
+    "Spoutnik 1",
+    "Hubble",
+    "Vostok 1",
+    "Apollo 11"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je ne suis pas l'étoile la plus brillante du ciel.",
+    "Pendant la nuit, toutes les étoiles semblent tourner autour de moi.",
+    "Je fais partie de la Petite Ourse.",
+    "Je montre le nord aux voyageurs."
+   ],
+   "propositions": [
+    "L'étoile Polaire",
+    "Sirius",
+    "L'étoile du Berger",
+    "Bételgeuse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Au même endroit, je ne dure que quelques minutes.",
+    "Il faut des lunettes spéciales pour me regarder.",
+    "La Lune passe pile devant le Soleil.",
+    "En plein jour, le ciel devient sombre comme le soir."
+   ],
+   "propositions": [
+    "Une éclipse de Soleil",
+    "Une aurore boréale",
+    "Une pluie d'étoiles filantes",
+    "Un arc-en-ciel"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Malgré mon nom, je ne suis pas une étoile.",
+    "Je suis un petit caillou ou un grain de poussière venu de l'espace.",
+    "En entrant dans l'air de la Terre, je chauffe et je brille.",
+    "On fait un vœu quand on me voit traverser le ciel."
+   ],
+   "propositions": [
+    "Une étoile filante",
+    "Une comète",
+    "Un satellite",
+    "Un avion"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je porte le nom d'un astronome américain.",
+    "J'ai été lancé en 1990.",
+    "Je tourne autour de la Terre, au-dessus de l'air qui brouille la vue.",
+    "Je suis un télescope spatial célèbre pour ses photos de galaxies."
+   ],
+   "propositions": [
+    "Hubble",
+    "James Webb",
+    "Spoutnik",
+    "Voyager"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "On m'a inventée en Chine, il y a très longtemps.",
+    "Mon aiguille est aimantée.",
+    "Je sers même la nuit, quand on ne voit pas les étoiles.",
+    "J'indique toujours le nord."
+   ],
+   "propositions": [
+    "La boussole",
+    "Le sextant",
+    "Le baromètre",
+    "Le thermomètre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-b01",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "On me voit surtout dans le Grand Nord, pendant les longues nuits d'hiver.",
+    "Je danse dans le ciel en voiles verts ou roses.",
+    "Je nais quand des particules venues du Soleil rencontrent l'air de la Terre.",
+    "Mon nom vient d'Aurore, déesse du lever du jour, et de Borée, le vent du nord."
+   ],
+   "propositions": [
+    "Une aurore boréale",
+    "Un arc-en-ciel",
+    "Une étoile filante",
+    "Un éclair"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-b02",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis la planète la plus éloignée du Soleil.",
+    "On m'a trouvée en 1846 grâce à des calculs, avant même de me voir.",
+    "Les vents qui soufflent chez moi sont les plus rapides du Système solaire.",
+    "Je suis bleue et je porte le nom du dieu romain de la mer."
+   ],
+   "propositions": [
+    "Neptune",
+    "Uranus",
+    "Saturne",
+    "Pluton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-b03",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Malgré mon nom, je ne suis pas une durée.",
+    "Je mesure une distance.",
+    "C'est le chemin parcouru par la lumière en un an.",
+    "Je vaux presque 10 000 milliards de kilomètres."
+   ],
+   "propositions": [
+    "Une année-lumière",
+    "Un kilomètre",
+    "Un siècle",
+    "Une seconde"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un astronome polonais de la Renaissance.",
+    "J'étais aussi chanoine et médecin.",
+    "Mon grand livre a été publié l'année de ma mort, en 1543.",
+    "J'ai placé le Soleil, et non la Terre, au centre du monde."
+   ],
+   "propositions": [
+    "Nicolas Copernic",
+    "Johannes Kepler",
+    "Tycho Brahe",
+    "Ptolémée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un astronome allemand né en 1571.",
+    "J'ai travaillé avec les observations de Tycho Brahe.",
+    "J'ai montré que les planètes ne tournent pas en cercle.",
+    "Mes trois lois décrivent des orbites en forme d'ellipse."
+   ],
+   "propositions": [
+    "Johannes Kepler",
+    "Galilée",
+    "Nicolas Copernic",
+    "Isaac Newton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je reviens à peu près tous les 76 ans.",
+    "Mon dernier passage près de la Terre date de 1986.",
+    "On me voit brodée sur la tapisserie de Bayeux.",
+    "Je porte le nom de l'astronome anglais qui a prédit mon retour."
+   ],
+   "propositions": [
+    "La comète de Halley",
+    "La comète Hale-Bopp",
+    "L'astéroïde Cérès",
+    "La nébuleuse du Crabe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une planète géante aux reflets bleu-vert.",
+    "Je tourne presque couchée sur le côté.",
+    "William Herschel m'a découverte en 1781.",
+    "Je suis la septième planète à partir du Soleil."
+   ],
+   "propositions": [
+    "Uranus",
+    "Neptune",
+    "Saturne",
+    "Jupiter"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis née au Creusot en 1957.",
+    "J'étais médecin, spécialiste des rhumatismes, avant de partir dans l'espace.",
+    "En 1996, j'ai séjourné dans la station russe Mir.",
+    "J'ai été la première Française à aller dans l'espace, puis ministre."
+   ],
+   "propositions": [
+    "Claudie Haigneré",
+    "Thomas Pesquet",
+    "Sophie Adenot",
+    "Marie Curie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'ai été lancé le jour de Noël 2021.",
+    "Mon grand miroir est fait de 18 hexagones dorés.",
+    "Je me trouve à environ 1,5 million de kilomètres de la Terre.",
+    "Je suis un télescope spatial qui observe en infrarouge, successeur de Hubble."
+   ],
+   "propositions": [
+    "Le télescope James Webb",
+    "Le télescope Hubble",
+    "La sonde Voyager 1",
+    "Le satellite Gaia"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'ai été lancée en 1977.",
+    "J'emporte un disque doré avec des sons et des images de la Terre.",
+    "J'ai survolé Jupiter et Saturne.",
+    "Je suis l'objet fabriqué par l'humain le plus éloigné de la Terre."
+   ],
+   "propositions": [
+    "La sonde Voyager 1",
+    "La sonde Rosetta",
+    "Le rover Curiosity",
+    "La sonde New Horizons"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'appartiens à l'Agence spatiale européenne.",
+    "J'ai voyagé dix ans avant d'atteindre mon but.",
+    "En 2014, j'ai largué le petit robot Philae.",
+    "J'ai accompagné la comète Tchourioumov-Guérassimenko."
+   ],
+   "propositions": [
+    "La sonde Rosetta",
+    "La sonde Voyager 1",
+    "Le télescope Hubble",
+    "La sonde Cassini"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une expérience célèbre de 1851.",
+    "On m'a suspendu sous la coupole du Panthéon, à Paris.",
+    "Je me balance lentement, et mon plan d'oscillation semble tourner.",
+    "J'ai montré que la Terre tourne sur elle-même."
+   ],
+   "propositions": [
+    "Le pendule de Foucault",
+    "La lunette de Galilée",
+    "La pomme de Newton",
+    "Le baromètre de Pascal"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-b01",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un savant anglais du XVIIᵉ siècle.",
+    "J'ai inventé un télescope à miroir.",
+    "On raconte qu'une pomme qui tombe m'a donné à réfléchir.",
+    "J'ai expliqué la gravitation universelle."
+   ],
+   "propositions": [
+    "Isaac Newton",
+    "Albert Einstein",
+    "Galilée",
+    "Johannes Kepler"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-b02",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Clyde Tombaugh m'a découverte en 1930.",
+    "Ma plus grande lune s'appelle Charon.",
+    "En 2015, la sonde New Horizons a photographié un grand cœur sur mon sol.",
+    "Depuis 2006, je ne suis plus une planète mais une planète naine."
+   ],
+   "propositions": [
+    "Pluton",
+    "Cérès",
+    "Neptune",
+    "Éris"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-b03",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je reviens environ deux fois par jour.",
+    "La Lune est ma principale responsable, aidée par le Soleil.",
+    "Je suis plus forte lors des grandes « vives-eaux ».",
+    "Sur la plage, je fais monter puis descendre la mer."
+   ],
+   "propositions": [
+    "La marée",
+    "Le vent",
+    "La houle",
+    "Le courant"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un astronome danois du XVIᵉ siècle.",
+    "J'ai perdu le bout de mon nez en duel et je portais un nez en métal.",
+    "J'ai observé le ciel avec une précision incroyable, sans lunette.",
+    "Mon observatoire, Uraniborg, se trouvait sur l'île de Hven."
+   ],
+   "propositions": [
+    "Tycho Brahe",
+    "Johannes Kepler",
+    "Ole Rømer",
+    "Christiaan Huygens"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un savant néerlandais du XVIIᵉ siècle.",
+    "J'ai inventé l'horloge à pendule.",
+    "J'ai compris que Saturne était entourée d'un anneau.",
+    "La sonde européenne qui s'est posée sur Titan porte mon nom."
+   ],
+   "propositions": [
+    "Christiaan Huygens",
+    "Galilée",
+    "Giovanni Cassini",
+    "Robert Hooke"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un astronome français du XVIIIᵉ siècle.",
+    "J'ai passé ma vie à chasser les comètes.",
+    "Pour ne plus les confondre avec des taches floues du ciel, j'ai dressé une liste.",
+    "Dans ma liste, qui compte aujourd'hui 110 objets, M31 est la galaxie d'Andromède."
+   ],
+   "propositions": [
+    "Charles Messier",
+    "Joseph-Jérôme de Lalande",
+    "Urbain Le Verrier",
+    "Pierre-Simon de Laplace"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un mathématicien et astronome français né en 1811.",
+    "J'ai dirigé l'Observatoire de Paris.",
+    "J'ai trouvé une planète par le calcul, avant qu'on ne la voie.",
+    "Grâce à moi, Neptune a été découverte en 1846."
+   ],
+   "propositions": [
+    "Urbain Le Verrier",
+    "Charles Messier",
+    "François Arago",
+    "Camille Flammarion"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une ville d'Amérique du Sud, et pourtant en France.",
+    "Je suis proche de l'équateur, ce qui donne de l'élan aux fusées.",
+    "Mon centre spatial a vu décoller les fusées Ariane.",
+    "Je suis en Guyane."
+   ],
+   "propositions": [
+    "Kourou",
+    "Cayenne",
+    "Cap Canaveral",
+    "Baïkonour"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'ai vécu à Alexandrie au IIᵉ siècle.",
+    "Mon grand livre d'astronomie est connu sous le nom d'Almageste.",
+    "J'y ai décrit 48 constellations, dont beaucoup servent encore.",
+    "Selon moi, la Terre était immobile au centre de l'Univers."
+   ],
+   "propositions": [
+    "Ptolémée",
+    "Aristote",
+    "Hipparque",
+    "Ératosthène"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'ai dirigé la grande bibliothèque d'Alexandrie.",
+    "J'ai imaginé une méthode pour trouver les nombres premiers : un « crible ».",
+    "J'ai comparé les ombres du Soleil à Syène et à Alexandrie.",
+    "Avec un simple bâton, j'ai estimé le tour de la Terre."
+   ],
+   "propositions": [
+    "Ératosthène",
+    "Archimède",
+    "Pythagore",
+    "Euclide"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une étoile double.",
+    "On me trouve dans la constellation du Grand Chien.",
+    "Les Égyptiens guettaient mon retour à l'aube, avant la crue du Nil.",
+    "Je suis l'étoile la plus brillante du ciel nocturne."
+   ],
+   "propositions": [
+    "Sirius",
+    "Véga",
+    "Bételgeuse",
+    "Aldébaran"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument utilisé depuis l'Antiquité.",
+    "Les savants arabes du Moyen Âge m'ont beaucoup perfectionné.",
+    "Je ressemble à un disque de laiton couvert de cercles et de graduations.",
+    "Je servais à mesurer la hauteur des étoiles et à lire l'heure."
+   ],
+   "propositions": [
+    "L'astrolabe",
+    "Le sextant",
+    "Le cadran solaire",
+    "La boussole"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-b01",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis une supergéante rouge.",
+    "Un jour, j'exploserai sans doute en supernova.",
+    "Entre 2019 et 2020, j'ai étrangement perdu de mon éclat.",
+    "Je marque une épaule d'Orion."
+   ],
+   "propositions": [
+    "Bételgeuse",
+    "Rigel",
+    "Antarès",
+    "Aldébaran"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-b02",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "J'ai vécu au IIᵉ siècle avant notre ère.",
+    "J'ai dressé l'un des premiers catalogues d'étoiles, classées par éclat.",
+    "J'ai découvert la précession des équinoxes.",
+    "Un satellite européen lancé en 1989 pour mesurer la position des étoiles porte mon nom."
+   ],
+   "propositions": [
+    "Hipparque",
+    "Ptolémée",
+    "Aristarque de Samos",
+    "Thalès"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-b03",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un amas d'étoiles jeunes et bleues, dans le Taureau.",
+    "À l'œil nu, on compte six ou sept de mes étoiles.",
+    "Au Japon, on m'appelle Subaru.",
+    "Mon nom vient de sept sœurs de la mythologie grecque, filles d'Atlas."
+   ],
+   "propositions": [
+    "Les Pléiades",
+    "Les Hyades",
+    "La Grande Ourse",
+    "Cassiopée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je reste allumée toute la nuit.",
+    "Ma lumière est toute douce, pas trop forte.",
+    "Je rassure les enfants qui n'aiment pas le noir.",
+    "On me branche près du lit, dans la chambre."
+   ],
+   "propositions": [
+    "La veilleuse",
+    "Le lustre",
+    "Le projecteur",
+    "Le phare"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-11",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je vis la nuit et je dors le jour.",
+    "J'ai de grands yeux ronds.",
+    "Je tourne la tête presque tout autour de mon corps.",
+    "Je fais « hou hou » dans la nuit."
+   ],
+   "propositions": [
+    "La chouette",
+    "Le perroquet",
+    "La poule",
+    "Le canard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-12",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Tu me fais en dormant.",
+    "Je suis une histoire dans ta tête.",
+    "Parfois je suis drôle, parfois un peu bizarre.",
+    "Tu me vois les yeux fermés, pendant que tu dors."
+   ],
+   "propositions": [
+    "Un rêve",
+    "Un livre",
+    "Un film",
+    "Un jeu"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-13",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis tout doux.",
+    "On me serre dans ses bras pour s'endormir.",
+    "Je suis souvent un petit nounours ou un petit lapin en tissu.",
+    "Je suis le compagnon de ton lit."
+   ],
+   "propositions": [
+    "Le doudou",
+    "Le ballon",
+    "Le camion",
+    "Le crayon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-14",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un petit insecte qui vole le soir en été.",
+    "Je m'allume et je m'éteins.",
+    "Mon petit derrière brille.",
+    "Je fais de la lumière dans le noir, comme une petite lanterne."
+   ],
+   "propositions": [
+    "La luciole",
+    "La libellule",
+    "La coccinelle",
+    "La sauterelle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pc-b04",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je reviens chaque jour après le soir.",
+    "Je suis sombre et calme, on y dort.",
+    "Je suis là quand on voit la Lune et les étoiles.",
+    "Je suis le contraire du jour."
+   ],
+   "propositions": [
+    "La nuit",
+    "Le matin",
+    "L'été",
+    "Le midi"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une forme de la Lune.",
+    "On me voit un peu après la nouvelle Lune.",
+    "Je suis fin, comme la courbe d'un sourire.",
+    "Je ressemble à la viennoiserie du boulanger, mais dans le ciel."
+   ],
+   "propositions": [
+    "Le croissant de Lune",
+    "La pleine Lune",
+    "La nouvelle Lune",
+    "Le soleil couchant"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-11",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une constellation.",
+    "Je suis plus petite que ma grande sœur.",
+    "Mon étoile la plus connue indique le nord.",
+    "L'étoile Polaire brille au bout de ma queue."
+   ],
+   "propositions": [
+    "La Petite Ourse",
+    "La Grande Ourse",
+    "Orion",
+    "Cassiopée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-12",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une constellation de l'hiver, dans l'hémisphère nord.",
+    "Je porte le nom d'un chasseur de la mythologie grecque.",
+    "Trois étoiles alignées forment ma ceinture.",
+    "Bételgeuse marque mon épaule."
+   ],
+   "propositions": [
+    "Orion",
+    "Cassiopée",
+    "Le Scorpion",
+    "Le Lion"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-13",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je tourne autour d'une planète.",
+    "Je peux être naturel ou fabriqué par les humains.",
+    "Mon exemple naturel pour la Terre est la Lune.",
+    "Grâce à moi, on a la météo, la télévision et les cartes sur téléphone."
+   ],
+   "propositions": [
+    "Un satellite",
+    "Une comète",
+    "Une étoile",
+    "Un astéroïde"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-14",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une grande famille.",
+    "Au centre, il y a une étoile ; autour, des planètes.",
+    "La Terre en fait partie, avec sept autres planètes.",
+    "Je suis formé du Soleil et de tous les astres qui tournent autour de lui."
+   ],
+   "propositions": [
+    "Le Système solaire",
+    "La Voie lactée",
+    "L'Univers",
+    "Une constellation"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-pm-b04",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un événement du ciel, rare et spectaculaire.",
+    "La Terre passe entre le Soleil et la Lune.",
+    "La Lune ne disparaît pas : elle devient rougeâtre.",
+    "Je ne peux arriver que les soirs de pleine Lune."
+   ],
+   "propositions": [
+    "Une éclipse de Lune",
+    "Une éclipse de Soleil",
+    "Une aurore boréale",
+    "Une étoile filante"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une famille de lanceurs européens.",
+    "Je décolle de Guyane, de la base de Kourou.",
+    "Mon nom est celui d'une héroïne grecque au fil célèbre.",
+    "Mes versions 5 et 6 mettent des satellites en orbite."
+   ],
+   "propositions": [
+    "Ariane",
+    "Soyouz",
+    "Saturn V",
+    "Falcon 9"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-11",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un signe du zodiaque.",
+    "Je me place entre la Balance et le Sagittaire.",
+    "Mon étoile la plus brillante est Antarès, rouge comme un cœur.",
+    "On me représente par un animal à pinces et à queue venimeuse."
+   ],
+   "propositions": [
+    "Le Scorpion",
+    "Le Cancer",
+    "Le Lion",
+    "Le Verseau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-12",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un grand poteau le long de la route.",
+    "Je m'allume tout seul à la tombée de la nuit.",
+    "Autrefois, un allumeur passait le soir pour m'allumer au gaz.",
+    "Je suis une lampe sur pied qui éclaire la rue."
+   ],
+   "propositions": [
+    "Le lampadaire",
+    "Le feu rouge",
+    "Le panneau",
+    "Le poteau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-13",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je voyage dans des fils.",
+    "Je suis invisible, mais je peux faire briller une lampe.",
+    "Benjamin Franklin a montré que la foudre est l'une de mes formes.",
+    "Je fais fonctionner les prises, les lampes et les écrans."
+   ],
+   "propositions": [
+    "L'électricité",
+    "Le magnétisme",
+    "La gravité",
+    "Le vent"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-14",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une invention du XVIIIe siècle.",
+    "On me place tout en haut des bâtiments.",
+    "Je suis une tige métallique reliée au sol par un câble.",
+    "J'attire la foudre pour la conduire sans danger vers la terre."
+   ],
+   "propositions": [
+    "Le paratonnerre",
+    "La girouette",
+    "L'antenne",
+    "La cheminée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-ev-b04",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis un dessin imaginaire dans le ciel.",
+    "Les peuples d'autrefois me créaient en reliant des étoiles.",
+    "Je peux représenter un animal, un héros ou un objet.",
+    "Orion, la Grande Ourse ou le Cygne sont des exemples de moi."
+   ],
+   "propositions": [
+    "Une constellation",
+    "Une galaxie",
+    "Une planète",
+    "Une comète"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un objet invisible, mais on détecte mon influence.",
+    "Ma gravité est si forte que rien ne peut s'échapper, même pas la lumière.",
+    "En 2019, on a obtenu la première image de l'ombre de l'un de mes semblables.",
+    "Mon nom dit que je suis noir, car je n'émets aucune lumière."
+   ],
+   "propositions": [
+    "Un trou noir",
+    "Une naine blanche",
+    "Une étoile à neutrons",
+    "Un quasar"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-11",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une planète, mais pas de notre système.",
+    "On a découvert la première autour d'une étoile ordinaire en 1995.",
+    "Deux Suisses, Michel Mayor et Didier Queloz, ont reçu le prix Nobel pour cette découverte.",
+    "Je tourne autour d'une autre étoile que le Soleil."
+   ],
+   "propositions": [
+    "Une exoplanète",
+    "Une planète naine",
+    "Un astéroïde",
+    "Une lune"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-12",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un pilote et astronaute français né en 1938.",
+    "Je suis le premier Français dans l'espace.",
+    "J'ai volé à bord de la station Saliout 7 en 1982, puis de Mir.",
+    "J'ai aussi volé sur la navette spatiale américaine."
+   ],
+   "propositions": [
+    "Jean-Loup Chrétien",
+    "Thomas Pesquet",
+    "Patrick Baudry",
+    "Claudie Haigneré"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-13",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une lumière que l'œil humain ne voit pas.",
+    "Je suis plus longue que le rouge visible.",
+    "Le télescope James Webb m'observe pour voir les galaxies les plus lointaines.",
+    "Les télécommandes de télévision m'utilisent."
+   ],
+   "propositions": [
+    "L'infrarouge",
+    "L'ultraviolet",
+    "Les rayons X",
+    "Les ondes radio"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-14",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un immense rassemblement.",
+    "Je contiens des milliards d'étoiles, du gaz et de la poussière.",
+    "Notre Voie lactée est l'une de mes semblables.",
+    "Andromède est ma plus grande voisine proche."
+   ],
+   "propositions": [
+    "Une galaxie",
+    "Une nébuleuse",
+    "Une constellation",
+    "Un astéroïde"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-cm-b04",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis l'un des événements les plus lumineux de l'Univers.",
+    "Pendant quelques semaines, je peux briller autant qu'une galaxie entière.",
+    "Je marque la fin de vie de certaines étoiles très massives.",
+    "L'étoile disperse alors dans l'espace du fer et du calcium, qu'on retrouve en nous."
+   ],
+   "propositions": [
+    "Une supernova",
+    "Une comète",
+    "Une naine brune",
+    "Un météore"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un musicien devenu astronome au XVIIIe siècle.",
+    "Je suis né en Allemagne et j'ai vécu en Angleterre.",
+    "J'ai construit moi-même de très grands télescopes.",
+    "En 1781, j'ai découvert Uranus, la septième planète."
+   ],
+   "propositions": [
+    "William Herschel",
+    "Edmond Halley",
+    "Giovanni Cassini",
+    "Charles Messier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-11",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un astronome de Dantzig, au XVIIe siècle.",
+    "J'étais aussi brasseur de bière.",
+    "J'ai dessiné une carte très détaillée de la Lune.",
+    "J'ai donné leur nom à des constellations comme le Lynx et le Petit Lion."
+   ],
+   "propositions": [
+    "Johannes Hevelius",
+    "Tycho Brahe",
+    "Johannes Kepler",
+    "Giovanni Cassini"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un physicien belge, né à Charleroi en 1894.",
+    "J'ai proposé en 1927 que l'Univers est en expansion.",
+    "J'ai imaginé un « atome primitif », à l'origine de ce qu'on appellera le Big Bang.",
+    "Une loi qui mesure l'expansion de l'Univers porte mon nom avec celui de Hubble."
+   ],
+   "propositions": [
+    "Georges Lemaître",
+    "Edwin Hubble",
+    "Albert Einstein",
+    "Stephen Hawking"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-13",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument très ancien.",
+    "Je fonctionne sans aucune pile ni mécanisme.",
+    "Une tige projette une ombre qui se déplace avec le Soleil.",
+    "Je donne l'heure sur les murs des maisons, quand il y a du soleil."
+   ],
+   "propositions": [
+    "Le cadran solaire",
+    "Le sablier",
+    "La clepsydre",
+    "Le pendule"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-14",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument ancien qui modélise le ciel.",
+    "Je suis faite de cercles de métal emboîtés.",
+    "Mes anneaux représentent l'équateur, les méridiens et l'écliptique.",
+    "Au centre, une petite sphère figure la Terre."
+   ],
+   "propositions": [
+    "La sphère armillaire",
+    "Le globe terrestre",
+    "Le planisphère",
+    "Le gyroscope"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cite-lf-b04",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un mécanisme grec retrouvé dans une épave en 1901.",
+    "On m'appelle parfois le premier ordinateur analogique.",
+    "J'ai de nombreux engrenages en bronze.",
+    "Je prédisais des éclipses et le mouvement des astres."
+   ],
+   "propositions": [
+    "La machine d'Anticythère",
+    "Le disque de Phaistos",
+    "L'astrolabe",
+    "Le globe de Behaim"
+   ],
+   "bonne": 0
+  }
+ ]
+}

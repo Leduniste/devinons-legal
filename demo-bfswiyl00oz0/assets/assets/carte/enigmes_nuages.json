@@ -1,0 +1,1086 @@
+{
+ "_lisezmoi": "Énigmes du Royaume des Nuages (carte des mondes), thème ciel et météo : nuages, vents, orages vus de façon gentille, oiseaux du ciel, montgolfières, ballons et machines volantes, moulins, cerfs-volants, courrier et timbres, pionniers de l'air. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de Nimbo le Gros Orage. 15 étapes dont 3 énigmes : 10 énigmes d'étape et 2 de boss par niveau. Contrôle : test/features/carte/monde_nuages_test.dart. Faits vérifiés le 25/11 (vol de Versailles du 19/09/1783, Annonay le 04/06/1783, Pilâtre de Rozier et d'Arlandes le 21/11/1783, la charlière le 01/12/1783, Torricelli 1643, Périer au puy de Dôme 1648, Wright 1903, Ader et l'Éole 1890, Blériot 25/07/1909, Bolland 01/04/1921, Earhart 1932, Howard 1802-1803, Coriolis 1835, Cinq semaines en ballon 1863, Le Rayon vert 1882) ; à faire juger : nuages-pm-07 (prénoms de tempêtes récentes, Alex en 2020 et Ciarán en 2023).",
+ "monde": "nuages",
+ "enigmes": [
+  {
+   "id": "nuages-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je vole, mais je n'ai pas d'ailes.",
+    "Un enfant me tient au bout d'une longue ficelle.",
+    "J'ai souvent une queue avec des nœuds ou des rubans.",
+    "Il me faut du vent pour monter dans le ciel."
+   ],
+   "propositions": [
+    "Le cerf-volant",
+    "Le ballon de baudruche",
+    "L'avion en papier",
+    "Le papillon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Quand il pleut, je m'ouvre au-dessus de ta tête.",
+    "Je me referme quand le soleil revient.",
+    "Le vent adore me retourner comme une chaussette.",
+    "J'ai des baleines, mais je ne nage pas !"
+   ],
+   "propositions": [
+    "Le parapluie",
+    "Le chapeau",
+    "L'imperméable",
+    "Le parasol"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je fais tourner mes grands bras quand le vent souffle.",
+    "Autrefois, j'écrasais le blé pour faire de la farine.",
+    "Mes grands bras s'appellent des ailes.",
+    "Don Quichotte croyait que j'étais un géant."
+   ],
+   "propositions": [
+    "Le moulin à vent",
+    "L'éolienne",
+    "La grande roue",
+    "Le manège"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un oiseau gris qui roucoule.",
+    "Je retrouve toujours le chemin de ma maison, même de très loin.",
+    "Autrefois, je portais des messages attachés à ma patte.",
+    "On m'appelle aussi « voyageur »."
+   ],
+   "propositions": [
+    "Le pigeon voyageur",
+    "Le corbeau",
+    "Le moineau",
+    "La pie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis tout blanc et je flotte dans le ciel.",
+    "On croit parfois voir dans mes formes un mouton ou un dragon.",
+    "Quand je deviens tout gris, il va peut-être pleuvoir.",
+    "Je suis fait de minuscules gouttes d'eau."
+   ],
+   "propositions": [
+    "Le nuage",
+    "La fumée",
+    "La neige",
+    "Le coton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai deux grandes ailes, mais je ne les bats jamais.",
+    "Je décolle sur une très longue piste.",
+    "Un pilote me conduit, tout là-haut.",
+    "Je t'emmène en vacances très loin, au-dessus des nuages."
+   ],
+   "propositions": [
+    "L'avion",
+    "L'hélicoptère",
+    "La fusée",
+    "Le bateau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On ne me voit pas, mais on voit ce que je fais bouger.",
+    "Je fais danser les feuilles et claquer les drapeaux.",
+    "Je pousse les voiliers et je fais tourner les moulins.",
+    "Quand je souffle très, très fort, c'est la tempête."
+   ],
+   "propositions": [
+    "Le vent",
+    "La pluie",
+    "Le tonnerre",
+    "Le soleil"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'apparais pendant l'orage.",
+    "Je suis une grande lumière en zigzag dans le ciel.",
+    "Je dure moins d'une seconde.",
+    "Juste après moi, on entend souvent le tonnerre gronder."
+   ],
+   "propositions": [
+    "L'éclair",
+    "L'étoile filante",
+    "L'arc-en-ciel",
+    "La lune"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un petit oiseau noir et blanc, à la queue fourchue.",
+    "Je fais mon nid avec de la boue, sous les toits.",
+    "Quand il commence à faire froid, je pars en Afrique.",
+    "On dit que lorsque je vole bas, la pluie arrive."
+   ],
+   "propositions": [
+    "L'hirondelle",
+    "Le pingouin",
+    "La pie",
+    "Le merle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je fais un très gros bruit pendant l'orage.",
+    "On m'entend toujours un peu après avoir vu l'éclair.",
+    "Je gronde : « BOUM, BOUM ! »",
+    "Certains chiens ont peur de moi et vont se cacher sous le lit."
+   ],
+   "propositions": [
+    "Le tonnerre",
+    "Le vent",
+    "La grêle",
+    "Le volcan"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pc-11",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis tout en haut du toit et je tourne toute seule.",
+    "J'ai souvent la forme d'un coq ou d'une flèche.",
+    "Je montre d'où vient le vent.",
+    "Nimbo m'a chipée, au Royaume des Nuages !"
+   ],
+   "propositions": [
+    "La girouette",
+    "Le paratonnerre",
+    "La cheminée",
+    "L'antenne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pc-12",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je passe chaque jour devant ta maison.",
+    "Dans ma sacoche, il y a des lettres et des colis.",
+    "Je mets le courrier dans les boîtes aux lettres.",
+    "Au Royaume des Nuages, je suis un pigeon à casquette !"
+   ],
+   "propositions": [
+    "Le facteur",
+    "Le boulanger",
+    "Le pompier",
+    "Le jardinier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je tombe du ciel pendant certains orages, même en été.",
+    "Je suis faite de petites billes de glace.",
+    "Je peux abîmer les voitures et les arbres fruitiers.",
+    "Mes grains sont parfois gros comme des balles de ping-pong."
+   ],
+   "propositions": [
+    "La grêle",
+    "La neige",
+    "Le verglas",
+    "La rosée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis tout petit, avec des dents tout autour.",
+    "On me colle en haut à droite d'une enveloppe.",
+    "Sans moi, la lettre ne part pas.",
+    "Les philatélistes me collectionnent."
+   ],
+   "propositions": [
+    "Le timbre",
+    "L'autocollant",
+    "Le ticket",
+    "L'étiquette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une grande tour blanche avec trois pales.",
+    "Quand le vent me fait tourner, je fabrique de l'électricité.",
+    "On me voit dans les champs, et même en mer.",
+    "Je suis la cousine moderne du moulin à vent."
+   ],
+   "propositions": [
+    "L'éolienne",
+    "Le pylône",
+    "Le phare",
+    "Le château d'eau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un grand tube de tissu, rayé rouge et blanc.",
+    "On me voit au bord des aérodromes et des autoroutes.",
+    "Quand je me gonfle, je montre la direction du vent.",
+    "Plus je suis gonflée, plus le vent souffle fort."
+   ],
+   "propositions": [
+    "La manche à air",
+    "Le drapeau",
+    "La girouette",
+    "Le cerf-volant"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je m'ouvre comme une grande fleur dans le ciel.",
+    "Grâce à moi, on descend tout doucement d'un avion.",
+    "Il faut me plier avec beaucoup de soin avant de sauter.",
+    "Léonard de Vinci a dessiné l'un des premiers modèles."
+   ],
+   "propositions": [
+    "Le parachute",
+    "Le parapente",
+    "Le deltaplane",
+    "Le planeur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une étoile dessinée sur les cartes et les boussoles.",
+    "Mes branches montrent le nord, le sud, l'est et l'ouest.",
+    "Je sers à s'orienter.",
+    "Mon nom parle d'une fleur… et de l'air qui souffle."
+   ],
+   "propositions": [
+    "La rose des vents",
+    "L'étoile Polaire",
+    "La boussole",
+    "Le compas"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un vent très, très fort.",
+    "Je fais tomber des arbres et je soulève de grosses vagues.",
+    "Quand j'arrive, les bateaux restent au port.",
+    "On me donne parfois un prénom, comme Alex ou Ciarán."
+   ],
+   "propositions": [
+    "La tempête",
+    "La brise",
+    "La bruine",
+    "La canicule"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un avion… sans moteur !",
+    "Je vole en profitant de l'air chaud qui monte.",
+    "Un autre avion ou un treuil me tire pour décoller.",
+    "Je peux rester en l'air pendant des heures, en silence."
+   ],
+   "propositions": [
+    "Le planeur",
+    "L'hélicoptère",
+    "Le dirigeable",
+    "Le jet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "En France, je suis souvent jaune.",
+    "On me glisse des enveloppes par une fente.",
+    "Le facteur vient me vider.",
+    "Au Royaume des Nuages, un oisillon dort dans l'une d'entre nous."
+   ],
+   "propositions": [
+    "La boîte aux lettres",
+    "La tirelire",
+    "La poubelle",
+    "Le coffre-fort"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je te dis s'il fait chaud ou froid.",
+    "Dans mon tube, un liquide monte et descend.",
+    "Je compte en degrés.",
+    "Le docteur m'utilise aussi pour savoir si tu as de la fièvre."
+   ],
+   "propositions": [
+    "Le thermomètre",
+    "Le baromètre",
+    "La balance",
+    "La montre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pm-11",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "On m'écrit sur du papier, puis on me plie en trois.",
+    "Je voyage dans une enveloppe, avec un timbre.",
+    "Je commence souvent par « Cher » ou « Chère ».",
+    "Nimbo en a mélangé des centaines au Royaume des Nuages !"
+   ],
+   "propositions": [
+    "La lettre",
+    "Le journal",
+    "Le livre",
+    "L'affiche"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pm-12",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Le ciel devient tout noir en plein après-midi.",
+    "Il y a des éclairs, du tonnerre et de grosses gouttes.",
+    "J'arrive souvent après une journée très chaude.",
+    "Nimbo le Gros Orage me ressemble beaucoup !"
+   ],
+   "propositions": [
+    "L'orage",
+    "La tempête",
+    "Le brouillard",
+    "La canicule"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je mesure quelque chose qu'on ne voit pas et qu'on ne sent presque pas.",
+    "Quand mon aiguille descend, on sort souvent le parapluie.",
+    "Je mesure la pression de l'air.",
+    "L'Italien Torricelli m'a inventé au XVIIe siècle, avec un tube de mercure."
+   ],
+   "propositions": [
+    "Le baromètre",
+    "Le thermomètre",
+    "L'anémomètre",
+    "L'hygromètre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un vent froid et sec du sud-est de la France.",
+    "Je descends la vallée du Rhône jusqu'à la Méditerranée.",
+    "Je chasse les nuages : avec moi, le ciel de Provence est tout bleu.",
+    "Mon nom veut dire « maître » en provençal."
+   ],
+   "propositions": [
+    "Le mistral",
+    "La tramontane",
+    "Le sirocco",
+    "Le foehn"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un ballon géant en forme de cigare.",
+    "J'ai des moteurs et des hélices : on peut me diriger.",
+    "Je flotte grâce à un gaz plus léger que l'air.",
+    "Les plus célèbres d'entre nous portent le nom d'un comte allemand, Zeppelin."
+   ],
+   "propositions": [
+    "Le dirigeable",
+    "La montgolfière",
+    "Le planeur",
+    "Le parapente"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un nuage blanc et bien gonflé, comme du coton.",
+    "On me voit souvent par beau temps, en été.",
+    "Mon nom latin veut dire « amas ».",
+    "Quand je grandis beaucoup, je peux devenir un nuage d'orage."
+   ],
+   "propositions": [
+    "Le cumulus",
+    "Le cirrus",
+    "Le stratus",
+    "Le nimbostratus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je tourne avec mes petites coupelles.",
+    "Je mesure la vitesse du vent.",
+    "On me trouve dans les stations météo et en haut des grues.",
+    "Mon nom vient du grec « anemos », le vent."
+   ],
+   "propositions": [
+    "L'anémomètre",
+    "Le baromètre",
+    "L'hygromètre",
+    "Le pluviomètre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je peux voler sur place, sans avancer.",
+    "Ma grande hélice tourne au-dessus de ma tête.",
+    "Je peux me poser sur un toit ou tout près d'un sommet.",
+    "Léonard de Vinci avait dessiné ma « vis aérienne »."
+   ],
+   "propositions": [
+    "L'hélicoptère",
+    "L'avion",
+    "Le planeur",
+    "Le drone"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un petit récipient posé dehors, dans le jardin.",
+    "Je dis combien d'eau est tombée du ciel.",
+    "On lit mes mesures en millimètres.",
+    "Je travaille surtout les jours de pluie."
+   ],
+   "propositions": [
+    "Le pluviomètre",
+    "Le thermomètre",
+    "L'arrosoir",
+    "Le baromètre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un nuage très haut et très fin.",
+    "Je ressemble à des cheveux ou à des plumes blanches.",
+    "Je suis fait de minuscules cristaux de glace.",
+    "Mon nom latin veut dire « boucle de cheveux »."
+   ],
+   "propositions": [
+    "Le cirrus",
+    "Le cumulus",
+    "Le stratus",
+    "L'altostratus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un vent froid du Roussillon et du Languedoc.",
+    "Je descends des Pyrénées et du Massif central vers la mer.",
+    "Mon nom vient de l'italien et veut dire « au-delà des montagnes ».",
+    "Je suis le cousin du mistral, un peu plus à l'ouest."
+   ],
+   "propositions": [
+    "La tramontane",
+    "Le mistral",
+    "Le sirocco",
+    "L'alizé"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je monte tout seul dans le ciel, gonflé d'hélium ou d'hydrogène.",
+    "J'emporte une petite boîte d'instruments qui mesure l'air.",
+    "Tout là-haut, j'éclate, et un petit parachute ramène la boîte.",
+    "Chaque jour, des centaines d'entre nous sont lâchés dans le monde pour la météo."
+   ],
+   "propositions": [
+    "Le ballon-sonde",
+    "La montgolfière",
+    "Le dirigeable",
+    "Le cerf-volant"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pt-11",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Le jour, je souffle de la mer vers la plage.",
+    "La nuit, je change de sens et je repars vers le large.",
+    "Je viens de la différence de chaleur entre la terre et l'eau.",
+    "Je rafraîchis les vacanciers en été."
+   ],
+   "propositions": [
+    "La brise de mer",
+    "Le mistral",
+    "La tempête",
+    "Le cyclone"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-pt-12",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis une couche de l'air, au-dessus de celle où l'on vit.",
+    "Les avions de ligne volent tout en bas de chez moi.",
+    "C'est chez moi que se trouve la couche d'ozone.",
+    "Je commence vers 10 à 15 kilomètres d'altitude."
+   ],
+   "propositions": [
+    "La stratosphère",
+    "La troposphère",
+    "L'ionosphère",
+    "La mésosphère"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je m'élève grâce à un grand sac d'air chaud.",
+    "Mes premiers passagers étaient un mouton, un canard et un coq.",
+    "C'était en 1783, devant le roi Louis XVI, à Versailles.",
+    "Deux frères papetiers d'Annonay m'ont inventée."
+   ],
+   "propositions": [
+    "La montgolfière",
+    "Le dirigeable",
+    "Le planeur",
+    "Le parachute"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "En 1903, nous avons fait voler le premier avion à moteur piloté.",
+    "Nous étions deux frères, réparateurs de vélos, dans l'Ohio.",
+    "Le premier vol a duré 12 secondes, en Caroline du Nord.",
+    "Nos prénoms : Orville et Wilbur."
+   ],
+   "propositions": [
+    "Les frères Wright",
+    "Les frères Montgolfier",
+    "Les frères Lumière",
+    "Les frères Caudron"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Le 25 juillet 1909, j'ai traversé la Manche en avion.",
+    "Je suis parti près de Calais et j'ai atterri à Douvres.",
+    "Mon vol a duré environ 37 minutes.",
+    "Mon avion s'appelait le « XI », et il porte mon nom."
+   ],
+   "propositions": [
+    "Louis Blériot",
+    "Roland Garros",
+    "Clément Ader",
+    "Henri Farman"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'ai été pilote de l'Aéropostale, entre la France, l'Afrique et l'Amérique du Sud.",
+    "J'ai écrit « Vol de nuit » et « Terre des hommes ».",
+    "J'ai aussi raconté l'histoire d'un petit garçon venu d'un astéroïde.",
+    "Je m'appelais Antoine, et l'on me surnommait « Saint-Ex »."
+   ],
+   "propositions": [
+    "Antoine de Saint-Exupéry",
+    "Jean Mermoz",
+    "Henri Guillaumet",
+    "Roland Garros"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "En 1890, ma machine à vapeur a décollé de quelques centimètres.",
+    "Elle s'appelait l'Éole et avait des ailes de chauve-souris.",
+    "C'est moi qui ai inventé le mot « avion ».",
+    "Ingénieur né près de Toulouse, je m'appelais Clément."
+   ],
+   "propositions": [
+    "Clément Ader",
+    "Louis Blériot",
+    "Gustave Eiffel",
+    "Alberto Santos-Dumont"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'étais un avion de ligne franco-britannique.",
+    "Je volais deux fois plus vite que le son.",
+    "Je reliais Paris à New York en environ trois heures et demie.",
+    "Mon long nez se baissait pour atterrir."
+   ],
+   "propositions": [
+    "Le Concorde",
+    "L'Airbus A380",
+    "La Caravelle",
+    "Le Boeing 747"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je classe la force du vent, de 0 à 12.",
+    "À 0, la fumée monte tout droit ; à 12, c'est l'ouragan.",
+    "Un amiral britannique m'a créée au début du XIXe siècle.",
+    "Les marins et la météo marine m'utilisent encore."
+   ],
+   "propositions": [
+    "L'échelle de Beaufort",
+    "L'échelle de Richter",
+    "L'échelle de Mohs",
+    "L'échelle Celsius"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis le premier roman de Jules Verne publié chez Hetzel, en 1863.",
+    "Trois voyageurs y traversent l'Afrique par les airs.",
+    "Leur engin s'appelle le « Victoria ».",
+    "C'est un ballon gonflé d'hydrogène."
+   ],
+   "propositions": [
+    "Cinq semaines en ballon",
+    "Le Tour du monde en 80 jours",
+    "De la Terre à la Lune",
+    "Robur le Conquérant"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une compagnie qui transportait le courrier par avion.",
+    "Mes pilotes reliaient la France à l'Afrique, puis à l'Amérique du Sud.",
+    "Mermoz, Guillaumet et Saint-Exupéry ont volé pour moi.",
+    "Ma ligne traversait l'Atlantique Sud et la cordillère des Andes."
+   ],
+   "propositions": [
+    "L'Aéropostale",
+    "Air France",
+    "La Pan Am",
+    "Air Inter"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je passe presque toute ma vie dans les airs.",
+    "Je mange, je bois et je dors même en volant.",
+    "Je peux rester plus de dix mois sans me poser.",
+    "On me confond avec l'hirondelle, mais mes ailes sont en forme de faux."
+   ],
+   "propositions": [
+    "Le martinet",
+    "L'hirondelle",
+    "Le faucon",
+    "Le goéland"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-cm-11",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un vent très rapide, à une dizaine de kilomètres d'altitude.",
+    "Je souffle d'ouest en est, comme un fleuve d'air.",
+    "Les avions qui vont vers l'est profitent de moi pour aller plus vite.",
+    "En anglais, on m'appelle « jet-stream »."
+   ],
+   "propositions": [
+    "Le courant-jet",
+    "L'alizé",
+    "Le Gulf Stream",
+    "La mousson"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-cm-12",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je tourne en spirale autour d'un œil tout calme.",
+    "Je nais au-dessus des mers chaudes.",
+    "Selon l'endroit, on m'appelle ouragan ou typhon.",
+    "Dans l'hémisphère Nord, je tourne dans le sens inverse des aiguilles d'une montre."
+   ],
+   "propositions": [
+    "Le cyclone",
+    "La tornade",
+    "La tempête",
+    "La mousson"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis le plus grand des nuages : je peux monter à plus de 10 kilomètres.",
+    "Mon sommet s'étale souvent en forme d'enclume.",
+    "C'est moi qui apporte les orages, les éclairs et parfois la grêle.",
+    "Mon nom latin veut dire « amas » et « pluie »."
+   ],
+   "propositions": [
+    "Le cumulonimbus",
+    "Le cirrus",
+    "Le stratus",
+    "L'altocumulus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "En 1643, j'ai retourné un tube de mercure dans une cuve.",
+    "J'ai montré que l'air a un poids, et que ce poids change.",
+    "J'ai été le disciple de Galilée, à la fin de sa vie.",
+    "Mon expérience a donné naissance au baromètre."
+   ],
+   "propositions": [
+    "Evangelista Torricelli",
+    "Blaise Pascal",
+    "Galilée",
+    "Otto von Guericke"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "En 1648, mon beau-frère a porté mon expérience au sommet du puy de Dôme.",
+    "Là-haut, le mercure était plus bas qu'au pied de la montagne.",
+    "Cela prouvait que la pression de l'air baisse avec l'altitude.",
+    "Une unité de pression porte mon nom."
+   ],
+   "propositions": [
+    "Blaise Pascal",
+    "Evangelista Torricelli",
+    "René Descartes",
+    "Isaac Newton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Le 21 novembre 1783, j'ai fait le premier vol humain en ballon libre.",
+    "Je volais avec le marquis d'Arlandes, au-dessus de Paris.",
+    "Nous sommes partis du château de la Muette.",
+    "Je m'appelais Jean-François, et j'étais professeur de sciences."
+   ],
+   "propositions": [
+    "Pilâtre de Rozier",
+    "Jacques Charles",
+    "Joseph Montgolfier",
+    "Jean-Pierre Blanchard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Le 1er décembre 1783, j'ai volé dans un ballon gonflé d'hydrogène.",
+    "Nous sommes partis du jardin des Tuileries, devant une foule immense.",
+    "Ce genre de ballon porte mon nom : la « charlière ».",
+    "Physicien, j'ai aussi donné mon nom à une loi des gaz."
+   ],
+   "propositions": [
+    "Jacques Charles",
+    "Pilâtre de Rozier",
+    "Joseph Gay-Lussac",
+    "Étienne Montgolfier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Pharmacien anglais, j'aimais passer des heures à regarder le ciel.",
+    "Au tout début du XIXe siècle, j'ai donné des noms latins aux nuages.",
+    "C'est à moi qu'on doit cumulus, stratus et cirrus.",
+    "Le poète allemand Goethe m'a écrit un poème d'admiration."
+   ],
+   "propositions": [
+    "Luke Howard",
+    "Charles Darwin",
+    "Isaac Newton",
+    "Benjamin Franklin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "En 1752, j'ai fait voler un cerf-volant dans un ciel d'orage.",
+    "Je voulais prouver que l'éclair est de l'électricité.",
+    "J'ai inventé le paratonnerre.",
+    "Je suis l'un des pères des États-Unis, et mon visage est sur le billet de 100 dollars."
+   ],
+   "propositions": [
+    "Benjamin Franklin",
+    "Thomas Edison",
+    "George Washington",
+    "Nikola Tesla"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Le 1er avril 1921, on a d'abord cru à une blague.",
+    "Ce jour-là, j'ai été la première femme à franchir la cordillère des Andes en avion.",
+    "J'étais pilote française, et mon avion était un Caudron G.3.",
+    "Je m'appelais Adrienne."
+   ],
+   "propositions": [
+    "Adrienne Bolland",
+    "Hélène Boucher",
+    "Amelia Earhart",
+    "Maryse Bastié"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je fais dévier les vents à cause de la rotation de la Terre.",
+    "C'est moi qui fais tourner les cyclones dans un sens au nord, dans l'autre au sud.",
+    "Un ingénieur français m'a décrite en 1835.",
+    "Je porte le nom de cet ingénieur, Gaspard-Gustave."
+   ],
+   "propositions": [
+    "La force de Coriolis",
+    "La force centrifuge",
+    "La poussée d'Archimède",
+    "La gravitation"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "En 1932, j'ai été la première femme à traverser seule l'Atlantique en avion.",
+    "Je suis partie de Terre-Neuve et je me suis posée en Irlande.",
+    "En 1937, j'ai disparu au-dessus du Pacifique en tentant le tour du monde.",
+    "J'étais américaine et je m'appelais Amelia."
+   ],
+   "propositions": [
+    "Amelia Earhart",
+    "Adrienne Bolland",
+    "Hélène Boucher",
+    "Jacqueline Auriol"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-lf-11",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Nous étions deux frères, fabricants de papier à Annonay.",
+    "Nous avons vu qu'un sac de papier rempli d'air chaud s'élevait.",
+    "Le 4 juin 1783, notre premier ballon a volé devant toute la ville.",
+    "Notre nom est resté à toutes les montgolfières."
+   ],
+   "propositions": [
+    "Les frères Montgolfier",
+    "Les frères Wright",
+    "Les frères Lumière",
+    "Les frères Goncourt"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "nuages-lf-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un tout petit éclat de lumière colorée.",
+    "On me voit parfois à l'instant où le soleil disparaît derrière la mer.",
+    "Je ne dure qu'une ou deux secondes.",
+    "Jules Verne a écrit un roman qui porte mon nom, en 1882."
+   ],
+   "propositions": [
+    "Le rayon vert",
+    "L'aurore boréale",
+    "Le halo",
+    "L'étoile filante"
+   ],
+   "bonne": 0
+  }
+ ]
+}

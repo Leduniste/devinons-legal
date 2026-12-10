@@ -1,0 +1,996 @@
+{
+ "_lisezmoi": "Énigmes de la Bibliothèque des Livres Volants (carte des mondes), thème livres, contes, mots et lettres, écrivains, mythes et objets de la bibliothèque. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final du Dicrocodile. 13 étapes dont 3 énigmes : 9 énigmes d'étape et 2 de boss par niveau (le minimum, Enigme.minimumPourEtapes et Enigme.minimumBossParNiveau). Contrôle : test/domain/carte/enigmes_test.dart. Énigmes à faire juger : bibliotheque-pt-03 (l'idée du cheval de Troie prêtée à Ulysse : selon la tradition), bibliotheque-pt-07 (Shéhérazade conte « au roi » Shahriar, parfois dit sultan), bibliotheque-pt-b01 (le Minotaure : à juger pour le ton, rien d'effrayant dans les indices), bibliotheque-lf-02 (dépôt légal créé par l'ordonnance de Montpellier, 1537).",
+ "monde": "bibliotheque",
+ "enigmes": [
+  {
+   "id": "bibliotheque-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je porte une petite cape d'une couleur vive.",
+    "Ma maman m'envoie chez ma grand-mère avec un panier.",
+    "Dans la forêt, je croise un loup qui pose beaucoup de questions.",
+    "Mon nom parle de mon petit capuchon rouge."
+   ],
+   "propositions": [
+    "Le Petit Chaperon rouge",
+    "Boucle d'or",
+    "Cendrillon",
+    "Blanche-Neige"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Nous sommes trois frères.",
+    "Chacun de nous construit sa maison.",
+    "Un loup souffle très fort sur nos maisons de paille et de bois.",
+    "Seule la maison en briques tient bon."
+   ],
+   "propositions": [
+    "Les Trois Petits Cochons",
+    "Les Trois Ours",
+    "Les Sept Nains",
+    "Les Trois Mousquetaires"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je fais le ménage pour mes deux demi-sœurs.",
+    "Une marraine fée m'aide à aller au bal.",
+    "Je dois rentrer avant minuit.",
+    "En partant, je perds une pantoufle de verre."
+   ],
+   "propositions": [
+    "Cendrillon",
+    "Blanche-Neige",
+    "Raiponce",
+    "La Belle au bois dormant"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai une couverture, mais je n'ai jamais froid.",
+    "J'ai des pages qu'on tourne.",
+    "On me range sur les étagères d'une bibliothèque.",
+    "On m'ouvre pour lire une histoire."
+   ],
+   "propositions": [
+    "Le livre",
+    "La couette",
+    "Le coussin",
+    "Le parapluie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis la toute première de ma famille.",
+    "Je commence le mot « avion ».",
+    "Je suis une voyelle.",
+    "Je suis la première lettre de l'alphabet."
+   ],
+   "propositions": [
+    "La lettre A",
+    "La lettre Z",
+    "La lettre B",
+    "La lettre O"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis tout plat, en papier, en carton ou en tissu.",
+    "Je dors entre deux pages.",
+    "Grâce à moi, on sait où on s'est arrêté de lire.",
+    "Mon nom dit que je marque la page."
+   ],
+   "propositions": [
+    "Le marque-page",
+    "Le crayon",
+    "La gomme",
+    "La règle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je vis avec sept petits amis dans la forêt.",
+    "Mes amis travaillent dans une mine.",
+    "Une reine jalouse me donne une pomme.",
+    "Ma peau est blanche comme la neige."
+   ],
+   "propositions": [
+    "Blanche-Neige",
+    "Cendrillon",
+    "Boucle d'or",
+    "Le Petit Chaperon rouge"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un pantin fabriqué en bois.",
+    "Mon papa s'appelle Geppetto.",
+    "Je rêve de devenir un vrai petit garçon.",
+    "Quand je mens, mon nez s'allonge."
+   ],
+   "propositions": [
+    "Pinocchio",
+    "Peter Pan",
+    "Tom Pouce",
+    "Aladdin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis remplie d'étagères.",
+    "On y parle tout bas.",
+    "On peut y emprunter des livres, puis les rendre.",
+    "Je suis la maison des livres."
+   ],
+   "propositions": [
+    "La bibliothèque",
+    "La boulangerie",
+    "La piscine",
+    "La gare"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pc-b01",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis un animal très malin.",
+    "Je porte de belles bottes.",
+    "J'aide mon maître à devenir le marquis de Carabas.",
+    "Je suis un chat qui marche avec des bottes."
+   ],
+   "propositions": [
+    "Le Chat botté",
+    "Le Petit Poucet",
+    "Le Grand Méchant Loup",
+    "Le Lièvre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pc-b02",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis une petite fille aux cheveux dorés.",
+    "J'entre dans une maison de la forêt quand personne n'y est.",
+    "Je goûte trois bols de soupe et j'essaie trois lits.",
+    "La maison appartient à trois ours."
+   ],
+   "propositions": [
+    "Boucle d'or",
+    "Cendrillon",
+    "Alice",
+    "Raiponce"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis très épais et rempli de mots.",
+    "Mes mots sont rangés dans l'ordre, de A à Z.",
+    "Pour chaque mot, j'explique ce qu'il veut dire.",
+    "On m'ouvre quand on ne sait pas écrire ou comprendre un mot."
+   ],
+   "propositions": [
+    "Le dictionnaire",
+    "L'atlas",
+    "L'agenda",
+    "La bande dessinée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une sorte de lettre.",
+    "Sans moi, on aurait bien du mal à prononcer les mots.",
+    "A, E, I, O, U et Y font partie de ma famille.",
+    "Je ne suis pas une consonne."
+   ],
+   "propositions": [
+    "La voyelle",
+    "La consonne",
+    "La syllabe",
+    "L'accent"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je viens d'une toute petite planète.",
+    "Je prends soin d'une rose.",
+    "Je demande qu'on me dessine un mouton.",
+    "Antoine de Saint-Exupéry a écrit mon histoire."
+   ],
+   "propositions": [
+    "Le Petit Prince",
+    "Peter Pan",
+    "Le Petit Nicolas",
+    "Tintin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un animal des légendes grecques.",
+    "Je suis tout blanc.",
+    "J'ai de grandes ailes qui me permettent de voler.",
+    "Je suis le célèbre cheval ailé."
+   ],
+   "propositions": [
+    "Pégase",
+    "La licorne",
+    "Le centaure",
+    "Le Minotaure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un petit pot posé sur les anciens bureaux d'écolier.",
+    "On y trempait une plume.",
+    "Je contiens un liquide bleu ou noir.",
+    "Je suis rempli d'encre."
+   ],
+   "propositions": [
+    "L'encrier",
+    "Le taille-crayon",
+    "La trousse",
+    "Le buvard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je commence souvent par « Il était une fois ».",
+    "On me lit souvent le soir, avant de dormir.",
+    "Charles Perrault et les frères Grimm en ont écrit beaucoup.",
+    "Fées, ogres et princesses vivent dans mes histoires."
+   ],
+   "propositions": [
+    "Le conte",
+    "Le poème",
+    "La recette",
+    "Le journal"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis le plus petit de sept frères.",
+    "Je sème des cailloux blancs pour retrouver mon chemin.",
+    "Une autre fois, les oiseaux mangent mes miettes de pain.",
+    "Je chausse les bottes de sept lieues de l'ogre."
+   ],
+   "propositions": [
+    "Le Petit Poucet",
+    "Tom Pouce",
+    "Hansel",
+    "Le Petit Prince"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une fable très connue.",
+    "Un oiseau tient un fromage dans son bec.",
+    "Un animal rusé le flatte pour lui prendre son fromage.",
+    "Jean de La Fontaine m'a écrite."
+   ],
+   "propositions": [
+    "Le Corbeau et le Renard",
+    "Le Lièvre et la Tortue",
+    "La Cigale et la Fourmi",
+    "Le Loup et l'Agneau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "On me trouve souvent à la fin des vers d'un poème.",
+    "Je fais chanter les mots ensemble.",
+    "« Chat » et « rat » me partagent.",
+    "Deux mots qui finissent par le même son forment une…"
+   ],
+   "propositions": [
+    "La rime",
+    "La virgule",
+    "La strophe",
+    "La majuscule"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pm-b01",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un jeune homme rusé d'un conte venu d'Orient.",
+    "Je trouve un objet magique au fond d'une grotte.",
+    "Quand je la frotte, un génie apparaît.",
+    "Je possède une lampe merveilleuse."
+   ],
+   "propositions": [
+    "Aladdin",
+    "Ali Baba",
+    "Sinbad",
+    "Hercule"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pm-b02",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un héros de la mythologie grecque.",
+    "Je suis le fils de Zeus.",
+    "Je dois accomplir douze travaux.",
+    "Je suis célèbre pour ma force ; les Grecs m'appellent Héraclès."
+   ],
+   "propositions": [
+    "Hercule",
+    "Ulysse",
+    "Achille",
+    "Persée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un mot ou une phrase un peu magique.",
+    "« Kayak » et « radar » en sont.",
+    "On me lit pareil de gauche à droite et de droite à gauche.",
+    "« Ésope reste ici et se repose » est mon exemple le plus célèbre en français."
+   ],
+   "propositions": [
+    "Le palindrome",
+    "L'anagramme",
+    "L'acrostiche",
+    "L'onomatopée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je joue avec les lettres d'un mot.",
+    "Je garde toutes les lettres, mais je les mélange.",
+    "Grâce à moi, « chien » devient « niche ».",
+    "Je transforme aussi « Marie » en « aimer »."
+   ],
+   "propositions": [
+    "L'anagramme",
+    "Le palindrome",
+    "L'acrostiche",
+    "Le pseudonyme"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un héros grec très rusé.",
+    "J'ai eu l'idée du cheval de Troie.",
+    "Mon voyage de retour vers Ithaque dure dix ans.",
+    "Homère raconte mes aventures dans l'Odyssée."
+   ],
+   "propositions": [
+    "Ulysse",
+    "Achille",
+    "Hector",
+    "Jason"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis né en 1802 à Besançon.",
+    "J'ai passé presque vingt ans en exil, surtout à Guernesey.",
+    "J'ai écrit Notre-Dame de Paris.",
+    "Jean Valjean et Cosette sont les héros de mes Misérables."
+   ],
+   "propositions": [
+    "Victor Hugo",
+    "Émile Zola",
+    "Honoré de Balzac",
+    "Alexandre Dumas"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une invention du XVe siècle, en Europe.",
+    "J'utilise des caractères mobiles en métal.",
+    "Grâce à moi, les livres sont devenus bien moins rares.",
+    "Gutenberg m'a mise au point vers 1450."
+   ],
+   "propositions": [
+    "L'imprimerie",
+    "La machine à écrire",
+    "Le papier",
+    "La photocopieuse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une écriture qu'on ne lit pas avec les yeux.",
+    "Je suis faite de petits points en relief.",
+    "On me lit du bout des doigts.",
+    "Louis Braille, aveugle depuis l'enfance, m'a inventée."
+   ],
+   "propositions": [
+    "Le braille",
+    "Le morse",
+    "La sténo",
+    "Les hiéroglyphes"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis l'héroïne d'un célèbre recueil de contes.",
+    "Chaque nuit, je raconte une histoire au roi.",
+    "Je m'arrête au meilleur moment, pour qu'il veuille la suite.",
+    "Je suis la conteuse des Mille et Une Nuits."
+   ],
+   "propositions": [
+    "Shéhérazade",
+    "Cléopâtre",
+    "Néfertiti",
+    "Esmeralda"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une plante qui pousse au bord du Nil.",
+    "Les anciens Égyptiens écrivaient sur moi.",
+    "On me roulait pour me ranger.",
+    "Le mot « papier » vient de mon nom."
+   ],
+   "propositions": [
+    "Le papyrus",
+    "Le parchemin",
+    "Le bambou",
+    "L'ardoise"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une lettre plus grande que les autres.",
+    "On me trouve au tout début d'un chapitre.",
+    "Au Moyen Âge, les moines me décoraient d'or et de couleurs.",
+    "Je suis la première lettre d'un texte, en grand et décorée."
+   ],
+   "propositions": [
+    "La lettrine",
+    "Le titre",
+    "La signature",
+    "Le sommaire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pt-b01",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je vis dans un labyrinthe, en Crète.",
+    "J'ai un corps d'homme.",
+    "Ma tête est celle d'un taureau.",
+    "Thésée me retrouve et ressort grâce au fil d'Ariane."
+   ],
+   "propositions": [
+    "Le Minotaure",
+    "Le Cyclope",
+    "Le centaure",
+    "Méduse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-pt-b02",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis un roman d'Alexandre Dumas.",
+    "Mon héros, d'Artagnan, monte à Paris.",
+    "Athos, Porthos et Aramis deviennent ses amis.",
+    "« Un pour tous, tous pour un ! »"
+   ],
+   "propositions": [
+    "Les Trois Mousquetaires",
+    "Le Comte de Monte-Cristo",
+    "Les Misérables",
+    "Le Bossu"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis né à Nantes en 1828.",
+    "J'ai imaginé des voyages bien avant qu'ils soient possibles.",
+    "Un de mes héros fait le tour du monde en quatre-vingts jours.",
+    "J'ai écrit Vingt Mille Lieues sous les mers."
+   ],
+   "propositions": [
+    "Jules Verne",
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "H. G. Wells"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une figure de style.",
+    "J'assemble deux mots qui semblent se contredire.",
+    "« Cette obscure clarté » de Corneille en est un exemple célèbre.",
+    "On me trouve aussi dans « un silence assourdissant »."
+   ],
+   "propositions": [
+    "L'oxymore",
+    "La métaphore",
+    "L'allitération",
+    "La litote"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'ai été fondée en Égypte il y a plus de 2 000 ans.",
+    "Les rois Ptolémées voulaient y réunir tous les savoirs du monde.",
+    "On y copiait des milliers de rouleaux de papyrus.",
+    "Je porte le nom de la ville fondée par Alexandre le Grand."
+   ],
+   "propositions": [
+    "La bibliothèque d'Alexandrie",
+    "La bibliothèque du Vatican",
+    "La bibliothèque de Pergame",
+    "La Bibliothèque nationale"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis né à Paris en 1622.",
+    "Mon vrai nom est Jean-Baptiste Poquelin.",
+    "J'ai écrit Le Malade imaginaire et L'Avare.",
+    "On appelle le français « la langue de » mon nom de théâtre."
+   ],
+   "propositions": [
+    "Molière",
+    "Racine",
+    "Corneille",
+    "La Fontaine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un poème qui cache un secret.",
+    "Mon secret se lit de haut en bas.",
+    "Les premières lettres de mes vers forment un mot.",
+    "Si mes vers commencent par M, A, M, A, N, je dis « maman »."
+   ],
+   "propositions": [
+    "L'acrostiche",
+    "Le haïku",
+    "Le sonnet",
+    "Le calligramme"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une forme de poème très ancienne.",
+    "Je compte toujours quatorze vers.",
+    "On me découpe en deux quatrains et deux tercets.",
+    "Ronsard et Baudelaire m'ont souvent choisi."
+   ],
+   "propositions": [
+    "Le sonnet",
+    "Le haïku",
+    "La ballade",
+    "Le rondeau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un Titan de la mythologie grecque.",
+    "J'ai pris quelque chose aux dieux pour l'offrir aux humains.",
+    "Zeus m'a puni en m'enchaînant sur un rocher.",
+    "J'ai donné le feu aux hommes."
+   ],
+   "propositions": [
+    "Prométhée",
+    "Atlas",
+    "Cronos",
+    "Hermès"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un roman anglais publié en 1865.",
+    "Mon héroïne suit un lapin blanc très pressé.",
+    "Elle rencontre un chapelier fou et une reine de cœur.",
+    "Lewis Carroll m'a écrit."
+   ],
+   "propositions": [
+    "Alice au pays des merveilles",
+    "Peter Pan",
+    "Le Magicien d'Oz",
+    "Mary Poppins"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un mot un peu bruyant.",
+    "J'imite un bruit.",
+    "« Boum », « miaou » et « atchoum » en sont.",
+    "Les bandes dessinées m'adorent, dans leurs bulles."
+   ],
+   "propositions": [
+    "L'onomatopée",
+    "Le synonyme",
+    "L'antonyme",
+    "L'homonyme"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-cm-b01",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un chevalier un peu fou, venu d'Espagne.",
+    "Mon fidèle écuyer s'appelle Sancho Panza.",
+    "Je prends des moulins à vent pour des géants.",
+    "Cervantès a écrit mes aventures."
+   ],
+   "propositions": [
+    "Don Quichotte",
+    "Le roi Arthur",
+    "Lancelot",
+    "Robin des Bois"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-cm-b02",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un dieu des légendes nordiques.",
+    "Je commande au tonnerre.",
+    "Mon marteau s'appelle Mjöllnir.",
+    "Un jour de la semaine porte mon nom en anglais : Thursday."
+   ],
+   "propositions": [
+    "Thor",
+    "Odin",
+    "Loki",
+    "Zeus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un très long poème de la Grèce antique.",
+    "On m'attribue au poète Homère.",
+    "Je raconte un épisode de la guerre de Troie.",
+    "La colère d'Achille est au cœur de mon récit."
+   ],
+   "propositions": [
+    "L'Iliade",
+    "L'Odyssée",
+    "L'Énéide",
+    "La Théogonie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une règle française née sous François Ier, en 1537.",
+    "J'oblige à confier un exemplaire de chaque livre publié.",
+    "Grâce à moi, la Bibliothèque nationale garde presque tout ce qui s'imprime en France.",
+    "Mon nom contient le mot « légal »."
+   ],
+   "propositions": [
+    "Le dépôt légal",
+    "Le droit d'auteur",
+    "L'ISBN",
+    "Le copyright"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un roman français de 1969.",
+    "Mon auteur s'impose une contrainte folle, du début à la fin.",
+    "Il n'y a pas une seule lettre E dans tout mon texte.",
+    "Georges Perec m'a écrit."
+   ],
+   "propositions": [
+    "La Disparition",
+    "Les Choses",
+    "W ou le souvenir d'enfance",
+    "La Vie mode d'emploi"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un groupe d'écrivains fondé en 1960.",
+    "Mes membres aiment écrire avec des contraintes.",
+    "Raymond Queneau et Georges Perec en ont fait partie.",
+    "Mon nom veut dire « Ouvroir de littérature potentielle »."
+   ],
+   "propositions": [
+    "L'Oulipo",
+    "La Pléiade",
+    "L'Académie française",
+    "Le Parnasse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une salle des monastères du Moyen Âge.",
+    "Des moines y travaillaient en silence, penchés sur leurs pupitres.",
+    "On y recopiait les livres à la main, avant l'imprimerie.",
+    "Mon nom vient du verbe latin qui veut dire « écrire »."
+   ],
+   "propositions": [
+    "Le scriptorium",
+    "Le réfectoire",
+    "Le cloître",
+    "La crypte"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un savant français né en 1790.",
+    "J'ai longuement étudié la pierre de Rosette.",
+    "En 1822, j'ai percé le secret d'une écriture très ancienne.",
+    "J'ai déchiffré les hiéroglyphes égyptiens."
+   ],
+   "propositions": [
+    "Champollion",
+    "Napoléon",
+    "Pasteur",
+    "Buffon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Nous sommes deux frères allemands.",
+    "Savants de la langue, nous avons commencé un immense dictionnaire.",
+    "Au XIXe siècle, nous avons recueilli des contes populaires.",
+    "Hansel et Gretel, c'est nous qui l'avons publié."
+   ],
+   "propositions": [
+    "Les frères Grimm",
+    "Les frères Lumière",
+    "Les frères Montgolfier",
+    "Les frères Goncourt"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une science des mots.",
+    "Je raconte d'où vient chaque mot et comment il a changé.",
+    "Grâce à moi, on sait que « bibliothèque » vient du grec « biblion », le livre.",
+    "Mon nom vient du grec « etumos », qui veut dire « vrai »."
+   ],
+   "propositions": [
+    "L'étymologie",
+    "La grammaire",
+    "La conjugaison",
+    "La phonétique"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une pièce de théâtre jouée pour la première fois en 1897.",
+    "Mon héros est un poète qui manie l'épée, au grand cœur.",
+    "Il prête ses mots à un autre pour séduire Roxane.",
+    "Edmond Rostand m'a écrite, et mon héros a un très grand nez."
+   ],
+   "propositions": [
+    "Cyrano de Bergerac",
+    "Le Cid",
+    "Ruy Blas",
+    "Lorenzaccio"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-lf-b01",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis une liste que tout écolier apprend par cœur.",
+    "En français, je compte 26 membres.",
+    "Mon nom vient du grec, de mes deux premiers membres là-bas.",
+    "Alpha et bêta m'ont donné mon nom."
+   ],
+   "propositions": [
+    "L'alphabet",
+    "Le vocabulaire",
+    "La grammaire",
+    "L'orthographe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "bibliotheque-lf-b02",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis une petite étiquette, souvent illustrée.",
+    "On me colle à l'intérieur de la couverture d'un livre.",
+    "Je dis à qui appartient le livre.",
+    "Mon nom latin veut dire « parmi les livres de »."
+   ],
+   "propositions": [
+    "L'ex-libris",
+    "Le colophon",
+    "L'errata",
+    "Le frontispice"
+   ],
+   "bonne": 0
+  }
+ ]
+}

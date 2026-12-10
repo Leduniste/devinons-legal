@@ -1,0 +1,1266 @@
+{
+ "_lisezmoi": "Énigmes du Studio des Films Perdus (carte des mondes), thème cinéma (métiers, matériel, histoire du cinéma muet), musique (instruments, notes, orchestre), bande dessinée et jeux ; rien de protégé : ni personnage, ni œuvre récente. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de Fondu Fortissimo. 16 étapes dont 4 énigmes : 12 énigmes d'étape et 2 de boss par niveau (Enigme.minimumPourEtapes(4) et Enigme.minimumBossParNiveau). Contrôle : test/domain/carte/enigmes_test.dart et test/features/carte/monde_studio_test.dart. À faire juger : studio-pm-04 (harpe de concert : 46 ou 47 cordes, dit « souvent plus de quarante »), studio-lf-04 (thérémine : inventé vers 1919-1920 en Russie soviétique), studio-cm-05 (la Mostra de Venise est aussi au bord de la mer, l'Adriatique : le 4e indice tranche), studio-lf-b02 (Angoulême : festival fin janvier, dates de quelques années à revérifier).",
+ "monde": "studio",
+ "enigmes": [
+  {
+   "id": "studio-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me tape juste avant de filmer.",
+    "J'ai une grande bouche qui s'ouvre et qui se ferme.",
+    "On écrit sur moi le numéro de la scène.",
+    "Clac ! Je fais du bruit, et on crie « Action ! »."
+   ],
+   "propositions": [
+    "Le clap",
+    "Le micro",
+    "La caméra",
+    "Le projecteur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument qu'on frappe.",
+    "On me tape avec des baguettes ou avec les mains.",
+    "J'ai une peau bien tendue sur le dessus.",
+    "Boum, boum ! Dans la fanfare, je donne le rythme."
+   ],
+   "propositions": [
+    "Le tambour",
+    "La flûte",
+    "Le violon",
+    "La trompette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un petit grain de maïs.",
+    "Quand je chauffe, je saute dans la casserole.",
+    "Je deviens tout blanc et tout léger.",
+    "On me mange souvent au cinéma, dans un grand cornet."
+   ],
+   "propositions": [
+    "Le pop-corn",
+    "Le riz",
+    "La cacahuète",
+    "La chips"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai des touches noires et des touches blanches.",
+    "On joue de moi assis sur un tabouret, avec les dix doigts.",
+    "Je suis souvent très lourd et très grand.",
+    "Dans ma caisse, des petits marteaux tapent sur des cordes."
+   ],
+   "propositions": [
+    "Le piano",
+    "L'accordéon",
+    "La guitare",
+    "Le xylophone"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai six cordes, le plus souvent.",
+    "On me pince avec les doigts ou avec un médiator.",
+    "J'ai un grand trou rond au milieu de mon ventre en bois.",
+    "On me tient contre soi pour chanter autour d'un feu de camp."
+   ],
+   "propositions": [
+    "La guitare",
+    "Le violon",
+    "La harpe",
+    "Le piano"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis grand, tout blanc et tout plat.",
+    "Dans la salle, tout le monde me regarde.",
+    "Le projecteur envoie sa lumière sur moi.",
+    "Au cinéma, le film s'affiche sur moi."
+   ],
+   "propositions": [
+    "L'écran",
+    "Le rideau",
+    "Le tableau",
+    "Le mur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Nous sommes de petits cubes.",
+    "Nous avons six faces.",
+    "Sur nos faces, il y a des points, de 1 à 6.",
+    "On nous lance pour savoir de combien de cases avancer."
+   ],
+   "propositions": [
+    "Les dés",
+    "Les dominos",
+    "Les billes",
+    "Les cartes"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument en métal doré.",
+    "On souffle dans mon embouchure.",
+    "J'ai trois pistons qu'on appuie avec les doigts.",
+    "Ta-ta-ta-taaa ! J'ouvre souvent les défilés."
+   ],
+   "propositions": [
+    "La trompette",
+    "La flûte",
+    "Le tambour",
+    "Le triangle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je regarde tout avec mon gros œil rond.",
+    "On me pose souvent sur un pied à trois jambes.",
+    "Le cadreur me fait tourner pour suivre les acteurs.",
+    "C'est moi qui filme les images du film."
+   ],
+   "propositions": [
+    "La caméra",
+    "Le micro",
+    "Le projecteur",
+    "La télévision"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis debout devant tous les musiciens.",
+    "Je tourne le dos au public.",
+    "J'ai une petite baguette à la main.",
+    "Je montre aux musiciens quand jouer plus fort ou moins fort."
+   ],
+   "propositions": [
+    "Le chef d'orchestre",
+    "Le pianiste",
+    "Le chanteur",
+    "Le batteur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-11",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un film, mais sans vrais acteurs.",
+    "Mes personnages sont dessinés.",
+    "Autrefois, on me dessinait image par image, à la main.",
+    "Les enfants me regardent souvent à la télévision."
+   ],
+   "propositions": [
+    "Le dessin animé",
+    "Le documentaire",
+    "Le journal télévisé",
+    "La météo"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-12",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis petit et je ressemble à une glace en cornet.",
+    "On me tient près de la bouche.",
+    "Grâce à moi, une voix devient plus forte dans les haut-parleurs.",
+    "Sur scène, le chanteur chante dans moi."
+   ],
+   "propositions": [
+    "Le micro",
+    "La flûte",
+    "Le téléphone",
+    "Le casque"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-b01",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis dans une petite cabine, au fond de la salle.",
+    "Je fais tourner de grandes bobines.",
+    "Ma lumière traverse toute la salle dans le noir.",
+    "C'est moi qui envoie le film sur l'écran."
+   ],
+   "propositions": [
+    "Le projecteur",
+    "La caméra",
+    "La lampe de poche",
+    "Le phare"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pc-b02",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis fait de lames de bois ou de métal.",
+    "Mes lames sont rangées de la plus grande à la plus petite.",
+    "On me tape avec deux petites baguettes à boules.",
+    "Je fais ding-ding-ding… et mon nom commence par un X !"
+   ],
+   "propositions": [
+    "Le xylophone",
+    "Le tambour",
+    "Le piano",
+    "La harpe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument en bois.",
+    "J'ai quatre cordes.",
+    "On me frotte avec un archet.",
+    "On me cale sous le menton pour jouer, et je suis plus petit que le violoncelle."
+   ],
+   "propositions": [
+    "Le violon",
+    "La guitare",
+    "La harpe",
+    "La contrebasse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Nous sommes sept et nous avons de tout petits noms.",
+    "Nous montons comme un escalier : do, ré, mi…",
+    "On nous écrit sur cinq lignes, qu'on appelle la portée.",
+    "Le musicien nous lit sur sa partition pour savoir quoi jouer."
+   ],
+   "propositions": [
+    "Les notes de musique",
+    "Les lettres",
+    "Les chiffres",
+    "Les couleurs"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je raconte une histoire avec des images.",
+    "Mes images sont rangées les unes à côté des autres.",
+    "Les personnages parlent dans des bulles.",
+    "On m'appelle aussi le « neuvième art »."
+   ],
+   "propositions": [
+    "La bande dessinée",
+    "Le roman",
+    "Le dessin animé",
+    "Le magazine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un grand instrument en forme de triangle.",
+    "J'ai beaucoup de cordes : souvent plus de quarante.",
+    "On me pince avec les doigts des deux mains.",
+    "Dans les vieux tableaux, les anges jouent souvent de moi."
+   ],
+   "propositions": [
+    "La harpe",
+    "La guitare",
+    "Le violon",
+    "La lyre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je me joue à deux, sur un plateau de 64 cases.",
+    "Mes cases sont noires et blanches.",
+    "J'ai un roi, une dame, des fous et des cavaliers.",
+    "Pour gagner, il faut mettre le roi « échec et mat »."
+   ],
+   "propositions": [
+    "Les échecs",
+    "Les dames",
+    "Le jeu de l'oie",
+    "Les petits chevaux"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument qu'on porte devant soi, avec des bretelles.",
+    "On m'ouvre et on me ferme comme un soufflet.",
+    "J'ai des boutons ou un petit clavier.",
+    "On m'entend souvent au bal musette."
+   ],
+   "propositions": [
+    "L'accordéon",
+    "Le piano",
+    "La cornemuse",
+    "L'harmonica"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "On me lit en bas de l'écran.",
+    "Je traduis ce que disent les acteurs dans une autre langue.",
+    "Grâce à moi, on peut voir un film étranger en version originale.",
+    "Je suis écrit en petites lignes blanches ou jaunes."
+   ],
+   "propositions": [
+    "Les sous-titres",
+    "Le générique",
+    "L'affiche",
+    "Le scénario"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'arrive au tout début ou à la toute fin du film.",
+    "Je fais défiler beaucoup de noms.",
+    "J'ai souvent une musique bien à moi.",
+    "J'annonce les acteurs et tous ceux qui ont fabriqué le film."
+   ],
+   "propositions": [
+    "Le générique",
+    "La bande-annonce",
+    "L'entracte",
+    "Le clap"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un tout petit film.",
+    "Je montre quelques morceaux d'un film qui va sortir.",
+    "On me voit au cinéma avant le film, ou sur Internet.",
+    "Je présente un film en avant-première, en deux minutes à peine."
+   ],
+   "propositions": [
+    "La bande-annonce",
+    "Le générique",
+    "Le court-métrage",
+    "Le dessin animé"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument à vent, souvent en plastique ou en bois.",
+    "On souffle dans mon bec.",
+    "J'ai des petits trous qu'on bouche avec les doigts.",
+    "Beaucoup d'enfants apprennent à jouer avec moi à l'école."
+   ],
+   "propositions": [
+    "La flûte à bec",
+    "La trompette",
+    "L'harmonica",
+    "Le saxophone"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-11",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un jeu de plateau très ancien.",
+    "On avance ses pions en lançant deux dés.",
+    "Mon parcours a 63 cases, en spirale.",
+    "Sur certaines cases, un oiseau blanc te fait avancer encore."
+   ],
+   "propositions": [
+    "Le jeu de l'oie",
+    "Les échecs",
+    "Les dames",
+    "Les petits chevaux"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-12",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je ne bouge pas, mais je suis derrière les acteurs.",
+    "Je peux être une rue, une forêt ou un château.",
+    "Au studio, on me fabrique en bois, en carton ou en tissu peint.",
+    "Je fais croire qu'on est ailleurs."
+   ],
+   "propositions": [
+    "Le décor",
+    "Le costume",
+    "Le maquillage",
+    "Le scénario"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-b01",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "J'ai été inventé à la fin du 19e siècle.",
+    "On m'appelle aussi le « septième art ».",
+    "Je fais défiler des images très vite pour qu'elles bougent.",
+    "On va me voir dans une grande salle, dans le noir."
+   ],
+   "propositions": [
+    "Le cinéma",
+    "Le théâtre",
+    "La télévision",
+    "La photographie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pm-b02",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un ensemble de tambours et de cymbales.",
+    "On joue de moi assis, avec deux baguettes.",
+    "J'ai une grosse caisse qu'on frappe avec une pédale.",
+    "Dans un groupe de rock, je donne le rythme."
+   ],
+   "propositions": [
+    "La batterie",
+    "Le piano",
+    "Le xylophone",
+    "La guitare électrique"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Nous étions deux frères, et nous vivions à Lyon.",
+    "Notre nom de famille fait penser à la clarté.",
+    "En 1895, à Paris, nous avons montré des films à un public qui payait sa place.",
+    "Nous avons inventé le cinématographe."
+   ],
+   "propositions": [
+    "Les frères Lumière",
+    "Les frères Montgolfier",
+    "Les frères Grimm",
+    "Les frères Wright"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un signe qu'on dessine au début de la portée.",
+    "Je ressemble à une jolie boucle qui s'enroule.",
+    "Je dis sur quelle ligne se trouve une certaine note.",
+    "Mon nom est aussi celui d'une note : la cinquième de la gamme de do."
+   ],
+   "propositions": [
+    "La clé de sol",
+    "La clé de fa",
+    "Le bémol",
+    "Le dièse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis en métal, mais je fais partie de la famille des bois.",
+    "J'ai une anche, comme la clarinette.",
+    "Je porte le nom de mon inventeur, le Belge Adolphe Sax.",
+    "Je suis courbé comme une grande pipe, et le jazz m'adore."
+   ],
+   "propositions": [
+    "Le saxophone",
+    "La trompette",
+    "Le trombone",
+    "La clarinette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je permets d'entendre un film étranger dans ta langue.",
+    "Des comédiens prêtent leur voix à d'autres.",
+    "On m'enregistre en studio, en regardant les images.",
+    "Je remplace les voix d'origine par d'autres voix."
+   ],
+   "propositions": [
+    "Le doublage",
+    "Le sous-titrage",
+    "Le bruitage",
+    "Le montage"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je travaille après le tournage.",
+    "Je choisis les meilleures prises.",
+    "Je colle les scènes les unes après les autres, dans le bon ordre.",
+    "Autrefois, on me faisait avec des ciseaux et de la colle, sur la pellicule."
+   ],
+   "propositions": [
+    "Le montage",
+    "Le doublage",
+    "Le casting",
+    "Le cadrage"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Nous sommes parfois plus de quatre-vingts.",
+    "Nous sommes rangés par familles : cordes, bois, cuivres et percussions.",
+    "Nous suivons tous la baguette d'une seule personne.",
+    "Nous jouons ensemble les grandes œuvres de la musique classique."
+   ],
+   "propositions": [
+    "L'orchestre symphonique",
+    "La fanfare",
+    "La chorale",
+    "Le quatuor"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un long ruban qu'on enroule.",
+    "J'ai des petits trous sur les bords.",
+    "Sur moi, il y a des milliers de petites images.",
+    "Avant le numérique, les films étaient enregistrés sur moi."
+   ],
+   "propositions": [
+    "La pellicule",
+    "La cassette",
+    "Le disque",
+    "La clé USB"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un petit cadre.",
+    "Sur une page, nous sommes plusieurs, côte à côte.",
+    "Entre nous, il y a un mince espace blanc.",
+    "Chacune de nous contient une image de la bande dessinée."
+   ],
+   "propositions": [
+    "La case",
+    "La bulle",
+    "La planche",
+    "L'album"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je fais tic, tac, tic, tac.",
+    "Je ne suis pourtant pas une horloge.",
+    "J'ai souvent un petit balancier qui va de gauche à droite.",
+    "J'aide le musicien à garder le bon tempo."
+   ],
+   "propositions": [
+    "Le métronome",
+    "Le diapason",
+    "Le chronomètre",
+    "Le pupitre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je ressemble à une petite fourche en métal.",
+    "Quand on me tape, je vibre longtemps.",
+    "Je donne toujours la même note : le la.",
+    "Les musiciens se servent de moi pour accorder leur instrument."
+   ],
+   "propositions": [
+    "Le diapason",
+    "Le métronome",
+    "Le triangle",
+    "Le sifflet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-11",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Dans une boîte classique, nous sommes 28.",
+    "Chacun de nous a deux moitiés, avec des points.",
+    "On nous pose bout à bout, le même nombre contre le même nombre.",
+    "Alignés debout, nous pouvons tomber les uns après les autres !"
+   ],
+   "propositions": [
+    "Les dominos",
+    "Les dés",
+    "Les cartes",
+    "Les billes"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-12",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "J'arrive au milieu d'un spectacle ou d'un très long film.",
+    "Pendant moi, on peut se lever et se dégourdir les jambes.",
+    "Autrefois, au cinéma, on vendait des glaces pendant moi.",
+    "Je suis la pause entre deux parties."
+   ],
+   "propositions": [
+    "L'entracte",
+    "Le générique",
+    "Le rappel",
+    "Le prologue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-b01",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Avant moi, on n'entendait pas les acteurs.",
+    "Dans la salle, un pianiste jouait pour accompagner les images.",
+    "Je suis arrivé à la fin des années 1920.",
+    "Avec moi, les acteurs parlent enfin à l'écran."
+   ],
+   "propositions": [
+    "Le cinéma parlant",
+    "Le cinéma muet",
+    "La télévision",
+    "La radio"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-pt-b02",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis faite de papier, ou je m'affiche sur un écran.",
+    "Sur moi, il y a des lignes et des petits ronds noirs ou blancs.",
+    "Le musicien me pose sur un pupitre.",
+    "Je contiens toute la musique écrite d'un morceau."
+   ],
+   "propositions": [
+    "La partition",
+    "Le livret",
+    "Le parchemin",
+    "L'affiche"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Dans une bande dessinée, je suis souvent toute ronde ou nuageuse.",
+    "Une petite pointe montre qui parle.",
+    "Mon nom savant est « phylactère ».",
+    "C'est à l'intérieur de moi qu'on écrit ce que disent les personnages."
+   ],
+   "propositions": [
+    "La bulle",
+    "La case",
+    "La planche",
+    "La vignette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un mouvement de la caméra.",
+    "On pose souvent la caméra sur un petit chariot.",
+    "Le chariot roule sur des rails, comme un petit train.",
+    "La caméra avance, recule ou suit les acteurs en se déplaçant."
+   ],
+   "propositions": [
+    "Le travelling",
+    "Le zoom",
+    "Le gros plan",
+    "Le fondu"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une façon de cadrer une image.",
+    "Avec moi, on voit très bien les émotions.",
+    "Le visage d'un acteur remplit tout l'écran.",
+    "Je suis le contraire du plan d'ensemble."
+   ],
+   "propositions": [
+    "Le gros plan",
+    "Le plan large",
+    "Le travelling",
+    "Le contrechamp"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis de la famille du violon, mais bien plus grand.",
+    "On joue de moi assis, en me tenant entre les genoux.",
+    "Une pique me tient sur le sol.",
+    "Ma voix grave et chaude ressemble à une voix humaine."
+   ],
+   "propositions": [
+    "Le violoncelle",
+    "La contrebasse",
+    "L'alto",
+    "La viole"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une grande fête du cinéma, chaque année au printemps.",
+    "J'ai lieu au bord de la Méditerranée.",
+    "Les stars y montent les marches, sur un tapis rouge.",
+    "Ma plus belle récompense s'appelle la Palme d'or."
+   ],
+   "propositions": [
+    "Le Festival de Cannes",
+    "Les César",
+    "Le Festival d'Avignon",
+    "La Mostra de Venise"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une suite de notes.",
+    "Je monte ou je descends, note après note.",
+    "Do, ré, mi, fa, sol, la, si, do : c'est moi, en do majeur.",
+    "Les pianistes me répètent tous les jours pour s'exercer."
+   ],
+   "propositions": [
+    "La gamme",
+    "L'accord",
+    "La mélodie",
+    "Le refrain"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je ressemble à une bande dessinée, mais on ne me vend pas en librairie.",
+    "On me dessine avant de tourner un film.",
+    "Chaque case montre un plan, avec la place de la caméra.",
+    "Je sers de plan de route au réalisateur."
+   ],
+   "propositions": [
+    "Le storyboard",
+    "Le scénario",
+    "Le synopsis",
+    "L'affiche"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un jouet optique du 19e siècle.",
+    "Je suis un cylindre qui tourne, percé de fentes.",
+    "En regardant par mes fentes, les dessins semblent bouger.",
+    "Je suis un ancêtre du dessin animé, et mon nom finit par « trope »."
+   ],
+   "propositions": [
+    "Le zootrope",
+    "Le kaléidoscope",
+    "Le télescope",
+    "La lanterne magique"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Nous sommes un petit groupe de musiciens.",
+    "Notre forme la plus connue : deux violons, un alto et un violoncelle.",
+    "Joseph Haydn a écrit beaucoup de musique pour nous.",
+    "Nous sommes quatre, ni plus ni moins."
+   ],
+   "propositions": [
+    "Le quatuor",
+    "Le trio",
+    "Le quintette",
+    "Le duo"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un jeu de logique sur une grille.",
+    "Ma grille fait neuf cases sur neuf.",
+    "Chaque ligne, chaque colonne et chaque carré doit avoir les chiffres de 1 à 9.",
+    "Mon nom vient du japonais."
+   ],
+   "propositions": [
+    "Le sudoku",
+    "Les mots croisés",
+    "Le tangram",
+    "Le morpion"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-11",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une figure du jeu de cartes.",
+    "Je suis la plus petite des figures : juste avant moi, il y a le dix.",
+    "Au-dessus de moi viennent la dame, puis le roi.",
+    "Je représente un jeune serviteur ; en anglais, ma lettre est le J."
+   ],
+   "propositions": [
+    "Le valet",
+    "La dame",
+    "Le roi",
+    "L'as"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-12",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je ne monte pas toujours sur scène.",
+    "J'invente la musique et je l'écris sur des partitions.",
+    "Mozart et Beethoven en sont deux très célèbres.",
+    "Au cinéma, je crée la musique du film."
+   ],
+   "propositions": [
+    "Le compositeur",
+    "Le chef d'orchestre",
+    "Le parolier",
+    "Le luthier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-b01",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je travaille le bois avec beaucoup de patience.",
+    "Je fabrique des instruments à cordes.",
+    "Violons, guitares et violoncelles sortent de mon atelier.",
+    "Crémone, en Italie, est une ville célèbre pour mon métier."
+   ],
+   "propositions": [
+    "Le luthier",
+    "Le facteur d'orgues",
+    "L'ébéniste",
+    "Le compositeur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-cm-b02",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis bien plus vieille que le cinéma.",
+    "J'existais déjà au 17e siècle.",
+    "Je projette des images peintes sur des plaques de verre.",
+    "Une bougie ou une lampe brille à l'intérieur de moi."
+   ],
+   "propositions": [
+    "La lanterne magique",
+    "Le zootrope",
+    "Le phonographe",
+    "L'appareil photo"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je travaille pour le cinéma, mais on ne me voit jamais à l'écran.",
+    "Deux moitiés de noix de coco me servent à imiter des sabots de cheval.",
+    "Je presse un sachet de fécule pour faire crisser des pas dans la neige.",
+    "Je refais tous les petits bruits du film : les pas, les portes, les froissements."
+   ],
+   "propositions": [
+    "Le bruiteur",
+    "Le doubleur",
+    "Le perchman",
+    "Le monteur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je travaille sur les tournages, mais je dois rester hors du cadre.",
+    "Je tiens à bout de bras une longue tige.",
+    "Au bout de ma tige, un micro tout poilu attrape les voix.",
+    "J'ai les bras musclés, à force de tenir la perche au-dessus des acteurs."
+   ],
+   "propositions": [
+    "Le perchman",
+    "Le cadreur",
+    "Le bruiteur",
+    "Le machiniste"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis l'un des tout premiers appareils à enregistrer et à rejouer des sons.",
+    "Mon inventeur, en 1877, s'appelait Thomas Edison.",
+    "Au début, j'enregistrais sur un cylindre couvert d'une feuille d'étain.",
+    "J'ai souvent un grand pavillon en forme de fleur."
+   ],
+   "propositions": [
+    "Le phonographe",
+    "Le gramophone",
+    "Le télégraphe",
+    "Le magnétophone"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument électronique, né vers 1920, en Russie.",
+    "On joue de moi sans jamais me toucher !",
+    "Les mains bougent près de mes deux antennes.",
+    "Mon son tremblant a servi dans de vieux films de science-fiction, et je porte le nom de mon inventeur."
+   ],
+   "propositions": [
+    "Le thérémine",
+    "Le synthétiseur",
+    "L'orgue électrique",
+    "Les ondes Martenot"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un appareil de Thomas Edison, du début des années 1890.",
+    "Je montre des films, mais à une seule personne à la fois.",
+    "Il faut se pencher sur mon œilleton pour voir les images.",
+    "Je suis un ancêtre du cinéma, d'avant le cinématographe des Lumière."
+   ],
+   "propositions": [
+    "Le kinétoscope",
+    "Le zootrope",
+    "Le praxinoscope",
+    "Le phonographe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un inventeur français du 19e siècle.",
+    "J'ai créé le praxinoscope, un jouet qui fait bouger les dessins.",
+    "En 1892, au musée Grévin, j'ai montré mes « Pantomimes lumineuses ».",
+    "On me considère comme l'un des pères du dessin animé."
+   ],
+   "propositions": [
+    "Émile Reynaud",
+    "Georges Méliès",
+    "Louis Lumière",
+    "Léon Gaumont"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une note qui sert de repère à presque tous les musiciens du monde.",
+    "Je vibre 440 fois par seconde.",
+    "Avant de jouer, l'orchestre s'accorde sur moi.",
+    "Je suis la sixième note de la gamme de do."
+   ],
+   "propositions": [
+    "Le la",
+    "Le do",
+    "Le mi",
+    "Le sol"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument à vent, en bois.",
+    "Je joue avec une anche double, deux petites lamelles de roseau.",
+    "C'est souvent moi qui donne le la à tout l'orchestre.",
+    "Mon nom dit que je suis un « bois » à la voix haute."
+   ],
+   "propositions": [
+    "Le hautbois",
+    "La clarinette",
+    "Le basson",
+    "La flûte traversière"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Au cinéma, je suis une façon de passer d'une image à l'autre.",
+    "L'image s'assombrit doucement jusqu'au noir, ou en sort peu à peu.",
+    "« Enchaîné », je mêle une image à la suivante.",
+    "Je porte le même nom que l'ombre du Studio des Films Perdus."
+   ],
+   "propositions": [
+    "Le fondu",
+    "Le raccord",
+    "Le panoramique",
+    "Le contrechamp"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un mot du langage du cinéma.",
+    "Je réponds toujours à un autre plan, qu'on appelle le champ.",
+    "Quand deux personnages se parlent, on me filme depuis l'autre côté.",
+    "Je montre ce que voit celui qui faisait face à la caméra juste avant."
+   ],
+   "propositions": [
+    "Le contrechamp",
+    "Le travelling",
+    "Le plan-séquence",
+    "Le gros plan"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-11",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un exploit pour toute une équipe de tournage.",
+    "Avec moi, la caméra ne s'arrête jamais de tourner.",
+    "Toute une scène est filmée d'un seul coup, sans aucune coupure.",
+    "Le monteur n'a rien à couper : je suis d'un seul tenant."
+   ],
+   "propositions": [
+    "Le plan-séquence",
+    "Le travelling",
+    "Le fondu",
+    "Le champ-contrechamp"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une page entière de bande dessinée.",
+    "Je contiens plusieurs bandes, et chaque bande contient des cases.",
+    "Les dessinateurs me dessinent souvent en grand, puis on me réduit pour l'imprimer.",
+    "Mon nom fait penser à un morceau de bois bien plat."
+   ],
+   "propositions": [
+    "La planche",
+    "La case",
+    "La bulle",
+    "La vignette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-b01",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "J'étais magicien avant de faire du cinéma.",
+    "J'ai construit un studio tout en verre à Montreuil, près de Paris.",
+    "Je suis l'un des pionniers des trucages au cinéma.",
+    "En 1902, dans un de mes films, une fusée atterrit dans l'œil de la Lune."
+   ],
+   "propositions": [
+    "Georges Méliès",
+    "Louis Lumière",
+    "Charles Pathé",
+    "Léon Gaumont"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "studio-lf-b02",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un grand festival, chaque année à la fin du mois de janvier.",
+    "Je me tiens dans une ville de Charente.",
+    "Des milliers de lecteurs viennent y rencontrer des autrices et des auteurs.",
+    "Je suis le plus célèbre festival de bande dessinée de France."
+   ],
+   "propositions": [
+    "Le Festival d'Angoulême",
+    "Le Festival de Cannes",
+    "Les Vieilles Charrues",
+    "Le Festival d'Avignon"
+   ],
+   "bonne": 0
+  }
+ ]
+}

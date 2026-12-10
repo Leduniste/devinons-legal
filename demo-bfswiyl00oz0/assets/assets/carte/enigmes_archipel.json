@@ -1,0 +1,1626 @@
+{
+ "_lisezmoi": "Énigmes de l'Archipel des Énigmes (carte des mondes), thème mers, îles, explorateurs, pirates et animaux marins. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie (Enigme.melangee), la bonne réponse tombe donc à une place différente à chaque fois. « boss »: true = coup final du Kraken Kiskoi. Contrôle : test/domain/carte/enigmes_test.dart. Énigmes à faire juger : voir enigmes_douteuses dans le rapport de l'agent BB. Passage à 12 étapes (07/11) : 3 énigmes d'étape par monde, donc 9 énigmes d'étape au moins par niveau (2 de plus par niveau) ; à faire juger : voir le rapport de l'agent mondes-12-etapes.",
+ "monde": "archipel",
+ "enigmes": [
+  {
+   "id": "archipel-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je vis dans la mer, mais je ne suis pas un poisson.",
+    "Je respire de l'air par un trou sur ma tête.",
+    "J'adore sauter hors de l'eau et jouer avec les vagues.",
+    "Je suis gris, avec un long museau, et je parle en sifflant."
+   ],
+   "propositions": [
+    "Le dauphin",
+    "Le requin",
+    "Le poulpe",
+    "Le crabe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai dix pattes.",
+    "Mon dos est couvert d'une carapace dure.",
+    "Devant, j'ai deux grosses pinces.",
+    "Je marche de côté sur la plage."
+   ],
+   "propositions": [
+    "Le crabe",
+    "L'escargot",
+    "La tortue",
+    "L'étoile de mer"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je vis sur les rochers et au fond de la mer.",
+    "Je n'ai ni tête ni queue.",
+    "J'ai souvent cinq bras.",
+    "Je porte le nom d'une chose qui brille dans le ciel la nuit."
+   ],
+   "propositions": [
+    "L'étoile de mer",
+    "La méduse",
+    "L'oursin",
+    "Le crabe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis une grande tour au bord de la mer.",
+    "La nuit, ma lumière tourne.",
+    "Je montre aux bateaux où sont les rochers.",
+    "Grâce à moi, les marins ne se perdent pas dans le noir."
+   ],
+   "propositions": [
+    "Le phare",
+    "Le château",
+    "Le moulin",
+    "La grue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un grand poisson.",
+    "Un aileron dépasse de l'eau quand je nage.",
+    "J'ai plusieurs rangées de dents pointues.",
+    "Quand je perds une dent, une autre la remplace."
+   ],
+   "propositions": [
+    "Le requin",
+    "Le dauphin",
+    "Le poisson rouge",
+    "L'hippocampe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je nage dans les mers chaudes.",
+    "Je porte une carapace sur le dos.",
+    "Je ponds mes œufs dans le sable des plages.",
+    "Mes bébés courent vers la mer dès qu'ils sortent de l'œuf."
+   ],
+   "propositions": [
+    "La tortue de mer",
+    "Le crabe",
+    "Le crocodile",
+    "Le homard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un oiseau au bec crochu.",
+    "Mes plumes sont souvent très colorées.",
+    "Je peux répéter des mots que j'entends.",
+    "Dans les histoires, je suis sur l'épaule du capitaine pirate."
+   ],
+   "propositions": [
+    "Le perroquet",
+    "La mouette",
+    "Le pingouin",
+    "Le hibou"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-11",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un oiseau qui vit au bord de la mer.",
+    "Je crie très fort au-dessus du port.",
+    "J'adore suivre les bateaux de pêche pour attraper un poisson.",
+    "Je suis blanche et grise, et je plane au-dessus des vagues."
+   ],
+   "propositions": [
+    "La mouette",
+    "Le moineau",
+    "Le perroquet",
+    "La poule"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-12",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me trouve sur la plage, à marée basse.",
+    "Avant, j'étais la maison d'un petit animal de la mer.",
+    "Si tu me colles contre ton oreille, on dit que tu entends la mer.",
+    "Je suis dur, souvent en spirale, et on aime me ramasser."
+   ],
+   "propositions": [
+    "Le coquillage",
+    "Le caillou",
+    "La plume",
+    "Le bâton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-08",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "On me cache souvent dans un coffre.",
+    "Les pirates dessinent une carte pour me retrouver.",
+    "Une croix marque l'endroit où je suis enterré.",
+    "Je suis fait de pièces d'or et de bijoux."
+   ],
+   "propositions": [
+    "Le trésor",
+    "Le sable",
+    "La bouteille",
+    "Le pique-nique"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-09",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je vis dans tous les océans.",
+    "Je ne suis pas un poisson : je respire de l'air.",
+    "Je souffle un grand jet d'eau par le dessus de ma tête.",
+    "La plus grande de ma famille est le plus gros animal du monde."
+   ],
+   "propositions": [
+    "La baleine",
+    "Le requin",
+    "Le thon",
+    "La pieuvre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-10",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "J'habite au fond de la mer.",
+    "J'ai huit bras couverts de ventouses.",
+    "Je crache de l'encre pour me cacher.",
+    "On m'appelle aussi le poulpe."
+   ],
+   "propositions": [
+    "La pieuvre",
+    "La méduse",
+    "L'oursin",
+    "Le homard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "On me prend souvent pour une plante ou pour un caillou.",
+    "Je suis pourtant un animal.",
+    "Je construis des récifs dans les mers chaudes.",
+    "La Grande Barrière, en Australie, est faite de moi."
+   ],
+   "propositions": [
+    "Le corail",
+    "L'algue",
+    "Le galet",
+    "Le sable"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un petit poisson qui nage debout.",
+    "Je m'accroche aux algues avec ma queue.",
+    "Ma tête ressemble à celle d'un cheval.",
+    "Chez moi, c'est le papa qui porte les bébés dans sa poche."
+   ],
+   "propositions": [
+    "L'hippocampe",
+    "Le poisson-clown",
+    "L'anguille",
+    "Le poisson-lune"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je vis dans les récifs de corail.",
+    "Je me cache entre les tentacules d'une anémone, qui ne me pique pas.",
+    "Je suis orange avec des bandes blanches.",
+    "Le héros du film « Le Monde de Nemo » est l'un des nôtres."
+   ],
+   "propositions": [
+    "Le poisson-clown",
+    "Le poisson rouge",
+    "Le poisson-chat",
+    "Le mérou"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un navigateur du XVe siècle.",
+    "Je voulais rejoindre l'Asie en partant vers l'ouest.",
+    "Mes trois navires s'appelaient la Niña, la Pinta et la Santa María.",
+    "En 1492, j'arrive en Amérique sans le savoir."
+   ],
+   "propositions": [
+    "Christophe Colomb",
+    "Marco Polo",
+    "Jacques Cartier",
+    "James Cook"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Les marins se servent de moi depuis des siècles.",
+    "Mon aiguille est aimantée.",
+    "Je montre toujours le nord.",
+    "Avec moi, impossible de perdre le cap."
+   ],
+   "propositions": [
+    "La boussole",
+    "La montre",
+    "La longue-vue",
+    "Le gouvernail"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis plus grand que tous les continents réunis.",
+    "Je baigne l'Asie, l'Océanie et les Amériques.",
+    "Magellan m'a donné mon nom parce qu'il m'a trouvé calme.",
+    "Je suis le plus grand océan de la Terre."
+   ],
+   "propositions": [
+    "L'océan Pacifique",
+    "L'océan Atlantique",
+    "L'océan Indien",
+    "L'océan Arctique"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Mon corps est fait presque entièrement d'eau.",
+    "Je n'ai ni cerveau ni cœur.",
+    "Je flotte comme une cloche transparente.",
+    "Mes longs filaments peuvent piquer les baigneurs."
+   ],
+   "propositions": [
+    "La méduse",
+    "La pieuvre",
+    "L'oursin",
+    "La raie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-11",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis lourde et faite de métal.",
+    "On me jette à l'eau au bout d'une longue chaîne.",
+    "Je m'accroche au fond pour que le bateau ne parte pas.",
+    "Les marins me dessinent souvent en tatouage sur leur bras."
+   ],
+   "propositions": [
+    "L'ancre",
+    "La voile",
+    "Le gouvernail",
+    "La rame"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-12",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Deux fois par jour, sur nos côtes de l'Atlantique, je monte puis je descends.",
+    "C'est surtout la Lune qui m'attire.",
+    "Quand je suis basse, on peut aller chercher des coquillages loin sur la plage.",
+    "Haute ou basse, je change le bord de la mer."
+   ],
+   "propositions": [
+    "La marée",
+    "Le vent",
+    "La vague",
+    "Le courant"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-08",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un personnage de roman.",
+    "Après un naufrage, je vis seul sur une île pendant des années.",
+    "Mon auteur s'appelle Daniel Defoe.",
+    "Mon compagnon s'appelle Vendredi."
+   ],
+   "propositions": [
+    "Robinson Crusoé",
+    "Peter Pan",
+    "Sinbad le marin",
+    "Gulliver"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-09",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je vis dans les eaux glacées de l'Arctique.",
+    "Je suis une baleine à dents.",
+    "Une longue défense torsadée sort de ma bouche.",
+    "On m'appelle la « licorne des mers »."
+   ],
+   "propositions": [
+    "Le narval",
+    "Le morse",
+    "Le phoque",
+    "Le béluga"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-10",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un pirate de livre et de dessin animé.",
+    "J'ai très peur d'un crocodile qui fait tic-tac.",
+    "À la place d'une main, j'ai un crochet.",
+    "Mon ennemi juré s'appelle Peter Pan."
+   ],
+   "propositions": [
+    "Le capitaine Crochet",
+    "Barbe Noire",
+    "Barbe Rouge",
+    "Long John Silver"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un navigateur portugais au service de l'Espagne.",
+    "Je pars en 1519 avec cinq navires vers l'ouest.",
+    "Un détroit au sud de l'Amérique porte mon nom.",
+    "Mon expédition fait le premier tour du monde, mais je meurs en route."
+   ],
+   "propositions": [
+    "Magellan",
+    "Vasco de Gama",
+    "Christophe Colomb",
+    "James Cook"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je navigue sous les mers, mais je n'ai jamais existé.",
+    "Mon capitaine s'appelle Nemo.",
+    "On me découvre dans « Vingt Mille Lieues sous les mers ».",
+    "Jules Verne m'a inventé en 1869."
+   ],
+   "propositions": [
+    "Le Nautilus",
+    "Le Titanic",
+    "Le Hollandais volant",
+    "La Calypso"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un officier de marine français.",
+    "Avec Émile Gagnan, j'ai mis au point un scaphandre autonome.",
+    "Mon navire s'appelait la Calypso.",
+    "On me reconnaissait à mon bonnet rouge."
+   ],
+   "propositions": [
+    "Jacques-Yves Cousteau",
+    "Éric Tabarly",
+    "Paul-Émile Victor",
+    "Alain Bombard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un courant marin.",
+    "Je nais près du golfe du Mexique.",
+    "Je transporte de l'eau chaude à travers l'Atlantique.",
+    "On dit que je rends l'hiver plus doux sur les côtes d'Europe."
+   ],
+   "propositions": [
+    "Le Gulf Stream",
+    "El Niño",
+    "Le courant de Humboldt",
+    "Le Kuroshio"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Malgré mon nom, je suis en fait un lac salé.",
+    "Mes rives sont le point le plus bas des terres émergées.",
+    "Mon eau est si salée qu'on y flotte sans effort.",
+    "Mon nom vient de ce qu'aucun poisson ne peut y vivre."
+   ],
+   "propositions": [
+    "La mer Morte",
+    "La mer Rouge",
+    "La mer Caspienne",
+    "La mer Noire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un oiseau de mer.",
+    "Mes ailes peuvent dépasser trois mètres d'envergure.",
+    "Je plane des heures au-dessus des océans sans battre des ailes.",
+    "Baudelaire m'a consacré un poème dans « Les Fleurs du mal »."
+   ],
+   "propositions": [
+    "L'albatros",
+    "La mouette",
+    "Le goéland",
+    "Le fou de Bassan"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un pirate du début du XVIIIe siècle.",
+    "Mon vrai nom serait Edward Teach.",
+    "Mon navire s'appelait le Queen Anne's Revenge.",
+    "On raconte que je glissais des mèches fumantes dans ma barbe."
+   ],
+   "propositions": [
+    "Barbe Noire",
+    "Barbe Rouge",
+    "Barbe Bleue",
+    "Le capitaine Crochet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-11",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un groupe d'îles de l'océan Pacifique.",
+    "J'appartiens à l'Équateur.",
+    "Charles Darwin m'a visité et y a eu des idées sur l'évolution.",
+    "On y croise des tortues géantes et des iguanes marins."
+   ],
+   "propositions": [
+    "Les Galápagos",
+    "Les Maldives",
+    "Les Canaries",
+    "Les Açores"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-12",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis le plus grand ensemble de récifs du monde.",
+    "Je longe la côte nord-est de l'Australie.",
+    "Des milliers de poissons colorés vivent chez moi, dont le poisson-clown.",
+    "Je suis faite de corail, sur plus de 2 000 kilomètres."
+   ],
+   "propositions": [
+    "La Grande Barrière de corail",
+    "Le lagon de Bora-Bora",
+    "La baie d'Along",
+    "Le golfe du Mexique"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis un monstre marin des légendes scandinaves.",
+    "On me disait si grand que les marins me prenaient pour une île.",
+    "Mes bras géants pouvaient entraîner un navire par le fond.",
+    "Le calmar géant a sans doute inspiré ma légende."
+   ],
+   "propositions": [
+    "Le Kraken",
+    "Le Léviathan",
+    "Nessie",
+    "Moby Dick"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis une île isolée au milieu du Pacifique.",
+    "J'appartiens au Chili.",
+    "Un navigateur hollandais m'a abordée un jour de fête, en 1722.",
+    "Mes statues géantes de pierre s'appellent les moaï."
+   ],
+   "propositions": [
+    "L'île de Pâques",
+    "Tahiti",
+    "Hawaï",
+    "Madagascar"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis une baleine de roman, publié en 1851.",
+    "Le capitaine Achab me poursuit pour se venger.",
+    "Je suis un cachalot tout blanc.",
+    "Herman Melville m'a inventée."
+   ],
+   "propositions": [
+    "Moby Dick",
+    "Nessie",
+    "Le Kraken",
+    "Willy"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un navigateur portugais.",
+    "J'ai contourné le cap de Bonne-Espérance.",
+    "En 1498, j'arrive à Calicut.",
+    "Je suis le premier Européen à relier l'Europe à l'Inde par la mer."
+   ],
+   "propositions": [
+    "Vasco de Gama",
+    "Bartolomeu Dias",
+    "Pedro Álvares Cabral",
+    "Henri le Navigateur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis le plus grand des animaux à dents.",
+    "Je plonge à plus de 1 000 mètres pour chasser le calmar.",
+    "Mon énorme tête carrée contient une huile, le spermaceti.",
+    "Moby Dick était l'un des miens."
+   ],
+   "propositions": [
+    "Le cachalot",
+    "L'orque",
+    "Le requin-baleine",
+    "La baleine bleue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je forme un long croissant au fond du Pacifique, près de Guam.",
+    "En 1960, le bathyscaphe Trieste m'a atteinte.",
+    "Mon point le plus bas, le Challenger Deep, dépasse 10 900 mètres.",
+    "Je suis l'endroit le plus profond connu des océans."
+   ],
+   "propositions": [
+    "La fosse des Mariannes",
+    "La fosse des Tonga",
+    "Le triangle des Bermudes",
+    "La dorsale atlantique"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un navigateur britannique du XVIIIe siècle.",
+    "J'ai cartographié la Nouvelle-Zélande et l'est de l'Australie.",
+    "Mon navire le plus célèbre s'appelait l'Endeavour.",
+    "Je suis mort à Hawaï en 1779."
+   ],
+   "propositions": [
+    "James Cook",
+    "Francis Drake",
+    "Walter Raleigh",
+    "Abel Tasman"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une zone de l'Atlantique Nord.",
+    "Mes pointes sont Miami, Porto Rico et un archipel britannique.",
+    "On raconte que des navires et des avions y disparaissent.",
+    "Les scientifiques disent que je ne suis pas plus dangereux qu'ailleurs."
+   ],
+   "propositions": [
+    "Le triangle des Bermudes",
+    "La mer des Sargasses",
+    "Le golfe de Gascogne",
+    "Le cap Horn"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis à l'extrême sud de l'Amérique.",
+    "Je me trouve sur une petite île chilienne de la Terre de Feu.",
+    "Les marins redoutent mes tempêtes et mes vagues géantes.",
+    "Me franchir est un grand moment du Vendée Globe."
+   ],
+   "propositions": [
+    "Le cap Horn",
+    "Le cap de Bonne-Espérance",
+    "Le cap Nord",
+    "Le détroit de Gibraltar"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un explorateur norvégien.",
+    "En 1947, je traverse le Pacifique sur un radeau en balsa.",
+    "Je voulais montrer que des peuples d'Amérique du Sud avaient pu atteindre la Polynésie.",
+    "Mon radeau s'appelait le Kon-Tiki."
+   ],
+   "propositions": [
+    "Thor Heyerdahl",
+    "Roald Amundsen",
+    "Fridtjof Nansen",
+    "Alain Bombard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-11",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument de navigation.",
+    "Avec moi, les marins mesuraient la hauteur du Soleil ou des étoiles.",
+    "Grâce à moi, on calculait la latitude du bateau.",
+    "Mon nom vient du latin : mon arc fait un sixième de cercle."
+   ],
+   "propositions": [
+    "Le sextant",
+    "Le compas",
+    "Le baromètre",
+    "Le chronomètre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-12",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une maladie qui a longtemps frappé les marins.",
+    "Je venais d'un manque de vitamine C pendant les longs voyages.",
+    "Les gencives saignaient et les dents tombaient.",
+    "Les citrons, et même la choucroute, m'ont chassé des bateaux."
+   ],
+   "propositions": [
+    "Le scorbut",
+    "La peste",
+    "Le choléra",
+    "La rougeole"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je vis dans les grandes profondeurs.",
+    "Mes yeux sont parmi les plus grands du monde animal.",
+    "Le cachalot est mon pire ennemi.",
+    "Ma légende a sans doute donné naissance au Kraken."
+   ],
+   "propositions": [
+    "Le calmar géant",
+    "La pieuvre géante",
+    "Le requin-lutin",
+    "Le poisson-lanterne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis né à Saint-Malo en 1773.",
+    "Corsaire, je m'attaquais aux navires anglais dans l'océan Indien.",
+    "En 1800, je capture le Kent, un grand navire anglais.",
+    "Ma statue, à Saint-Malo, pointe le doigt vers le large."
+   ],
+   "propositions": [
+    "Robert Surcouf",
+    "René Duguay-Trouin",
+    "Jean Bart",
+    "Jacques Cartier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un trois-mâts parti vers l'Antarctique en 1914.",
+    "La banquise m'a pris dans ses glaces, puis m'a brisé.",
+    "Mon équipage a été sauvé sans perdre un seul homme.",
+    "On a retrouvé mon épave en 2022, au fond de la mer de Weddell."
+   ],
+   "propositions": [
+    "L'Endurance",
+    "Le Pourquoi-Pas ?",
+    "Le Fram",
+    "Le Titanic"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un navigateur français du XVIIIe siècle.",
+    "Louis XVI m'a confié un grand voyage autour du monde.",
+    "Mes deux frégates s'appelaient la Boussole et l'Astrolabe.",
+    "On a retrouvé mes épaves à Vanikoro, aux îles Salomon."
+   ],
+   "propositions": [
+    "La Pérouse",
+    "Bougainville",
+    "Dumont d'Urville",
+    "Kerguelen"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un navigateur et officier français.",
+    "Je mène le premier tour du monde français, de 1766 à 1769.",
+    "J'ai décrit Tahiti comme un paradis.",
+    "Une plante grimpante aux fleurs violettes porte mon nom."
+   ],
+   "propositions": [
+    "Bougainville",
+    "La Pérouse",
+    "Jacques Cartier",
+    "Surcouf"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis la seule mer sans aucune côte.",
+    "Je suis au milieu de l'Atlantique Nord, entourée de courants.",
+    "Des algues brunes flottent en tapis à ma surface.",
+    "Les anguilles d'Europe viennent y pondre."
+   ],
+   "propositions": [
+    "La mer des Sargasses",
+    "La mer d'Iroise",
+    "La mer de Corail",
+    "La mer des Caraïbes"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un amiral chinois du XVe siècle.",
+    "J'ai mené sept grandes expéditions maritimes.",
+    "Mes jonques sont allées jusqu'aux côtes de l'Afrique de l'Est.",
+    "J'ai navigué près d'un siècle avant Vasco de Gama."
+   ],
+   "propositions": [
+    "Zheng He",
+    "Kubilaï Khan",
+    "Ibn Battûta",
+    "Marco Polo"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un poisson aux nageoires charnues.",
+    "On me croyait disparu depuis l'époque des dinosaures.",
+    "On m'a retrouvé vivant en 1938, au large de l'Afrique du Sud.",
+    "On me surnomme le « fossile vivant »."
+   ],
+   "propositions": [
+    "Le cœlacanthe",
+    "Le poisson-lune",
+    "L'esturgeon",
+    "Le requin du Groenland"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis l'une des Sept Merveilles du monde antique.",
+    "Je me dressais sur l'île de Pharos, en Égypte.",
+    "Mon feu guidait les navires vers le port fondé par Alexandre.",
+    "Mon île a donné le mot qui me désigne en français."
+   ],
+   "propositions": [
+    "Le phare d'Alexandrie",
+    "Le colosse de Rhodes",
+    "Le mausolée d'Halicarnasse",
+    "Les jardins de Babylone"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un navigateur néerlandais du XVIIe siècle.",
+    "En 1642, j'atteins une grande île au sud de l'Australie.",
+    "Je suis le premier Européen connu à voir la Nouvelle-Zélande.",
+    "Une île et une mer portent mon nom."
+   ],
+   "propositions": [
+    "Abel Tasman",
+    "Willem Barentsz",
+    "James Cook",
+    "Henry Hudson"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-11",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Navigateur français du XIXe siècle, j'ai exploré le Pacifique et les mers du Sud.",
+    "En 1840, j'ai découvert une terre de l'Antarctique.",
+    "Je lui ai donné le prénom de ma femme : la terre Adélie.",
+    "J'avais aussi aidé la France à obtenir la Vénus de Milo."
+   ],
+   "propositions": [
+    "Dumont d'Urville",
+    "La Pérouse",
+    "Bougainville",
+    "Kerguelen"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Navigateur français, j'ai traversé l'Atlantique en solitaire.",
+    "En 1964, j'ai gagné la Transat anglaise et je suis devenu un héros.",
+    "Je suis né à Nantes, et toute la Bretagne m'a adopté.",
+    "Mes bateaux s'appelaient tous Pen Duick."
+   ],
+   "propositions": [
+    "Éric Tabarly",
+    "Alain Colas",
+    "Florence Arthaud",
+    "Olivier de Kersauson"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un héros de la mythologie grecque.",
+    "Mon retour chez moi, après la guerre de Troie, dure dix ans.",
+    "Je me fais attacher au mât pour écouter le chant des sirènes.",
+    "Pénélope m'attend à Ithaque."
+   ],
+   "propositions": [
+    "Ulysse",
+    "Jason",
+    "Achille",
+    "Énée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un monstre marin.",
+    "On me cite dans la Bible, notamment dans le livre de Job.",
+    "En 1651, Thomas Hobbes a donné mon nom à un livre sur l'État.",
+    "Mon nom désigne aujourd'hui toute créature gigantesque."
+   ],
+   "propositions": [
+    "Le Léviathan",
+    "Le Kraken",
+    "Charybde",
+    "La Gorgone"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Nous sommes deux monstres de la mythologie grecque.",
+    "Nous gardons un détroit, chacun sur une rive.",
+    "L'un avale la mer trois fois par jour, l'autre a six têtes.",
+    "On dit « tomber de l'un en l'autre » pour aller de mal en pis."
+   ],
+   "propositions": [
+    "Charybde et Scylla",
+    "Castor et Pollux",
+    "Les sirènes",
+    "Les Gorgones"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-13",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je flotte sur l'eau.",
+    "Je n'ai pas de moteur : le vent me pousse.",
+    "J'ai un grand mât et de grandes voiles blanches.",
+    "Je suis un bateau qui avance grâce au vent."
+   ],
+   "propositions": [
+    "Le voilier",
+    "Le camion",
+    "L'avion",
+    "Le tracteur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-14",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un petit poisson argenté.",
+    "Je nage avec des milliers d'amies, tout près les unes des autres.",
+    "On me vend souvent dans une petite boîte en métal.",
+    "On dit « serrés comme des … en boîte »."
+   ],
+   "propositions": [
+    "La sardine",
+    "La baleine",
+    "Le requin",
+    "La tortue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-15",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me plante dans le sable.",
+    "Je suis grand et rond, comme un chapeau.",
+    "Je fais de l'ombre quand le soleil tape fort.",
+    "Je te protège du soleil sur la plage."
+   ],
+   "propositions": [
+    "Le parasol",
+    "Le parapluie",
+    "Le ballon",
+    "La pelle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-16",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis longue et fine.",
+    "J'ai un fil et un petit crochet au bout.",
+    "Je sers à attraper des poissons.",
+    "Les pêcheurs me tiennent au bord de l'eau."
+   ],
+   "propositions": [
+    "La canne à pêche",
+    "La baguette",
+    "Le balai",
+    "Le bâton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-17",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis ronde et je flotte.",
+    "Les enfants me passent autour de la taille ou sous les bras.",
+    "Je suis souvent rouge et blanche, ou en forme de canard.",
+    "Avec moi, on ne coule pas quand on apprend à nager."
+   ],
+   "propositions": [
+    "La bouée",
+    "La brique",
+    "Le caillou",
+    "La pierre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pc-18",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "J'ai un grand chapeau noir.",
+    "Je navigue sur un bateau avec un drapeau noir.",
+    "J'ai un bandeau sur l'œil et parfois une jambe de bois.",
+    "Je suis un voleur des mers qui part à la chasse aux trésors."
+   ],
+   "propositions": [
+    "Le pirate",
+    "Le cuisinier",
+    "Le pompier",
+    "Le facteur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-13",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je flotte tout en haut du mât.",
+    "Je suis un drapeau noir.",
+    "Je porte un crâne et deux os croisés.",
+    "Les pirates me hissent : mon nom anglais est « Jolly Roger »."
+   ],
+   "propositions": [
+    "Le Jolly Roger",
+    "Le drapeau blanc",
+    "Le drapeau à damier",
+    "Le fanion"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-14",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "On me dessine sur un vieux papier.",
+    "J'ai des îles, des chemins et des pointillés.",
+    "Un grand X marque l'endroit où creuser.",
+    "Avec moi, les pirates retrouvent leur butin caché."
+   ],
+   "propositions": [
+    "La carte au trésor",
+    "La carte d'identité",
+    "La carte postale",
+    "La carte à jouer"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-15",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une pièce de bateau.",
+    "Je me trouve à l'arrière, sous l'eau.",
+    "Je sers à tourner à gauche ou à droite.",
+    "Le capitaine me dirige avec une barre ou une grande roue."
+   ],
+   "propositions": [
+    "Le gouvernail",
+    "L'ancre",
+    "La voile",
+    "Le mât"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-16",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "On me suspend entre deux crochets.",
+    "Je balance doucement.",
+    "Sur les vieux bateaux, les marins y dormaient.",
+    "Je suis un lit en toile suspendu."
+   ],
+   "propositions": [
+    "Le hamac",
+    "Le canapé",
+    "Le tapis",
+    "La chaise longue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-17",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un tube qu'on peut allonger.",
+    "Je tiens dans une main.",
+    "On regarde par un petit trou.",
+    "Le capitaine me met à l'œil pour voir un bateau très loin."
+   ],
+   "propositions": [
+    "La longue-vue",
+    "Le microscope",
+    "Les lunettes de soleil",
+    "La loupe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pm-18",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je flotte et je voyage au gré des vagues.",
+    "Je suis fermée par un bouchon.",
+    "Dedans, il y a une lettre roulée.",
+    "On me jette à l'eau pour que quelqu'un me trouve, très loin."
+   ],
+   "propositions": [
+    "La bouteille à la mer",
+    "La boîte aux lettres",
+    "La bouteille de lait",
+    "La valise"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-13",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une île de l'océan Indien.",
+    "Je fais partie de la France, mais très loin de Paris.",
+    "Mon volcan, le piton de la Fournaise, entre souvent en éruption.",
+    "Mon chef-lieu est Saint-Denis et je suis voisine de l'île Maurice."
+   ],
+   "propositions": [
+    "La Réunion",
+    "La Martinique",
+    "Madagascar",
+    "Tahiti"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-14",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis la plus grande île de la Polynésie française.",
+    "Je me trouve dans l'océan Pacifique.",
+    "Papeete est ma ville principale.",
+    "Ici, on dit « Ia ora na » pour dire bonjour."
+   ],
+   "propositions": [
+    "Tahiti",
+    "Hawaï",
+    "Fidji",
+    "La Corse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-15",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un nœud très utilisé par les marins.",
+    "Je fais une boucle qui ne se resserre jamais.",
+    "On dit que le lapin sort du terrier, tourne autour de l'arbre, et y retourne.",
+    "On me surnomme « le roi des nœuds »."
+   ],
+   "propositions": [
+    "Le nœud de chaise",
+    "Le nœud papillon",
+    "Le nœud coulant",
+    "Le nœud plat"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-16",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un navire d'autrefois.",
+    "J'étais petite, rapide et facile à manœuvrer.",
+    "Les explorateurs portugais et espagnols m'utilisaient au XVe siècle.",
+    "La Niña et la Pinta de Christophe Colomb étaient de mon espèce."
+   ],
+   "propositions": [
+    "La caravelle",
+    "Le drakkar",
+    "La galère",
+    "Le paquebot"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-17",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "J'ai traversé les mers il y a mille ans.",
+    "Je suis long, étroit et sans pont.",
+    "On me reconnaît à ma proue sculptée en tête de dragon.",
+    "Les Vikings naviguaient sur moi."
+   ],
+   "propositions": [
+    "Le drakkar",
+    "La caravelle",
+    "Le galion",
+    "Le catamaran"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-pt-18",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis une île des Caraïbes.",
+    "Je fais partie de la France, de l'autre côté de l'Atlantique.",
+    "Un volcan, la montagne Pelée, domine mon nord.",
+    "Ma ville principale est Fort-de-France."
+   ],
+   "propositions": [
+    "La Martinique",
+    "La Guadeloupe",
+    "Haïti",
+    "La Jamaïque"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-13",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis presque invisible à l'œil nu.",
+    "Je flotte et je dérive au gré des courants.",
+    "Je suis la base de la nourriture dans l'océan.",
+    "Les grandes baleines à fanons m'avalent par tonnes."
+   ],
+   "propositions": [
+    "Le plancton",
+    "Le corail",
+    "Le sel",
+    "Le varech"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-14",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un système qui utilise des satellites.",
+    "Je donne ta position n'importe où sur Terre.",
+    "Je guide les bateaux, les voitures et les randonneurs.",
+    "Mon sigle veut dire « système de positionnement global »."
+   ],
+   "propositions": [
+    "Le GPS",
+    "Le sextant",
+    "Le baromètre",
+    "Le sonar"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-15",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'utilise le son pour voir sous l'eau.",
+    "J'envoie un signal qui rebondit puis revient.",
+    "Je mesure la profondeur et repère les bancs de poissons.",
+    "Les sous-marins et les bateaux de pêche m'utilisent."
+   ],
+   "propositions": [
+    "Le sonar",
+    "Le radar",
+    "Le GPS",
+    "Le compas"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-16",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un navire très solide.",
+    "J'ai une coque renforcée et une proue épaisse.",
+    "Je navigue dans les mers polaires.",
+    "J'avance en cassant la banquise."
+   ],
+   "propositions": [
+    "Le brise-glace",
+    "Le remorqueur",
+    "Le voilier",
+    "Le porte-avions"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-17",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je reviens à des intervalles irréguliers de quelques années.",
+    "Je réchauffe l'eau de l'océan Pacifique près de l'Amérique du Sud.",
+    "Mon nom espagnol veut dire « l'enfant » : les pêcheurs me remarquaient vers Noël.",
+    "Je modifie le climat de nombreuses régions du globe."
+   ],
+   "propositions": [
+    "El Niño",
+    "La mousson",
+    "Le mistral",
+    "Le tsunami"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-cm-18",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un phénomène lumineux produit par des êtres vivants.",
+    "On me voit dans l'obscurité de l'océan, parfois jusqu'au fond, là où le soleil n'arrive pas.",
+    "Les lucioles m'utilisent aussi sur terre.",
+    "Certains calmars et poissons des abysses brillent grâce à moi."
+   ],
+   "propositions": [
+    "La bioluminescence",
+    "La photosynthèse",
+    "La marée",
+    "L'électricité"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-13",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un navigateur breton né à Saint-Malo vers 1491.",
+    "Le roi François Ier m'a envoyé chercher un passage vers l'Asie.",
+    "En 1534, j'ai planté une croix à Gaspé.",
+    "J'ai remonté le Saint-Laurent, au Canada."
+   ],
+   "propositions": [
+    "Jacques Cartier",
+    "Samuel de Champlain",
+    "Christophe Colomb",
+    "Pierre Radisson"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-14",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un explorateur français né vers 1574 en Saintonge.",
+    "J'ai cartographié de nombreuses côtes de l'Amérique du Nord.",
+    "J'ai fondé en 1608 la ville de Québec.",
+    "On me surnomme « le père de la Nouvelle-France »."
+   ],
+   "propositions": [
+    "Samuel de Champlain",
+    "Jacques Cartier",
+    "Robert de La Salle",
+    "Louis Jolliet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-15",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un explorateur belge né à Hasselt en 1866.",
+    "J'étais le chef d'une expédition polaire à bord de la Belgica.",
+    "En 1898, mon navire est resté prisonnier des glaces de l'Antarctique.",
+    "Mon équipage a été le premier à passer l'hiver dans ces glaces du sud."
+   ],
+   "propositions": [
+    "Adrien de Gerlache",
+    "Roald Amundsen",
+    "Ernest Shackleton",
+    "Jean-Baptiste Charcot"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-16",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis né en 1512 dans ce qui est aujourd'hui la Belgique.",
+    "J'étais un grand fabricant de cartes et de globes.",
+    "Ma façon de dessiner la Terre à plat aide les marins à garder un cap.",
+    "Ma projection déforme les surfaces : le Groenland paraît aussi grand que l'Afrique."
+   ],
+   "propositions": [
+    "Gérard Mercator",
+    "Abraham Ortelius",
+    "Ptolémée",
+    "Amerigo Vespucci"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-17",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un explorateur né à Rouen en 1643.",
+    "Je suis parti au Canada à 23 ans.",
+    "J'ai descendu le Mississippi jusqu'à son embouchure.",
+    "En 1682, j'ai nommé la Louisiane en l'honneur de Louis XIV."
+   ],
+   "propositions": [
+    "Cavelier de La Salle",
+    "Louis Jolliet",
+    "Samuel de Champlain",
+    "Jacques Marquette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "archipel-lg-18",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un instrument mis au point au XVIIIe siècle.",
+    "Pendant longtemps, les marins ne savaient pas calculer leur longitude en mer.",
+    "Un horloger anglais, John Harrison, m'a perfectionné pour tenir l'heure malgré les vagues.",
+    "Je garde l'heure du port de départ : en la comparant à l'heure locale, on trouve sa position."
+   ],
+   "propositions": [
+    "Le chronomètre de marine",
+    "Le sextant",
+    "Le baromètre",
+    "Le compas"
+   ],
+   "bonne": 0
+  }
+ ]
+}

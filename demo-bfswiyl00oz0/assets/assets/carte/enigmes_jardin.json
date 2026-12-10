@@ -1,0 +1,1086 @@
+{
+ "_lisezmoi": "Énigmes du Jardin des Géants (carte des mondes), thème potager vu par une fourmi : légumes et fruits, graines et fleurs, petites bêtes gentilles du jardin (aucune qui pique), outils du jardinier, météo du jardin, cuisine des légumes. Aucune réponse déjà prise par un autre monde. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de Grignote la Géante (sciences & nature, cuisine & gastronomie). 13 étapes dont 3 énigmes : 10 énigmes d'étape et 2 de boss par niveau. Contrôle : test/domain/carte/enigmes_test.dart. Faits à faire juger : jardin-pc-05 (« mon petit chou »), jardin-pt-04 (le poireau, emblème du pays de Galles), jardin-cm-04 (la tomate d'abord cultivée comme plante décorative en Europe), jardin-cm-05 (topinambour : cousin du tournesol, même genre Helianthus), jardin-cm-07 (le coquelicot du souvenir, au Royaume-Uni et au Canada), jardin-lf-02 (Mendel, publication de 1866), jardin-lf-06 (spirales 34 et 55 : nombres fréquents, pas sur toutes les fleurs), jardin-lf-08 (feuilles de capucine superhydrophobes), jardin-lf-b02 (Crécy-la-Chapelle et le potage Crécy).",
+ "monde": "jardin",
+ "enigmes": [
+  {
+   "id": "jardin-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis tout doux et tout lent.",
+    "Je porte ma maison sur mon dos.",
+    "Je sors quand il pleut et je laisse une trace qui brille.",
+    "Mes yeux sont au bout de mes cornes."
+   ],
+   "propositions": [
+    "L'escargot",
+    "La tortue",
+    "La chenille",
+    "La coccinelle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un légume long et vert.",
+    "Dedans, je suis presque entièrement fait d'eau.",
+    "On me coupe en rondelles dans la salade.",
+    "On me râpe dans du yaourt pour faire le tzatziki."
+   ],
+   "propositions": [
+    "Le concombre",
+    "Le poireau",
+    "La courgette",
+    "Le haricot vert"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un objet du jardin.",
+    "On me remplit d'eau.",
+    "J'ai un long bec avec une pomme percée de petits trous au bout.",
+    "Je donne à boire aux plantes."
+   ],
+   "propositions": [
+    "L'arrosoir",
+    "Le seau",
+    "La pelle",
+    "La brouette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un petit légume rond.",
+    "Je suis rose ou rouge dehors et blanc dedans.",
+    "Je pousse sous la terre, avec des feuilles qui dépassent.",
+    "Je suis croquant et un peu piquant, on me mange avec du beurre."
+   ],
+   "propositions": [
+    "Le radis",
+    "La betterave",
+    "Le navet",
+    "La tomate cerise"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un gros légume tout rond.",
+    "Mes feuilles sont serrées les unes contre les autres.",
+    "Je peux être vert ou violet.",
+    "On dit « mon petit… » moi, pour dire « mon chéri »."
+   ],
+   "propositions": [
+    "Le chou",
+    "La salade",
+    "L'artichaut",
+    "Le melon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Avant, j'étais une chenille.",
+    "J'ai de grandes ailes de toutes les couleurs.",
+    "Je vais de fleur en fleur.",
+    "Je vole sans faire de bruit dans le jardin."
+   ],
+   "propositions": [
+    "Le papillon",
+    "L'oiseau",
+    "La libellule",
+    "La coccinelle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis tout petit, tout rond et tout vert.",
+    "Je vis avec mes frères dans une cosse.",
+    "Pour me manger, il faut écosser la cosse.",
+    "Une princesse n'arrivait pas à dormir à cause de moi."
+   ],
+   "propositions": [
+    "Le petit pois",
+    "Le haricot vert",
+    "La lentille",
+    "Le grain de maïs"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis toute petite.",
+    "On me met dans la terre.",
+    "On m'arrose, et j'attends.",
+    "Un jour, une plante sort de moi."
+   ],
+   "propositions": [
+    "La graine",
+    "Le caillou",
+    "La feuille",
+    "La racine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Vous êtes deux, toujours ensemble.",
+    "On vous met aux pieds.",
+    "Vous êtes en caoutchouc et vous n'avez pas peur de l'eau.",
+    "Avec vous, on peut sauter dans les flaques !"
+   ],
+   "propositions": [
+    "Les bottes",
+    "Les chaussons",
+    "Les sandales",
+    "Les patins"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je reste debout au milieu du champ, nuit et jour.",
+    "J'ai des habits, mais pas de corps.",
+    "Je suis rempli de paille.",
+    "Je suis là pour faire peur aux oiseaux."
+   ],
+   "propositions": [
+    "L'épouvantail",
+    "Le jardinier",
+    "Le bonhomme de neige",
+    "La statue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pc-b01",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je tombe du ciel.",
+    "Les plantes et les escargots m'adorent.",
+    "Je suis faite de petites gouttes d'eau.",
+    "Quand j'arrive, on ouvre son parapluie."
+   ],
+   "propositions": [
+    "La pluie",
+    "La neige",
+    "Le vent",
+    "Le soleil"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pc-b02",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "On me mange avec une cuillère.",
+    "Je suis faite de légumes cuits, parfois mixés.",
+    "On me sert bien chaude dans un bol.",
+    "On me prépare dans une grosse marmite."
+   ],
+   "propositions": [
+    "La soupe",
+    "La salade",
+    "La compote",
+    "La purée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une très grande fleur jaune.",
+    "Quand je suis jeune, je tourne la tête pour suivre le soleil.",
+    "Mon cœur est plein de graines qu'on grignote.",
+    "On fait de l'huile avec moi."
+   ],
+   "propositions": [
+    "Le tournesol",
+    "La marguerite",
+    "Le pissenlit",
+    "La jonquille"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je ressemble à un escargot.",
+    "Mais moi, je n'ai pas de coquille.",
+    "Je laisse une trace qui brille derrière moi.",
+    "J'adore manger les salades du potager, la nuit."
+   ],
+   "propositions": [
+    "La limace",
+    "L'escargot",
+    "La chenille",
+    "Le ver de terre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'ai une roue devant et deux poignées derrière.",
+    "On me pousse dans les allées du jardin.",
+    "Je transporte la terre, les feuilles et les cailloux.",
+    "Le jardinier me remplit puis me vide d'un coup."
+   ],
+   "propositions": [
+    "La brouette",
+    "La trottinette",
+    "Le chariot",
+    "La poussette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un légume long et vert.",
+    "Je pousse sur un pied aux très grandes feuilles.",
+    "Ma fleur jaune se mange en beignet.",
+    "On me met dans la ratatouille avec l'aubergine."
+   ],
+   "propositions": [
+    "La courgette",
+    "Le concombre",
+    "L'aubergine",
+    "Le poireau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis d'abord une fleur jaune.",
+    "Ensuite, je deviens une boule toute blanche.",
+    "Quand on souffle sur moi, mes graines s'envolent.",
+    "Chacune a un petit parachute."
+   ],
+   "propositions": [
+    "Le pissenlit",
+    "La marguerite",
+    "Le coquelicot",
+    "Le bouton d'or"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'ai beaucoup de petites pattes.",
+    "Je passe mes journées à manger des feuilles.",
+    "Un jour, je m'enferme dans une chrysalide.",
+    "J'en sors papillon !"
+   ],
+   "propositions": [
+    "La chenille",
+    "Le mille-pattes",
+    "Le ver de terre",
+    "La limace"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je grimpe le long d'un grand bâton.",
+    "Je pousse dans une longue gousse.",
+    "Je peux être vert, blanc ou rouge.",
+    "Jack a grimpé jusqu'aux nuages sur un de mes cousins magiques."
+   ],
+   "propositions": [
+    "Le haricot",
+    "Le petit pois",
+    "La lentille",
+    "Le maïs"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une soupe de Provence.",
+    "Je suis pleine de légumes d'été et de haricots.",
+    "On ajoute à la fin une sauce verte au basilic, à l'ail et à l'huile d'olive.",
+    "Mon nom vient de cette sauce, qu'on écrase au pilon."
+   ],
+   "propositions": [
+    "La soupe au pistou",
+    "La bouillabaisse",
+    "Le gaspacho",
+    "La soupe à l'oignon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'apparais quand il y a du soleil et de la pluie en même temps.",
+    "Pour me voir, il faut avoir le soleil dans le dos.",
+    "Je dessine un grand arc dans le ciel.",
+    "J'ai sept couleurs, du rouge au violet."
+   ],
+   "propositions": [
+    "L'arc-en-ciel",
+    "L'aurore",
+    "L'éclair",
+    "Le nuage"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'ai de grandes feuilles vertes et tendres.",
+    "Mon cœur est bien serré au milieu.",
+    "On me mange avec de la vinaigrette.",
+    "Les limaces m'adorent !"
+   ],
+   "propositions": [
+    "La salade",
+    "Le chou",
+    "L'épinard",
+    "Le poireau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pm-b01",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je pousse sous la terre, tout rond.",
+    "Je suis fait de couches les unes sur les autres.",
+    "Quand on me coupe, on pleure.",
+    "On fait avec moi une soupe gratinée au fromage."
+   ],
+   "propositions": [
+    "L'oignon",
+    "L'ail",
+    "Le radis",
+    "Le poireau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pm-b02",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis une partie de la plante.",
+    "On ne me voit pas : je suis sous la terre.",
+    "Je bois l'eau du sol pour toute la plante.",
+    "Je tiens la plante bien plantée, même quand il y a du vent."
+   ],
+   "propositions": [
+    "La racine",
+    "La tige",
+    "La feuille",
+    "La fleur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Le matin, je fais briller l'herbe.",
+    "Pourtant, il n'a pas plu de la nuit.",
+    "Je viens de l'eau invisible de l'air, qui se dépose quand le sol se refroidit.",
+    "Je suis faite de toutes petites gouttes, et quand il gèle je deviens de la gelée blanche."
+   ],
+   "propositions": [
+    "La rosée",
+    "La bruine",
+    "La sève",
+    "Le brouillard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis au fond du jardin, dans un bac ou en tas.",
+    "On me donne les épluchures et les feuilles mortes.",
+    "Les vers et les petites bêtes me transforment petit à petit.",
+    "Au bout de quelques mois, je deviens une terre riche pour le potager."
+   ],
+   "propositions": [
+    "Le compost",
+    "Le fumier",
+    "Le terreau",
+    "Le paillis"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis violette et toute brillante.",
+    "Les cuisiniers me rangent avec les légumes, mais je suis le fruit de ma plante.",
+    "Je suis cousine de la tomate et de la pomme de terre.",
+    "On me met dans la ratatouille et dans la moussaka."
+   ],
+   "propositions": [
+    "L'aubergine",
+    "La prune",
+    "Le poivron",
+    "La figue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis long, blanc en bas et vert en haut.",
+    "Je pousse dans la terre en hiver comme en été.",
+    "On me met dans la soupe et dans les tartes.",
+    "Je suis l'un des emblèmes du pays de Galles."
+   ],
+   "propositions": [
+    "Le poireau",
+    "Le céleri",
+    "Le fenouil",
+    "La ciboulette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "C'est le moment où une graine se réveille.",
+    "Il lui faut de l'eau, de l'air et un peu de chaleur.",
+    "Une petite racine sort d'abord, puis une tige.",
+    "On l'observe à l'école avec un haricot posé sur du coton mouillé."
+   ],
+   "propositions": [
+    "La germination",
+    "La floraison",
+    "La récolte",
+    "La cueillette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une plante aux feuilles très parfumées.",
+    "J'aime le soleil et je déteste le froid.",
+    "On me pose sur la tomate et la mozzarella.",
+    "On m'écrase pour faire le pistou et le pesto."
+   ],
+   "propositions": [
+    "Le basilic",
+    "Le persil",
+    "La menthe",
+    "Le thym"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un morceau du jardin.",
+    "On m'organise en rangs ou en petits carrés.",
+    "On y sème des carottes, des salades et des radis.",
+    "Je suis le jardin des légumes."
+   ],
+   "propositions": [
+    "Le potager",
+    "Le verger",
+    "La roseraie",
+    "La prairie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une petite maison toute en verre ou en plastique.",
+    "Dedans, il fait plus chaud que dehors.",
+    "Les tomates y poussent plus tôt dans l'année.",
+    "Le soleil entre, mais la chaleur a du mal à ressortir."
+   ],
+   "propositions": [
+    "La serre",
+    "La véranda",
+    "La cabane",
+    "Le cellier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un outil avec un long manche.",
+    "J'ai une rangée de dents au bout.",
+    "Je ramasse les feuilles mortes et j'aplatis la terre.",
+    "Si tu marches sur mes dents, mon manche te tape sur le nez !"
+   ],
+   "propositions": [
+    "Le râteau",
+    "La fourche",
+    "La binette",
+    "La pelle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis rond comme un ballon.",
+    "Ma peau est verte ou jaune, avec des côtes.",
+    "Ma chair est orange, sucrée et pleine de jus.",
+    "La ville de Cavaillon est célèbre pour moi."
+   ],
+   "propositions": [
+    "Le melon",
+    "La pastèque",
+    "Le potiron",
+    "La papaye"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pt-b01",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis une poudre très fine, souvent jaune.",
+    "Je me cache au cœur des fleurs.",
+    "Le vent et les insectes me transportent de fleur en fleur.",
+    "Au printemps, je fais éternuer certaines personnes."
+   ],
+   "propositions": [
+    "Le pollen",
+    "Le nectar",
+    "La rosée",
+    "La sève"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-pt-b02",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis une soupe d'Espagne.",
+    "On me mange bien froide, en été.",
+    "Je suis faite de tomates, de concombre, de poivron et d'ail mixés.",
+    "Je viens d'Andalousie."
+   ],
+   "propositions": [
+    "Le gaspacho",
+    "La soupe au pistou",
+    "La paella",
+    "La vichyssoise"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je pousse sous la terre, mais je ne suis pas une racine : je suis un tubercule.",
+    "Je viens des Andes, en Amérique du Sud.",
+    "En France, un pharmacien m'a rendue célèbre au XVIIIe siècle.",
+    "Ce pharmacien, Parmentier, a donné son nom à un plat de viande hachée."
+   ],
+   "propositions": [
+    "La pomme de terre",
+    "Le topinambour",
+    "La patate douce",
+    "Le navet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un gaz invisible et sans odeur.",
+    "Les feuilles des plantes me rejettent quand elles fabriquent leur nourriture avec la lumière.",
+    "Les animaux et les humains ont besoin de moi pour respirer.",
+    "Mon symbole chimique est O."
+   ],
+   "propositions": [
+    "L'oxygène",
+    "Le gaz carbonique",
+    "L'azote",
+    "La vapeur d'eau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis dans les feuilles des plantes.",
+    "C'est grâce à moi qu'elles sont vertes.",
+    "J'attrape la lumière du soleil pour que la plante fabrique sa nourriture.",
+    "En automne, je disparais et on voit enfin le jaune et le rouge des feuilles."
+   ],
+   "propositions": [
+    "La chlorophylle",
+    "La sève",
+    "Le pollen",
+    "L'amidon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Les savants disent que je suis un fruit, mais en cuisine je suis rangée avec les légumes.",
+    "Je viens d'Amérique du Sud.",
+    "En Europe, on m'a d'abord cultivée comme une plante décorative.",
+    "Autrefois, on m'appelait « pomme d'amour »."
+   ],
+   "propositions": [
+    "La tomate",
+    "Le poivron",
+    "La fraise",
+    "La cerise"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je pousse sous la terre, tout biscornu.",
+    "Je suis cousin du tournesol : j'ai les mêmes grandes fleurs jaunes.",
+    "On dit que j'ai un petit goût d'artichaut.",
+    "On m'a beaucoup mangé pendant la Seconde Guerre mondiale, quand on manquait de tout."
+   ],
+   "propositions": [
+    "Le topinambour",
+    "La pomme de terre",
+    "Le panais",
+    "Le rutabaga"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je ressemble à une grosse carotte toute blanche.",
+    "Mon goût est doux et un peu sucré.",
+    "Les Romains me mangeaient déjà.",
+    "On dit que je suis un « légume oublié », redécouvert depuis peu."
+   ],
+   "propositions": [
+    "Le panais",
+    "Le navet",
+    "Le céleri-rave",
+    "Le salsifis"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une fleur rouge des champs de blé.",
+    "Mes pétales sont fins comme du papier froissé.",
+    "Mon cœur est noir.",
+    "Au Royaume-Uni et au Canada, on me porte au revers pour se souvenir des soldats."
+   ],
+   "propositions": [
+    "Le coquelicot",
+    "La tulipe",
+    "Le bleuet",
+    "La pivoine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une fleur, mais on me mange avant que je m'ouvre.",
+    "Je suis un gros chardon.",
+    "On trempe mes feuilles une à une dans la vinaigrette.",
+    "Le meilleur, c'est mon cœur, tout au fond."
+   ],
+   "propositions": [
+    "L'artichaut",
+    "Le chou-fleur",
+    "Le brocoli",
+    "L'asperge"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un légume vert, cousin du chou-fleur.",
+    "Je suis fait de tout petits boutons de fleurs pas encore ouverts.",
+    "J'ai l'air d'une petite forêt d'arbres serrés.",
+    "Si on m'oublie au jardin, mes boutons s'ouvrent en fleurs jaunes."
+   ],
+   "propositions": [
+    "Le brocoli",
+    "Le chou de Bruxelles",
+    "L'épinard",
+    "L'artichaut"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis l'ami du jardinier.",
+    "La nuit, je mange les limaces et les insectes du potager.",
+    "Ma peau est pleine de petites bosses.",
+    "Je ressemble à une grenouille, mais je marche plus que je ne saute."
+   ],
+   "propositions": [
+    "Le crapaud",
+    "La grenouille",
+    "Le lézard",
+    "La salamandre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-cm-b01",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis une couche de sol, sombre et riche.",
+    "Je suis faite de feuilles et de débris de plantes tout décomposés.",
+    "Les vers de terre et les champignons m'ont fabriquée.",
+    "C'est moi qui donne à la terre du potager sa couleur brune et sa bonne odeur."
+   ],
+   "propositions": [
+    "L'humus",
+    "L'argile",
+    "Le sable",
+    "Le calcaire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-cm-b02",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un grand plat de la cuisine française.",
+    "Du bœuf, des carottes, des poireaux et des navets cuisent longtemps ensemble.",
+    "On me prépare dans une grande marmite pleine de bouillon.",
+    "On aime l'os à moelle qui cuit avec moi."
+   ],
+   "propositions": [
+    "Le pot-au-feu",
+    "La blanquette",
+    "Le bœuf bourguignon",
+    "La potée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je n'ai ni yeux ni pattes.",
+    "Je mange la terre et je l'aère en creusant mes galeries.",
+    "Je respire par la peau.",
+    "Charles Darwin m'a consacré son dernier livre, en 1881."
+   ],
+   "propositions": [
+    "Le lombric",
+    "La limace",
+    "Le mille-pattes",
+    "L'orvet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'étais moine, au XIXe siècle, en Europe centrale.",
+    "Dans le jardin de mon monastère, j'ai fait pousser des milliers de petits pois.",
+    "J'ai compté leurs couleurs et leurs formes, génération après génération.",
+    "J'ai découvert les lois de l'hérédité, publiées en 1866."
+   ],
+   "propositions": [
+    "Gregor Mendel",
+    "Charles Darwin",
+    "Louis Pasteur",
+    "Carl von Linné"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'étais un savant suédois du XVIIIe siècle.",
+    "J'ai voulu ranger toutes les plantes et tous les animaux.",
+    "J'ai donné à chacun deux noms en latin.",
+    "C'est grâce à moi que la tomate s'appelle aussi Solanum lycopersicum."
+   ],
+   "propositions": [
+    "Carl von Linné",
+    "Buffon",
+    "Lamarck",
+    "Gregor Mendel"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'étais le jardinier de Louis XIV.",
+    "J'ai créé pour lui un grand potager à Versailles.",
+    "On y cultivait des fruits et des légumes en avance sur la saison.",
+    "Ce jardin s'appelle toujours le Potager du Roi."
+   ],
+   "propositions": [
+    "Jean-Baptiste de La Quintinie",
+    "André Le Nôtre",
+    "Jean-Baptiste Colbert",
+    "Antoine Parmentier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "C'est un mot savant.",
+    "Il décrit les plantes qui poussent vers la lumière.",
+    "Une plante posée près d'une fenêtre se penche peu à peu vers elle.",
+    "Son nom vient du grec « phôs », la lumière."
+   ],
+   "propositions": [
+    "Le phototropisme",
+    "La photosynthèse",
+    "La germination",
+    "La transpiration"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Dans le cœur du tournesol, les graines dessinent des spirales.",
+    "On en compte souvent 34 dans un sens et 55 dans l'autre.",
+    "Ces nombres appartiennent à une suite célèbre.",
+    "Chaque nombre de cette suite est la somme des deux précédents."
+   ],
+   "propositions": [
+    "La suite de Fibonacci",
+    "Les nombres premiers",
+    "Le nombre pi",
+    "La table de multiplication"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une maladie des plantes.",
+    "J'aime le temps chaud et humide.",
+    "Je fais des taches brunes sur les feuilles des tomates et des pommes de terre.",
+    "Les jardiniers me combattent avec la bouillie bordelaise, au cuivre."
+   ],
+   "propositions": [
+    "Le mildiou",
+    "Le puceron",
+    "La rouille",
+    "Le gel"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une plante du jardin aux fleurs orange, jaunes ou rouges.",
+    "Mes fleurs et mes feuilles se mangent en salade, avec un goût poivré.",
+    "Mes feuilles sont rondes comme de petits parasols.",
+    "Sur elles, l'eau ne mouille pas : elle roule en perles."
+   ],
+   "propositions": [
+    "La capucine",
+    "Le souci",
+    "La pensée",
+    "Le coquelicot"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Nous sommes des jardins posés sur l'eau.",
+    "Entre nous coulent des canaux, qu'on parcourt en barque.",
+    "On y cultive des légumes depuis le Moyen Âge.",
+    "On nous trouve à Amiens, en Picardie."
+   ],
+   "propositions": [
+    "Les hortillonnages",
+    "Le Marais poitevin",
+    "La Camargue",
+    "Les étangs de la Dombes"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une grosse racine blanche.",
+    "Je ne suis pas faite pour la soupe : on me cultive pour une autre raison.",
+    "Au début du XIXe siècle, Napoléon a encouragé ma culture.",
+    "En France, presque tout le sucre vient de moi."
+   ],
+   "propositions": [
+    "La betterave sucrière",
+    "La canne à sucre",
+    "Le navet",
+    "Le maïs"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-lf-b01",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Nous sommes minuscules : il faut un microscope pour nous voir.",
+    "Nous sommes surtout sous les feuilles.",
+    "Nous sommes de petites bouches qui s'ouvrent et se ferment.",
+    "Par nous, la plante fait entrer l'air et sortir la vapeur d'eau."
+   ],
+   "propositions": [
+    "Les stomates",
+    "Les nervures",
+    "Les épines",
+    "Les racines"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jardin-lf-b02",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un potage orange et velouté.",
+    "Je suis fait de carottes.",
+    "Mon nom vient d'une ville de Seine-et-Marne, autrefois célèbre pour ses carottes.",
+    "Mon cousin, le potage Parmentier, est fait de pommes de terre."
+   ],
+   "propositions": [
+    "Le potage Crécy",
+    "Le velouté Du Barry",
+    "La vichyssoise",
+    "Le potage Saint-Germain"
+   ],
+   "bonne": 0
+  }
+ ]
+}

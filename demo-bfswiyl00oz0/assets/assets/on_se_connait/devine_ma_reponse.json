@@ -1,0 +1,442 @@
+[
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel est ton plat préféré ?",
+    "devinette": "Quel est le plat préféré de {nom} ?",
+    "propositions": [
+      "Pizza",
+      "Pâtes",
+      "Frites",
+      "Raclette"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel est ton dessert préféré ?",
+    "devinette": "Quel est le dessert préféré de {nom} ?",
+    "propositions": [
+      "Gâteau au chocolat",
+      "Glace",
+      "Crêpes",
+      "Tarte aux fruits"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel animal aimerais-tu avoir ?",
+    "devinette": "Quel animal aimerait avoir {nom} ?",
+    "propositions": [
+      "Un chien",
+      "Un chat",
+      "Un cheval",
+      "Un lapin"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle saison préfères-tu ?",
+    "devinette": "Quelle saison préfère {nom} ?",
+    "propositions": [
+      "Le printemps",
+      "L'été",
+      "L'automne",
+      "L'hiver"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Où préfères-tu partir en vacances ?",
+    "devinette": "Où préfère partir en vacances {nom} ?",
+    "propositions": [
+      "À la mer",
+      "À la montagne",
+      "À la campagne",
+      "En ville"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel est ton moment préféré de la journée ?",
+    "devinette": "Quel est le moment préféré de la journée de {nom} ?",
+    "propositions": [
+      "Le matin",
+      "Le midi",
+      "Le goûter",
+      "Le soir"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle est ta couleur préférée parmi celles-ci ?",
+    "devinette": "Quelle est la couleur préférée de {nom} parmi celles-ci ?",
+    "propositions": [
+      "Bleu",
+      "Rouge",
+      "Vert",
+      "Jaune"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Que préfères-tu faire un dimanche pluvieux ?",
+    "devinette": "Que préfère faire {nom} un dimanche pluvieux ?",
+    "propositions": [
+      "Regarder un film",
+      "Jouer à un jeu",
+      "Lire",
+      "Faire la sieste"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel super-héros aimerais-tu être ?",
+    "devinette": "Quel super-héros aimerait être {nom} ?",
+    "propositions": [
+      "Quelqu'un qui vole",
+      "Quelqu'un d'invisible",
+      "Quelqu'un de super fort",
+      "Quelqu'un de super rapide"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle boisson préfères-tu ?",
+    "devinette": "Quelle boisson préfère {nom} ?",
+    "propositions": [
+      "Jus d'orange",
+      "Chocolat chaud",
+      "Eau pétillante",
+      "Sirop"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel fruit préfères-tu ?",
+    "devinette": "Quel fruit préfère {nom} ?",
+    "propositions": [
+      "La fraise",
+      "La banane",
+      "La pomme",
+      "La mangue"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel légume détestes-tu le plus ?",
+    "devinette": "Quel légume déteste le plus {nom} ?",
+    "propositions": [
+      "Les épinards",
+      "Les choux de Bruxelles",
+      "Le brocoli",
+      "Les courgettes"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel métier aurais-tu aimé faire ?",
+    "devinette": "Quel métier aurait aimé faire {nom} ?",
+    "propositions": [
+      "Astronaute",
+      "Vétérinaire",
+      "Cuisinier ou cuisinière",
+      "Artiste"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel est ton sport préféré à regarder ou à faire ?",
+    "devinette": "Quel est le sport préféré de {nom} ?",
+    "propositions": [
+      "Football",
+      "Natation",
+      "Vélo",
+      "Danse"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel genre de film préfères-tu ?",
+    "devinette": "Quel genre de film préfère {nom} ?",
+    "propositions": [
+      "Dessin animé",
+      "Aventure",
+      "Comédie",
+      "Film qui fait peur"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Dans quel endroit aimerais-tu vivre ?",
+    "devinette": "Dans quel endroit aimerait vivre {nom} ?",
+    "propositions": [
+      "Un château",
+      "Une cabane dans les arbres",
+      "Un bateau",
+      "Une maison sur la plage"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel moyen de transport préfères-tu ?",
+    "devinette": "Quel moyen de transport préfère {nom} ?",
+    "propositions": [
+      "L'avion",
+      "Le train",
+      "La voiture",
+      "Le vélo"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel est ton petit-déjeuner idéal ?",
+    "devinette": "Quel est le petit-déjeuner idéal de {nom} ?",
+    "propositions": [
+      "Céréales",
+      "Tartines",
+      "Croissant",
+      "Pancakes"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel cadeau te ferait le plus plaisir ?",
+    "devinette": "Quel cadeau ferait le plus plaisir à {nom} ?",
+    "propositions": [
+      "Un livre",
+      "Un jeu",
+      "Une sortie",
+      "Des vêtements"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "D'après toi, quel animal te ressemble le plus ?",
+    "devinette": "D'après {nom}, quel animal lui ressemble le plus ?",
+    "propositions": [
+      "Le chat",
+      "Le chien",
+      "Le hibou",
+      "Le singe"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Que choisirais-tu au restaurant ?",
+    "devinette": "Que choisirait {nom} au restaurant ?",
+    "propositions": [
+      "Un burger",
+      "Des sushis",
+      "Une pizza",
+      "Un steak-frites"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle activité préfères-tu en famille ?",
+    "devinette": "Quelle activité en famille préfère {nom} ?",
+    "propositions": [
+      "Une balade",
+      "Un jeu de société",
+      "Un film",
+      "Cuisiner ensemble"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "De quoi as-tu le plus peur ?",
+    "devinette": "De quoi a le plus peur {nom} ?",
+    "propositions": [
+      "Des araignées",
+      "Du noir",
+      "Des orages",
+      "Du vide"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel parfum de glace choisis-tu ?",
+    "devinette": "Quel parfum de glace choisit {nom} ?",
+    "propositions": [
+      "Vanille",
+      "Chocolat",
+      "Fraise",
+      "Pistache"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle est ta matière préférée (ou celle que tu préférais) à l'école ?",
+    "devinette": "Quelle est la matière préférée de {nom} à l'école ?",
+    "propositions": [
+      "Le sport",
+      "Les maths",
+      "Le dessin",
+      "L'histoire"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Si tu pouvais voyager dans le temps, où irais-tu ?",
+    "devinette": "Où irait {nom} avec une machine à remonter le temps ?",
+    "propositions": [
+      "Chez les dinosaures",
+      "Au temps des chevaliers",
+      "Dans le futur",
+      "Dans l'Égypte ancienne"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel est ton goûter préféré ?",
+    "devinette": "Quel est le goûter préféré de {nom} ?",
+    "propositions": [
+      "Pain au chocolat",
+      "Compote",
+      "Biscuits",
+      "Tartine de confiture"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "De quel instrument aimerais-tu jouer ?",
+    "devinette": "De quel instrument aimerait jouer {nom} ?",
+    "propositions": [
+      "Piano",
+      "Guitare",
+      "Batterie",
+      "Violon"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel jeu préfères-tu ?",
+    "devinette": "Quel jeu préfère {nom} ?",
+    "propositions": [
+      "Cache-cache",
+      "Jeux de cartes",
+      "Jeux vidéo",
+      "Jeux de construction"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle pièce de la maison préfères-tu ?",
+    "devinette": "Quelle pièce de la maison préfère {nom} ?",
+    "propositions": [
+      "La cuisine",
+      "Le salon",
+      "La chambre",
+      "Le jardin"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Qu'est-ce qui te fait le plus rire ?",
+    "devinette": "Qu'est-ce qui fait le plus rire {nom} ?",
+    "propositions": [
+      "Les blagues",
+      "Les grimaces",
+      "Les chutes rigolotes",
+      "Les imitations"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel pouvoir magique choisirais-tu ?",
+    "devinette": "Quel pouvoir magique choisirait {nom} ?",
+    "propositions": [
+      "Parler aux animaux",
+      "Lire dans les pensées",
+      "Se téléporter",
+      "Arrêter le temps"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Que fais-tu en premier en rentrant à la maison ?",
+    "devinette": "Que fait {nom} en premier en rentrant à la maison ?",
+    "propositions": [
+      "Manger un truc",
+      "Se mettre en pyjama",
+      "Se poser sur le canapé",
+      "Raconter sa journée"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel est ton fromage préféré ?",
+    "devinette": "Quel est le fromage préféré de {nom} ?",
+    "propositions": [
+      "Camembert",
+      "Comté",
+      "Chèvre",
+      "Je n'aime pas le fromage"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel temps préfères-tu ?",
+    "devinette": "Quel temps préfère {nom} ?",
+    "propositions": [
+      "Grand soleil",
+      "Neige",
+      "Pluie douce",
+      "Vent"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle histoire regarderais-tu encore et encore ?",
+    "devinette": "Quelle histoire regarderait {nom} encore et encore ?",
+    "propositions": [
+      "Une histoire de princesses ou de chevaliers",
+      "Une histoire d'animaux",
+      "Une histoire de super-héros",
+      "Une histoire de magie"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Dans quelle position préfères-tu dormir ?",
+    "devinette": "Dans quelle position préfère dormir {nom} ?",
+    "propositions": [
+      "Sur le dos",
+      "Sur le ventre",
+      "Sur le côté",
+      "En boule"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle est ta fête préférée ?",
+    "devinette": "Quelle est la fête préférée de {nom} ?",
+    "propositions": [
+      "Noël",
+      "Son anniversaire",
+      "Halloween",
+      "Pâques"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Si tu étais un aliment, lequel serais-tu ?",
+    "devinette": "Si {nom} était un aliment, ce serait lequel ?",
+    "propositions": [
+      "Une frite",
+      "Un bonbon",
+      "Une carotte",
+      "Un croissant"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel est ton plus grand talent caché ?",
+    "devinette": "Quel est le plus grand talent caché de {nom} ?",
+    "propositions": [
+      "Faire rire",
+      "Cuisiner",
+      "Dessiner",
+      "Trouver les objets perdus"
+    ]
+  }
+]

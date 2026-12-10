@@ -1,0 +1,1626 @@
+{
+ "_lisezmoi": "Énigmes de la Forêt des Murmures (carte des mondes), thème forêt, arbres, animaux de la forêt, contes et légendes (doux, rien d'effrayant). 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première (« bonne »: 0), l'appli mélange. « boss »: true = coup final du Hibou Brouillon. Contrôle : test/domain/carte/enigmes_test.dart. Énigmes à faire juger : voir enigmes_douteuses dans le rapport de l'agent BC. Passage à 12 étapes (07/11) : 3 énigmes d'étape par monde, donc 9 énigmes d'étape au moins par niveau (2 de plus par niveau) ; à faire juger : voir le rapport de l'agent mondes-12-etapes.",
+ "monde": "foret",
+ "enigmes": [
+  {
+   "id": "foret-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai une grande queue toute touffue.",
+    "Je saute de branche en branche.",
+    "Je cache des noisettes pour l'hiver.",
+    "Je suis roux et je grimpe aux arbres."
+   ],
+   "propositions": [
+    "L'écureuil",
+    "Le lapin",
+    "Le hérisson",
+    "La souris"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis petit et je me promène la nuit.",
+    "Je mange des limaces et des insectes.",
+    "Quand j'ai peur, je me roule en boule.",
+    "Mon dos est couvert de piquants."
+   ],
+   "propositions": [
+    "Le hérisson",
+    "Le chat",
+    "La taupe",
+    "Le lapin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je pousse dans la forêt, surtout en automne.",
+    "J'aime l'humidité, après la pluie.",
+    "J'ai un pied et un chapeau.",
+    "On ne me cueille jamais sans un adulte : certains de mes cousins sont dangereux."
+   ],
+   "propositions": [
+    "Le champignon",
+    "La fleur",
+    "Le gland",
+    "La fougère"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je dors le jour et je me réveille la nuit.",
+    "Je vois très bien dans le noir.",
+    "Je peux tourner la tête très loin en arrière.",
+    "Je fais « hou hou »."
+   ],
+   "propositions": [
+    "Le hibou",
+    "Le pigeon",
+    "Le coq",
+    "Le canard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je tombe des arbres en automne.",
+    "Les écureuils et les geais m'adorent.",
+    "J'ai un petit chapeau.",
+    "Si on me plante, je peux devenir un chêne."
+   ],
+   "propositions": [
+    "Le gland",
+    "La pomme de pin",
+    "La châtaigne",
+    "La noisette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je pousse sur un arbre qui garde ses aiguilles l'hiver.",
+    "Je suis faite d'écailles dures.",
+    "Je cache des graines entre mes écailles.",
+    "Je suis brune et je ressemble un peu à un petit ananas."
+   ],
+   "propositions": [
+    "La pomme de pin",
+    "Le gland",
+    "La noix",
+    "La cerise"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un oiseau.",
+    "Je m'accroche aux troncs des arbres.",
+    "Je tape avec mon bec : toc toc toc !",
+    "Je creuse des trous dans le bois pour trouver des insectes."
+   ],
+   "propositions": [
+    "Le pic vert",
+    "Le moineau",
+    "La poule",
+    "Le perroquet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis grand, fort et tout poilu.",
+    "En hiver, je dors longtemps dans ma tanière.",
+    "J'adore le miel et les baies.",
+    "Beaucoup d'enfants dorment avec une peluche qui me ressemble : un nounours !"
+   ],
+   "propositions": [
+    "L'ours",
+    "Le loup",
+    "Le renard",
+    "Le chien"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je pousse sur les branches des arbres.",
+    "Au printemps, je suis toute verte.",
+    "En automne, je deviens jaune, orange ou rouge.",
+    "Je tombe de l'arbre et je fais crac crac quand on marche dessus."
+   ],
+   "propositions": [
+    "La feuille",
+    "La fleur",
+    "La pomme",
+    "La plume"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-b1",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je traverse la forêt pour aller chez ma mère-grand.",
+    "Je lui apporte une galette et un petit pot de beurre.",
+    "Je rencontre le loup en chemin.",
+    "Je porte un petit chaperon de couleur rouge."
+   ],
+   "propositions": [
+    "Le Petit Chaperon rouge",
+    "Blanche-Neige",
+    "Cendrillon",
+    "Boucle d'or"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-b2",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "J'ai de grandes oreilles et de grandes dents.",
+    "Je vis en meute dans la forêt.",
+    "Dans les contes, on me croise souvent sur le chemin.",
+    "Je hurle à la lune : « Aouuuh ! »"
+   ],
+   "propositions": [
+    "Le loup",
+    "Le renard",
+    "L'ours",
+    "Le chien"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-b3",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je me promène dans les bois et je trouve une maison.",
+    "Je goûte trois bols de soupe.",
+    "Je m'endors dans le plus petit lit.",
+    "Trois ours rentrent chez eux et me découvrent."
+   ],
+   "propositions": [
+    "Boucle d'or",
+    "Blanche-Neige",
+    "Le Petit Poucet",
+    "Peter Pan"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis roux, et le bout de ma queue est souvent blanc.",
+    "Je chasse les souris en sautant dans la neige.",
+    "Je vis dans un terrier.",
+    "Dans les fables, je suis rusé et je trompe le corbeau."
+   ],
+   "propositions": [
+    "Le renard",
+    "Le loup",
+    "Le blaireau",
+    "Le lynx"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je peux vivre plusieurs centaines d'années.",
+    "Mes feuilles ont des bords tout ondulés, en lobes.",
+    "Mon bois est très dur : on en fait des tonneaux.",
+    "Mes fruits sont des glands."
+   ],
+   "propositions": [
+    "Le chêne",
+    "Le sapin",
+    "Le bouleau",
+    "Le saule"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je garde mes aiguilles même en hiver.",
+    "On me décore en décembre.",
+    "Je suis un conifère.",
+    "Je suis l'arbre de Noël."
+   ],
+   "propositions": [
+    "Le sapin",
+    "Le chêne",
+    "Le marronnier",
+    "Le pommier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un grand animal des forêts.",
+    "Le mâle porte des bois sur la tête.",
+    "Ses bois tombent chaque année et repoussent.",
+    "À l'automne, il brame pour appeler les biches."
+   ],
+   "propositions": [
+    "Le cerf",
+    "Le sanglier",
+    "Le chevreuil",
+    "Le bouquetin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je dors la tête en bas.",
+    "Je sors la nuit pour chasser les insectes.",
+    "Je me repère grâce à l'écho des sons que je lance.",
+    "Je suis le seul mammifère qui vole vraiment."
+   ],
+   "propositions": [
+    "La chauve-souris",
+    "Le hibou",
+    "La pie",
+    "Le papillon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis toute petite, mais je pousse en tapis.",
+    "J'aime les endroits humides et ombragés.",
+    "Je n'ai jamais de fleurs.",
+    "Je recouvre les pierres et les troncs, toute verte et douce."
+   ],
+   "propositions": [
+    "La mousse",
+    "Le lierre",
+    "L'herbe",
+    "Le trèfle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je vis avec des milliers de sœurs.",
+    "Notre reine pond tous les œufs.",
+    "Dans la forêt, nous bâtissons des dômes d'aiguilles de pin.",
+    "Je peux porter bien plus lourd que moi."
+   ],
+   "propositions": [
+    "La fourmi",
+    "L'abeille",
+    "La coccinelle",
+    "L'araignée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je pousse dans une bogue qui pique comme un hérisson.",
+    "On me ramasse dans la forêt, en automne.",
+    "On me fait griller dans la cheminée ou au marché.",
+    "Je suis brune et brillante, et avec moi on fait de la crème de marrons."
+   ],
+   "propositions": [
+    "La châtaigne",
+    "Le gland",
+    "La noisette",
+    "La noix"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je vis dans la forêt et je suis très craintive.",
+    "Je n'ai pas de bois sur la tête.",
+    "Mon petit s'appelle le faon.",
+    "Je suis la femelle du cerf."
+   ],
+   "propositions": [
+    "La biche",
+    "La chèvre",
+    "La vache",
+    "La jument"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-b1",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Avec mes frères, je me perds dans la forêt.",
+    "Je suis le plus petit de sept frères.",
+    "La première fois, je sème des cailloux blancs pour retrouver le chemin.",
+    "Plus tard, je chausse les bottes de sept lieues de l'ogre."
+   ],
+   "propositions": [
+    "Le Petit Poucet",
+    "Hansel",
+    "Pinocchio",
+    "Le Petit Prince"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-b2",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je trouve refuge au cœur de la forêt.",
+    "Je découvre une petite maison où vivent sept nains.",
+    "Une pomme me plonge dans un profond sommeil.",
+    "Ma peau est blanche comme la neige."
+   ],
+   "propositions": [
+    "Blanche-Neige",
+    "La Belle au bois dormant",
+    "Raiponce",
+    "Cendrillon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-b3",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je vis caché dans la forêt de Sherwood.",
+    "Je suis un archer très adroit.",
+    "Je prends aux riches pour donner aux pauvres.",
+    "Mon nom parle des bois."
+   ],
+   "propositions": [
+    "Robin des Bois",
+    "Guillaume Tell",
+    "Zorro",
+    "Peter Pan"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Mon écorce est blanche, tachée de noir.",
+    "Elle se détache en fines bandes, comme du papier.",
+    "J'aime les régions fraîches et la lumière.",
+    "Au printemps, on peut récolter ma sève et la boire."
+   ],
+   "propositions": [
+    "Le bouleau",
+    "Le hêtre",
+    "Le platane",
+    "Le peuplier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Mon écorce est lisse et grise.",
+    "Je forme de grandes forêts en France.",
+    "Mes jeunes feuilles sont bordées de petits poils.",
+    "Mon fruit, une petite noix triangulaire, s'appelle la faîne."
+   ],
+   "propositions": [
+    "Le hêtre",
+    "Le frêne",
+    "Le charme",
+    "L'érable"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis l'ancêtre du cochon domestique.",
+    "Je fouille le sol avec mon groin.",
+    "Mes petits ont un pelage rayé : ce sont les marcassins.",
+    "Le mâle a des défenses qui dépassent de sa bouche."
+   ],
+   "propositions": [
+    "Le sanglier",
+    "Le blaireau",
+    "Le cerf",
+    "Le porc-épic"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je creuse de grands terriers avec plusieurs entrées.",
+    "Je sors surtout la nuit.",
+    "Mon museau est blanc avec deux bandes noires.",
+    "Mes poils servaient autrefois à faire des pinceaux à barbe."
+   ],
+   "propositions": [
+    "Le blaireau",
+    "Le putois",
+    "La loutre",
+    "Le raton laveur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Mon visage est blanc, en forme de cœur.",
+    "Je niche souvent dans les granges et les vieux bâtiments.",
+    "Je ne hulule pas : je souffle et je chuinte.",
+    "On m'appelle aussi la dame blanche."
+   ],
+   "propositions": [
+    "L'effraie des clochers",
+    "Le grand-duc",
+    "La chouette hulotte",
+    "Le faucon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je reste vert toute l'année.",
+    "Je grimpe le long des troncs et des murs.",
+    "Je m'accroche grâce à de petites racines crampons.",
+    "Mes baies noires sont toxiques pour nous mais nourrissent les oiseaux."
+   ],
+   "propositions": [
+    "Le lierre",
+    "Le gui",
+    "La vigne",
+    "Le houx"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je pousse sur les branches d'autres arbres.",
+    "Je suis une plante en partie parasite.",
+    "Mes baies sont blanches et collantes.",
+    "Au Nouvel An, on s'embrasse sous moi."
+   ],
+   "propositions": [
+    "Le gui",
+    "Le lierre",
+    "Le houx",
+    "La mousse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un arbre qui aime l'eau.",
+    "On me plante souvent au bord des étangs et des rivières.",
+    "Mes longues branches souples tombent jusqu'au sol.",
+    "On dit que je pleure, à cause de mes branches qui pendent."
+   ],
+   "propositions": [
+    "Le saule pleureur",
+    "Le peuplier",
+    "Le bouleau",
+    "Le platane"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je ressemble à un petit lézard, mais je suis un amphibien.",
+    "Je sors surtout la nuit, ou quand il pleut.",
+    "Ma peau est noire avec de grosses taches jaunes.",
+    "Le roi François Ier m'avait choisie comme emblème."
+   ],
+   "propositions": [
+    "La salamandre",
+    "Le lézard",
+    "Le triton",
+    "La grenouille"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-b1",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis un enchanteur des légendes du roi Arthur.",
+    "On dit que je vis dans la forêt de Brocéliande.",
+    "Je conseille le jeune Arthur.",
+    "On raconte que la fée Viviane me retient dans une prison d'air."
+   ],
+   "propositions": [
+    "Merlin",
+    "Gandalf",
+    "Lancelot",
+    "Perceval"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-b2",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je dors pendant cent ans.",
+    "Une fée m'a jeté un sort à mon baptême.",
+    "Je me pique le doigt avec un fuseau.",
+    "Autour de mon château pousse une forêt de ronces."
+   ],
+   "propositions": [
+    "La Belle au bois dormant",
+    "Blanche-Neige",
+    "Raiponce",
+    "La Petite Sirène"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-b3",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Nous sommes un frère et une sœur.",
+    "Perdus dans la forêt, nous trouvons une maison étonnante.",
+    "Elle est faite de pain d'épices et de friandises.",
+    "Notre conte a été recueilli par les frères Grimm."
+   ],
+   "propositions": [
+    "Hansel et Gretel",
+    "Le Petit Poucet",
+    "Les Trois Petits Cochons",
+    "Boucle d'or"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une forêt de Bretagne.",
+    "On m'identifie souvent à la forêt de Paimpont.",
+    "On y trouve la fontaine de Barenton et le Val sans retour.",
+    "Merlin et la fée Viviane y vivent, selon la légende."
+   ],
+   "propositions": [
+    "Brocéliande",
+    "Fontainebleau",
+    "La Forêt-Noire",
+    "Sherwood"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une grande forêt au sud de Paris.",
+    "Les grimpeurs viennent escalader mes blocs de grès.",
+    "Les peintres de Barbizon m'ont souvent représentée.",
+    "Un château royal porte le même nom que moi."
+   ],
+   "propositions": [
+    "Fontainebleau",
+    "Compiègne",
+    "Rambouillet",
+    "Brocéliande"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis l'un des plus grands arbres du monde.",
+    "Le plus haut de mon espèce dépasse 115 mètres.",
+    "Je pousse surtout sur la côte de Californie.",
+    "Mon écorce rouge et épaisse résiste au feu."
+   ],
+   "propositions": [
+    "Le séquoia",
+    "Le baobab",
+    "L'eucalyptus",
+    "Le cèdre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un félin sauvage d'Europe.",
+    "J'ai des pinceaux de poils noirs au bout des oreilles.",
+    "Ma queue est courte, avec un bout noir.",
+    "En France, je vis dans le Jura, les Vosges et les Alpes."
+   ],
+   "propositions": [
+    "Le lynx",
+    "Le chat forestier",
+    "Le puma",
+    "L'ocelot"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je me passe surtout dans les feuilles.",
+    "J'ai besoin de lumière, d'eau et de gaz carbonique.",
+    "Grâce à moi, la plante fabrique ses sucres.",
+    "Je rejette de l'oxygène dans l'air."
+   ],
+   "propositions": [
+    "La photosynthèse",
+    "La respiration",
+    "La germination",
+    "La pollinisation"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis la partie cachée d'un champignon.",
+    "Je forme un réseau de fins filaments sous la terre.",
+    "Je relie parfois les racines des arbres entre elles.",
+    "Le champignon qu'on voit n'est que mon « fruit »."
+   ],
+   "propositions": [
+    "Le mycélium",
+    "Le lichen",
+    "La spore",
+    "La racine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis l'association d'une algue et d'un champignon.",
+    "Je pousse sur les écorces et les rochers.",
+    "Je suis très sensible à la pollution de l'air.",
+    "Dans le Grand Nord, les rennes me mangent en hiver."
+   ],
+   "propositions": [
+    "Le lichen",
+    "La mousse",
+    "La fougère",
+    "Le gui"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'apparais quand on coupe le tronc d'un arbre.",
+    "Chaque année, l'arbre en ajoute un.",
+    "On me compte pour connaître l'âge de l'arbre.",
+    "Je forme des cercles dans le bois, du cœur vers l'écorce."
+   ],
+   "propositions": [
+    "Les cernes",
+    "Les nœuds",
+    "Les racines",
+    "Les bourgeons"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une fable de Jean de La Fontaine.",
+    "Deux plantes y discutent au bord de l'eau.",
+    "L'un se croit très fort ; l'autre plie mais ne casse pas.",
+    "« Je plie, et ne romps pas », dit le plus petit des deux."
+   ],
+   "propositions": [
+    "Le Chêne et le Roseau",
+    "Le Lièvre et la Tortue",
+    "Le Loup et l'Agneau",
+    "La Cigale et la Fourmi"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-b1",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Nous sommes deux animaux d'une fable de La Fontaine.",
+    "L'un de nous est perché sur un arbre.",
+    "Il tient en son bec un fromage.",
+    "L'autre le flatte pour le faire tomber."
+   ],
+   "propositions": [
+    "Le Corbeau et le Renard",
+    "La Cigale et la Fourmi",
+    "Le Lièvre et la Tortue",
+    "Le Lion et le Rat"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-b2",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Nous sommes des arbres qui marchent et qui parlent.",
+    "Nous apparaissons dans Le Seigneur des anneaux.",
+    "Notre doyen s'appelle Sylvebarbe.",
+    "Nous gardons la forêt de Fangorn."
+   ],
+   "propositions": [
+    "Les Ents",
+    "Les Elfes",
+    "Les Hobbits",
+    "Les Nains"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-b3",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je grandis dans la jungle de l'Inde.",
+    "Une famille de loups m'élève.",
+    "Mes amis sont un ours et une panthère noire.",
+    "Je suis le héros du Livre de la jungle de Rudyard Kipling."
+   ],
+   "propositions": [
+    "Mowgli",
+    "Tarzan",
+    "Peter Pan",
+    "Robinson Crusoé"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis l'une des dernières forêts primaires de plaine d'Europe.",
+    "Je m'étends de part et d'autre de la frontière entre la Pologne et la Biélorussie.",
+    "Le bison d'Europe y vit en liberté.",
+    "Ma partie polonaise est au patrimoine mondial de l'Unesco depuis 1979."
+   ],
+   "propositions": [
+    "Białowieża",
+    "La Forêt-Noire",
+    "Brocéliande",
+    "Tronçais"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un arbre vivant des montagnes de Californie.",
+    "J'ai plus de 4 800 ans.",
+    "Je suis un pin de l'espèce Pinus longaeva.",
+    "Je porte le nom du patriarche de la Bible qui vécut 969 ans."
+   ],
+   "propositions": [
+    "Mathusalem",
+    "Hypérion",
+    "General Sherman",
+    "Le chêne d'Allouville"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une chênaie domaniale de l'Allier.",
+    "On m'a replantée sous Louis XIV pour la marine royale.",
+    "Mes chênes sont recherchés pour les tonneaux de vin.",
+    "Une de mes parcelles s'appelle la futaie Colbert."
+   ],
+   "propositions": [
+    "Tronçais",
+    "Bercé",
+    "Compiègne",
+    "Chaux"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Dans la mythologie grecque, je suis une nymphe.",
+    "Je suis liée aux arbres.",
+    "Mon nom vient du mot grec qui désigne le chêne.",
+    "Mes sœurs les hamadryades ne font qu'un avec leur arbre."
+   ],
+   "propositions": [
+    "Une dryade",
+    "Une néréide",
+    "Une naïade",
+    "Une muse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un arbre immense de la mythologie nordique.",
+    "Mes branches relient les neuf mondes.",
+    "L'écureuil Ratatosk court le long de mon tronc.",
+    "On dit souvent que je suis un frêne."
+   ],
+   "propositions": [
+    "Yggdrasil",
+    "Asgard",
+    "Midgard",
+    "Valhalla"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Nous sommes une forme rare et tordue d'un arbre très commun.",
+    "On nous trouve surtout dans la Montagne de Reims.",
+    "Nos branches se courbent en parapluie.",
+    "Nous sommes des hêtres tortillards."
+   ],
+   "propositions": [
+    "Les faux de Verzy",
+    "Les baobabs de Morondava",
+    "Les ifs de Fortingall",
+    "Les chênes de Tronçais"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis le plus grand ensemble forestier de la planète.",
+    "Je fais le tour de l'hémisphère Nord.",
+    "J'abrite surtout des épicéas, des pins et des mélèzes.",
+    "On m'appelle aussi la forêt boréale."
+   ],
+   "propositions": [
+    "La taïga",
+    "La toundra",
+    "La savane",
+    "La forêt amazonienne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un court récit d'un écrivain de Provence.",
+    "Mon héros, un berger, plante des glands un à un, pendant des années.",
+    "Grâce à lui, une forêt renaît dans une vallée déserte.",
+    "Mon titre dit tout : il plantait des arbres."
+   ],
+   "propositions": [
+    "L'Homme qui plantait des arbres",
+    "Le Hussard sur le toit",
+    "Regain",
+    "Colline"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un arbre très ancien : mes ancêtres vivaient au temps des dinosaures.",
+    "On m'appelle aussi l'arbre aux quarante écus.",
+    "Mes feuilles en forme d'éventail deviennent jaune d'or en automne.",
+    "Certains de mes semblables ont survécu à la bombe d'Hiroshima."
+   ],
+   "propositions": [
+    "Le ginkgo",
+    "Le séquoia",
+    "Le magnolia",
+    "Le cèdre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-b1",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis le héros d'un roman d'Italo Calvino.",
+    "À douze ans, je grimpe dans un arbre du jardin familial.",
+    "Je jure de ne plus jamais remettre pied à terre.",
+    "Je passe toute ma vie dans les arbres."
+   ],
+   "propositions": [
+    "Le Baron perché",
+    "Le Vicomte pourfendu",
+    "Le Chevalier inexistant",
+    "Pinocchio"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-b2",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un écrivain américain du XIXe siècle.",
+    "J'ai vécu deux ans dans une cabane au bord d'un étang.",
+    "Mon livre raconte cette vie simple dans les bois.",
+    "Il s'intitule Walden ou la Vie dans les bois."
+   ],
+   "propositions": [
+    "Henry David Thoreau",
+    "Walt Whitman",
+    "Mark Twain",
+    "Jack London"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-b3",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis une pièce de Shakespeare.",
+    "Des amoureux se perdent dans une forêt près d'Athènes.",
+    "Obéron, roi des fées, s'y dispute avec Titania.",
+    "Le lutin Puck y sème la pagaille."
+   ],
+   "propositions": [
+    "Le Songe d'une nuit d'été",
+    "La Tempête",
+    "Roméo et Juliette",
+    "Macbeth"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un petit insecte.",
+    "Mon dos est rouge avec des points noirs.",
+    "Je mange les pucerons du jardin.",
+    "On dit que je porte bonheur quand je me pose sur toi."
+   ],
+   "propositions": [
+    "La coccinelle",
+    "La mouche",
+    "L'abeille",
+    "Le papillon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-11",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je pousse dans les bois, sur un petit arbuste.",
+    "On me ramasse dans les sous-bois en été.",
+    "Je suis un petit fruit tout rond.",
+    "Je suis bleue et je te colore la langue en violet."
+   ],
+   "propositions": [
+    "La myrtille",
+    "La groseille",
+    "La framboise",
+    "La cerise"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-12",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un petit oiseau brun.",
+    "On m'entend surtout le soir et la nuit.",
+    "On dit que je chante très bien.",
+    "Je suis le champion du chant dans les bois."
+   ],
+   "propositions": [
+    "Le rossignol",
+    "Le corbeau",
+    "Le pigeon",
+    "Le canard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-13",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un oiseau qui se cache dans les arbres.",
+    "Au printemps, j'annonce mon arrivée en chantant.",
+    "Je pose mes œufs dans le nid d'un autre oiseau.",
+    "Mon chant fait « cou-cou ! » et il y a une horloge qui porte mon nom."
+   ],
+   "propositions": [
+    "Le coucou",
+    "Le moineau",
+    "Le héron",
+    "La poule"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-14",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je pousse dans la forêt ou dans le jardin.",
+    "Je suis un petit fruit rouge fait de plein de petites billes.",
+    "Je suis rouge, douce et un peu acidulée.",
+    "Je suis rouge comme la fraise, mais je suis creuse à l'intérieur."
+   ],
+   "propositions": [
+    "La framboise",
+    "La fraise",
+    "La cerise",
+    "La groseille"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pc-b4",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis très vieux et très grand.",
+    "Des oiseaux font leur nid dans mes branches.",
+    "Mes racines s'enfoncent dans la terre.",
+    "J'ai un tronc, des branches et des feuilles."
+   ],
+   "propositions": [
+    "L'arbre",
+    "La fleur",
+    "Le champignon",
+    "Le rocher"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je travaille dehors toute l'année.",
+    "Je surveille la forêt et ses habitants.",
+    "Je protège les animaux et je préviens des risques d'incendie.",
+    "Je suis le gardien de la forêt."
+   ],
+   "propositions": [
+    "Le garde forestier",
+    "Le pompier",
+    "Le facteur",
+    "Le boulanger"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-11",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un arbre de verger.",
+    "Au printemps, je me couvre de fleurs blanches et roses.",
+    "En automne, mes branches plient sous mes fruits.",
+    "Mes fruits s'appellent des pommes."
+   ],
+   "propositions": [
+    "Le pommier",
+    "Le cerisier",
+    "Le poirier",
+    "Le prunier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-12",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Les enfants adorent me construire.",
+    "On me bâtit avec des planches, des branches ou des draps.",
+    "Je suis perchée dans un arbre ou cachée au fond du jardin.",
+    "Je suis une petite maison secrète, pour jouer."
+   ],
+   "propositions": [
+    "La cabane",
+    "Le château",
+    "L'immeuble",
+    "La villa"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-13",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je travaille en pleine forêt.",
+    "Je porte de grosses chaussures et une chemise à carreaux.",
+    "J'ai une grande hache, ou une scie qui fait « brrr ».",
+    "Je coupe des arbres pour faire du bois."
+   ],
+   "propositions": [
+    "Le bûcheron",
+    "Le pompier",
+    "Le facteur",
+    "Le boulanger"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-14",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je pousse dans les haies et les sous-bois.",
+    "Au début du printemps, je porte de longues chaînettes jaunes.",
+    "Mes fruits sont de petites coques dures.",
+    "Mes fruits, les noisettes, se cachent dans la pâte à tartiner."
+   ],
+   "propositions": [
+    "Le noisetier",
+    "Le noyer",
+    "Le châtaignier",
+    "L'amandier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pm-b4",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je coule dans l'arbre, comme le sang dans ton corps.",
+    "Je monte depuis les racines jusqu'aux feuilles.",
+    "Au printemps, je circule plus vite : l'arbre se réveille.",
+    "Au Québec, avec moi, on fait le sirop d'érable."
+   ],
+   "propositions": [
+    "La sève",
+    "L'écorce",
+    "La résine",
+    "Le miel"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je vis dans les forêts tropicales de Bornéo et de Sumatra.",
+    "J'ai des bras très longs et un poil roux.",
+    "Je construis un nid dans les arbres pour dormir.",
+    "Mon nom, en malais, veut dire « homme de la forêt »."
+   ],
+   "propositions": [
+    "L'orang-outan",
+    "Le gorille",
+    "Le chimpanzé",
+    "Le gibbon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-11",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je vis dans la forêt tropicale.",
+    "Je suis un oiseau au plumage noir avec une tache colorée.",
+    "J'ai un énorme bec orange et léger.",
+    "Mon bec est presque aussi gros que moi."
+   ],
+   "propositions": [
+    "Le toucan",
+    "Le perroquet",
+    "Le flamant",
+    "Le pélican"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-12",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "On me voit dans la jungle.",
+    "Je suis une plante qui grimpe vers la lumière.",
+    "Je m'enroule autour des troncs.",
+    "Tarzan se balance en s'accrochant à moi."
+   ],
+   "propositions": [
+    "La liane",
+    "La racine",
+    "La fougère",
+    "L'orchidée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-13",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis l'une des quatre saisons.",
+    "Dans la forêt, je peins les arbres en jaune, orange et rouge.",
+    "Les feuilles tombent et les champignons sortent.",
+    "Je viens après l'été et avant l'hiver."
+   ],
+   "propositions": [
+    "L'automne",
+    "Le printemps",
+    "L'été",
+    "L'hiver"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-14",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un pantin de bois.",
+    "Mon créateur est un menuisier appelé Geppetto.",
+    "Mon nez s'allonge quand je mens.",
+    "Je suis un pantin qui rêve de devenir un vrai petit garçon."
+   ],
+   "propositions": [
+    "Pinocchio",
+    "Peter Pan",
+    "Pierre Lapin",
+    "Aladdin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-pt-b4",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis la plus grande forêt tropicale de la planète.",
+    "Je m'étends sur plusieurs pays d'Amérique du Sud, dont le Brésil.",
+    "Des jaguars, des singes et d'innombrables oiseaux y vivent.",
+    "Un fleuve géant me traverse et me donne son nom : l'Amazone."
+   ],
+   "propositions": [
+    "La forêt amazonienne",
+    "La taïga",
+    "La forêt de Sherwood",
+    "La Forêt-Noire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une molécule fabriquée par les plantes.",
+    "Je forme les parois de leurs cellules et je leur donne de la rigidité.",
+    "Je suis le principal constituant du coton et du bois.",
+    "On m'extrait du bois pour fabriquer du papier."
+   ],
+   "propositions": [
+    "La cellulose",
+    "La chlorophylle",
+    "La lignine",
+    "La sève"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-11",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis la deuxième plus grande forêt tropicale du monde.",
+    "Je m'étends sur plusieurs pays d'Afrique centrale.",
+    "Les gorilles et les éléphants de forêt y vivent.",
+    "Un grand fleuve du même nom m'irrigue."
+   ],
+   "propositions": [
+    "Le bassin du Congo",
+    "La forêt amazonienne",
+    "La forêt de Bornéo",
+    "La forêt de Tasmanie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-12",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un arbre de l'est de l'Amérique du Nord.",
+    "À l'automne, mes feuilles passent du vert au rouge éclatant.",
+    "Au printemps, on perce mon tronc pour récolter ma sève.",
+    "Ma feuille est sur le drapeau du Canada et je donne un sirop."
+   ],
+   "propositions": [
+    "L'érable à sucre",
+    "Le chêne rouge",
+    "Le bouleau jaune",
+    "Le peuplier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-13",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un phénomène qui touche beaucoup de forêts du monde.",
+    "Je consiste à faire disparaître des forêts pour d'autres usages.",
+    "On me cause en coupant des arbres pour cultiver, élever ou construire.",
+    "On lutte contre moi en plantant et en reboisant."
+   ],
+   "propositions": [
+    "La déforestation",
+    "L'érosion",
+    "La pollinisation",
+    "La germination"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-14",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un rôle joué par les forêts et les océans.",
+    "Je retiens un gaz qui réchauffe la planète.",
+    "Les arbres l'absorbent par leurs feuilles et le gardent dans leur bois.",
+    "Je stocke le CO₂ au lieu de le laisser dans l'air."
+   ],
+   "propositions": [
+    "Un puits de carbone",
+    "Un puits de pétrole",
+    "Un puits d'eau",
+    "Un puits de lumière"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-cm-b4",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un étage de la forêt.",
+    "Je me trouve loin du sol, à plusieurs dizaines de mètres dans les forêts tropicales.",
+    "Je reçois presque toute la lumière du soleil.",
+    "Je suis formée par la cime des arbres les plus hauts."
+   ],
+   "propositions": [
+    "La canopée",
+    "Le sous-bois",
+    "La litière",
+    "La clairière"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un conifère à aiguilles sombres.",
+    "Je peux vivre plus de mille ans.",
+    "Mes baies rouges cachent une graine toxique.",
+    "Au Moyen Âge, mon bois élastique servait à fabriquer des arcs."
+   ],
+   "propositions": [
+    "L'if",
+    "Le cyprès",
+    "Le mélèze",
+    "Le thuya"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-11",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je pousse autour de la Méditerranée.",
+    "On récolte mon écorce tous les neuf ans environ, sans me tuer.",
+    "Mon écorce sert à fabriquer des bouchons.",
+    "Je suis le chêne qui fournit le liège."
+   ],
+   "propositions": [
+    "Le chêne-liège",
+    "Le chêne vert",
+    "Le hêtre",
+    "Le châtaignier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une forêt de hêtres aux troncs très droits, comme les colonnes d'une cathédrale.",
+    "Je borde une grande capitale européenne.",
+    "Une partie de mes hêtraies est inscrite au patrimoine mondial de l'Unesco depuis 2017.",
+    "On m'appelle la forêt de Bruxelles."
+   ],
+   "propositions": [
+    "La forêt de Soignes",
+    "La forêt d'Ardenne",
+    "La Forêt-Noire",
+    "La forêt de Sherwood"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-13",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je vis dans les forêts tropicales d'Afrique centrale.",
+    "Les scientifiques ne m'ont décrit qu'en 1901.",
+    "J'ai des rayures de zèbre sur les pattes et l'arrière.",
+    "Je suis le seul cousin vivant de la girafe."
+   ],
+   "propositions": [
+    "L'okapi",
+    "Le zèbre",
+    "Le tapir",
+    "Le bongo"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-14",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une façon de gérer une forêt.",
+    "Mes arbres sont coupés régulièrement et repoussent à partir de leurs souches.",
+    "Mes troncs fins servent surtout au bois de chauffage.",
+    "Je suis les arbres qui repoussent de souche, plus bas que la futaie."
+   ],
+   "propositions": [
+    "Le taillis",
+    "La futaie",
+    "La clairière",
+    "La haie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "foret-lf-b4",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un arbre géant à la silhouette étrange, comme planté à l'envers.",
+    "Je pousse dans la savane africaine et à Madagascar.",
+    "Mon tronc énorme stocke de l'eau pour la saison sèche.",
+    "Le Petit Prince redoute que je prenne toute sa planète."
+   ],
+   "propositions": [
+    "Le baobab",
+    "L'acacia",
+    "Le palmier",
+    "Le manguier"
+   ],
+   "bonne": 0
+  }
+ ]
+}

@@ -1,0 +1,1086 @@
+{
+ "_lisezmoi": "Énigmes des Abysses Lumineuses (carte des mondes), thème fonds marins de nuit : animaux des profondeurs, lumière vivante, cheminées sous-marines, océans et mers, plongée et engins sous-marins ; rien d'effrayant (pas de dents, pas de requin). Aucune réponse déjà prise par l'Archipel des Énigmes. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de Lulu Ballon-Lune (géographie, sciences & nature). 14 étapes dont 3 énigmes : 10 énigmes d'étape (il en faut 9 : Enigme.minimumPourEtapes(3)) et 2 de boss par niveau. Contrôle : test/domain/carte/enigmes_test.dart et test/features/carte/monde_abysses_test.dart. À faire juger : abysses-lf-01 (sources hydrothermales : eau jusqu'à environ 400 °C, découvertes en 1977 par le submersible Alvin), abysses-pm-06 (krill : du norvégien « krill », petit alevin), abysses-pt-12 (environ la moitié de l'oxygène vient des océans), abysses-cm-08 (Kiwa hirsuta, décrit en 2005, découvert au sud de l'île de Pâques), abysses-lf-10 (environ 71 % de la surface).",
+ "monde": "abysses",
+ "enigmes": [
+  {
+   "id": "abysses-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis toute ronde et transparente.",
+    "Sous l'eau, je monte toujours vers le haut.",
+    "Quand j'arrive en haut, je fais « plop ! ».",
+    "Les poissons en font en soufflant, et toi aussi dans ton bain."
+   ],
+   "propositions": [
+    "La bulle",
+    "Le caillou",
+    "Le coquillage",
+    "La goutte de pluie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis tout doux et doré, au fond de la mer comme sur la plage.",
+    "Je suis fait de minuscules grains.",
+    "On construit des châteaux avec moi.",
+    "Je glisse entre tes doigts et je pique un peu les yeux."
+   ],
+   "propositions": [
+    "Le sable",
+    "La neige",
+    "La farine",
+    "Le sucre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis la maison dure d'un petit animal tout mou.",
+    "On me ramasse sur la plage.",
+    "Certains sont en spirale, d'autres ont deux moitiés.",
+    "Si on me colle à l'oreille, on croit entendre la mer."
+   ],
+   "propositions": [
+    "Le coquillage",
+    "La pomme de pin",
+    "Le galet",
+    "La plume"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis tout rond et plein de piquants.",
+    "Je vis sur les rochers, au fond de la mer.",
+    "Je ressemble un peu à une châtaigne.",
+    "Il ne faut pas marcher sur moi pieds nus !"
+   ],
+   "propositions": [
+    "L'oursin",
+    "Le hérisson",
+    "La moule",
+    "L'escargot"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un bateau un peu spécial.",
+    "Je peux plonger tout entier sous l'eau.",
+    "Mon périscope me permet de regarder au-dessus des vagues.",
+    "Une célèbre chanson dit que je suis jaune."
+   ],
+   "propositions": [
+    "Le sous-marin",
+    "Le voilier",
+    "L'hélicoptère",
+    "Le train"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Au fond de la mer, il fait tout noir : on a besoin de moi.",
+    "Je fais de la lumière quand on appuie sur mon bouton.",
+    "Je marche avec des piles.",
+    "Je tiens dans la main, et je fais un rond de lumière."
+   ],
+   "propositions": [
+    "La lampe de poche",
+    "La cuillère",
+    "Le parapluie",
+    "La clé"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On nous enfile aux pieds.",
+    "Grâce à nous, on nage beaucoup plus vite.",
+    "Nous ressemblons aux pattes d'un canard.",
+    "Avec nous, on ne peut pas bien marcher sur la plage !"
+   ],
+   "propositions": [
+    "Les palmes",
+    "Les bottes",
+    "Les chaussons",
+    "Les patins"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai deux grosses pinces et de longues antennes.",
+    "Je marche au fond de la mer sur mes dix pattes.",
+    "Ma carapace est souvent bleue ou brune.",
+    "Je ressemble à une très grosse écrevisse."
+   ],
+   "propositions": [
+    "Le homard",
+    "L'escargot",
+    "La grenouille",
+    "Le papillon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis toute petite et j'ai beaucoup de pattes.",
+    "Quand j'ai peur, je nage à reculons d'un coup de queue.",
+    "J'ai de très longues moustaches.",
+    "Cuite, je deviens toute rose."
+   ],
+   "propositions": [
+    "La crevette",
+    "La coccinelle",
+    "La fourmi",
+    "La limace"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je porte un gros casque rond en métal, avec une petite fenêtre.",
+    "Mes chaussures sont très lourdes, pour rester au fond.",
+    "Un long tuyau m'apporte de l'air depuis le bateau.",
+    "Je marche tout doucement sous la mer."
+   ],
+   "propositions": [
+    "Le scaphandrier",
+    "L'astronaute",
+    "Le pompier",
+    "Le chevalier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pc-11",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis dans l'eau de la mer, mais on ne me voit pas.",
+    "Si tu bois la tasse, tu me goûtes tout de suite.",
+    "On me met aussi sur les frites.",
+    "Je suis blanc et je pique un peu la langue."
+   ],
+   "propositions": [
+    "Le sel",
+    "Le sucre",
+    "Le poivre",
+    "Le miel"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pc-12",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Les poissons s'en servent pour avancer et pour tourner.",
+    "Ils en ont sur le dos, sur les côtés et au bout de la queue.",
+    "Elles sont fines, souvent un peu transparentes.",
+    "Les oiseaux ont des ailes, les poissons ont des… ?"
+   ],
+   "propositions": [
+    "Les nageoires",
+    "Les ailes",
+    "Les pattes",
+    "Les cornes"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un petit animal de la mer, avec des pinces.",
+    "Je n'ai pas de maison à moi : j'emprunte une coquille vide.",
+    "Quand je grandis, je déménage dans une coquille plus grande.",
+    "Mon nom ressemble à celui d'un monsieur qui vit tout seul."
+   ],
+   "propositions": [
+    "Le bernard-l'ermite",
+    "Le homard",
+    "L'escargot",
+    "La crevette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un énorme poisson, tout plat et tout rond.",
+    "On dirait une grosse tête avec deux longues nageoires.",
+    "Je peux peser plus d'une tonne.",
+    "Mon nom fait penser à une chose ronde qui brille dans le ciel la nuit."
+   ],
+   "propositions": [
+    "Le poisson-lune",
+    "Le poisson-chat",
+    "Le poisson-scie",
+    "Le poisson rouge"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un poisson tout plat, comme un grand tapis.",
+    "Quand je nage, on dirait que je vole.",
+    "Je peux mesurer plus de 5 mètres d'une nageoire à l'autre.",
+    "Ma bouche est entre deux petites cornes."
+   ],
+   "propositions": [
+    "La raie manta",
+    "La sole",
+    "Le requin-marteau",
+    "Le turbot"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis tout mou et je rampe lentement sur le fond.",
+    "Je n'ai pas de cerveau.",
+    "Quand on m'embête, je peux recracher une partie de mon ventre.",
+    "Mon nom fait penser à un légume vert de l'été."
+   ],
+   "propositions": [
+    "Le concombre de mer",
+    "La limace",
+    "Le ver de terre",
+    "La chenille"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un animal, même si on croit souvent que je suis une plante.",
+    "Je reste accrochée au même endroit toute ma vie.",
+    "Mon corps est plein de petits trous qui filtrent l'eau.",
+    "Dans la salle de bain, on se lave avec une de mes copies."
+   ],
+   "propositions": [
+    "L'éponge",
+    "L'algue",
+    "Le champignon",
+    "Le coquillage"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Nous sommes de toutes petites crevettes.",
+    "Nous vivons en bancs immenses dans les mers froides.",
+    "Les baleines bleues nous avalent par tonnes.",
+    "Notre nom vient d'un mot norvégien qui veut dire « petit alevin »."
+   ],
+   "propositions": [
+    "Le krill",
+    "Le plancton",
+    "Le caviar",
+    "Le corail"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un tube en forme de J.",
+    "On me met dans la bouche pour respirer la tête sous l'eau.",
+    "Je dépasse au-dessus des vagues.",
+    "On m'utilise souvent avec un masque, pour regarder les poissons."
+   ],
+   "propositions": [
+    "Le tuba",
+    "La paille",
+    "La flûte",
+    "Le stylo"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un poisson très long, qui ressemble à un serpent.",
+    "Je fais des milliers de kilomètres pour aller pondre.",
+    "Je nais dans la mer des Sargasses.",
+    "Mes bébés s'appellent des civelles."
+   ],
+   "propositions": [
+    "L'anguille",
+    "Le serpent de mer",
+    "La murène",
+    "Le ver"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je peux être verte, rouge ou brune.",
+    "Je pousse dans la mer, accrochée aux rochers.",
+    "Je n'ai ni racines ni fleurs.",
+    "On m'enroule autour des sushis."
+   ],
+   "propositions": [
+    "L'algue",
+    "La salade",
+    "Le persil",
+    "Le trèfle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un oiseau, mais je ne vole pas.",
+    "Je plonge à plus de 500 mètres pour pêcher.",
+    "Je vis sur la glace, tout au sud de la Terre.",
+    "Le papa garde l'œuf bien au chaud sur ses pieds."
+   ],
+   "propositions": [
+    "Le manchot empereur",
+    "Le pingouin",
+    "L'autruche",
+    "Le pélican"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pm-11",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un océan.",
+    "Christophe Colomb m'a traversé pour aller en Amérique.",
+    "Je sépare l'Europe et l'Afrique de l'Amérique.",
+    "Je suis le deuxième plus grand océan du monde."
+   ],
+   "propositions": [
+    "L'océan Atlantique",
+    "L'océan Indien",
+    "L'océan Arctique",
+    "La mer Noire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pm-12",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "C'est grâce à nous que les poissons respirent sous l'eau.",
+    "Nous sommes de chaque côté de leur tête.",
+    "Nous prenons l'oxygène qui est dans l'eau.",
+    "Toi, tu as des poumons ; les poissons ont des… ?"
+   ],
+   "propositions": [
+    "Les branchies",
+    "Les poumons",
+    "Les écailles",
+    "Les nageoires"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis ronde, blanche ou un peu nacrée.",
+    "Je pousse lentement à l'intérieur d'un coquillage.",
+    "Tout commence par un petit grain qui gêne l'huître.",
+    "On m'enfile en collier."
+   ],
+   "propositions": [
+    "La perle",
+    "Le corail",
+    "Le diamant",
+    "L'ambre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis la couche brillante à l'intérieur de certains coquillages.",
+    "Je fais des reflets de toutes les couleurs.",
+    "Autrefois, on faisait des boutons avec moi.",
+    "Les huîtres m'utilisent pour fabriquer les perles."
+   ],
+   "propositions": [
+    "La nacre",
+    "L'ivoire",
+    "Le cristal",
+    "L'émail"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une mer presque fermée.",
+    "Je touche l'Europe, l'Afrique et l'Asie.",
+    "Le détroit de Gibraltar me relie à l'océan.",
+    "Marseille, Barcelone et Alger sont sur mes bords."
+   ],
+   "propositions": [
+    "La mer Méditerranée",
+    "La mer du Nord",
+    "La mer Baltique",
+    "La mer Rouge"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une île en forme d'anneau.",
+    "Au milieu de moi, il y a un lagon.",
+    "Je suis fait de corail qui a poussé autour d'un ancien volcan.",
+    "Les Maldives en sont faites."
+   ],
+   "propositions": [
+    "L'atoll",
+    "Le fjord",
+    "Le delta",
+    "La presqu'île"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un cousin de l'hippocampe.",
+    "Mon corps est couvert de petits bouts qui ressemblent à des algues.",
+    "Je vis au sud de l'Australie.",
+    "Mon nom fait penser à une créature de légende qui crache du feu."
+   ],
+   "propositions": [
+    "Le dragon de mer feuillu",
+    "Le poisson-pierre",
+    "Le triton",
+    "Le gecko"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Plus on descend sous l'eau, plus je deviens forte.",
+    "C'est moi qui fais mal aux oreilles au fond de la piscine.",
+    "Les sous-marins ont une coque épaisse pour me résister.",
+    "Je me mesure en bars."
+   ],
+   "propositions": [
+    "La pression",
+    "La température",
+    "La vitesse",
+    "La lumière"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je flotte sur la mer, mais je suis fait d'eau douce.",
+    "On ne voit qu'un petit bout de moi au-dessus de l'eau.",
+    "Je me suis détaché d'un glacier.",
+    "Le Titanic m'a heurté en 1912."
+   ],
+   "propositions": [
+    "L'iceberg",
+    "Le récif",
+    "L'atoll",
+    "Le geyser"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je croque le corail avec mes dents soudées en bec.",
+    "Une partie du sable blanc des plages vient de moi.",
+    "La nuit, je dors dans une bulle de bave.",
+    "Je suis très coloré, comme un oiseau des pays chauds."
+   ],
+   "propositions": [
+    "Le poisson-perroquet",
+    "Le poisson-clown",
+    "Le poisson-chirurgien",
+    "Le mérou"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "J'ai huit bras et deux longs tentacules.",
+    "Je change de couleur en un clin d'œil.",
+    "Mon os blanc est donné aux oiseaux en cage.",
+    "Mon encre s'appelle la sépia."
+   ],
+   "propositions": [
+    "La seiche",
+    "Le calmar",
+    "La pieuvre",
+    "Le homard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une fenêtre toute ronde.",
+    "On me trouve sur les bateaux et les sous-marins.",
+    "Je suis très épais, pour résister à l'eau.",
+    "Les marins me ferment bien fort quand il y a de la tempête."
+   ],
+   "propositions": [
+    "Le hublot",
+    "Le périscope",
+    "La lucarne",
+    "Le vitrail"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pt-11",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis le troisième plus grand océan.",
+    "Je baigne l'Inde et la côte est de l'Afrique.",
+    "Madagascar est dans mes eaux.",
+    "La Réunion et l'île Maurice sont chez moi."
+   ],
+   "propositions": [
+    "L'océan Indien",
+    "L'océan Atlantique",
+    "L'océan Austral",
+    "La mer de Chine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-pt-12",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Les poissons me prennent dans l'eau avec leurs branchies.",
+    "Les plongeurs m'emportent dans leurs bouteilles.",
+    "Les algues de la mer en fabriquent environ la moitié de celui de la Terre.",
+    "Mon symbole chimique est O."
+   ],
+   "propositions": [
+    "L'oxygène",
+    "L'azote",
+    "Le gaz carbonique",
+    "L'hélium"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un engin pour descendre tout au fond de la mer.",
+    "Mon nom veut dire « bateau des profondeurs ».",
+    "J'ai été inventé par le savant suisse Auguste Piccard.",
+    "En 1960, l'un de moi, le Trieste, est descendu au point le plus profond des océans."
+   ],
+   "propositions": [
+    "Le bathyscaphe",
+    "Le scaphandre",
+    "La cloche à plongeur",
+    "L'hydravion"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un petit poisson des profondeurs.",
+    "Mon corps est piqué de petits points qui brillent, les photophores.",
+    "Chaque nuit, avec mes cousins, je remonte vers la surface pour manger.",
+    "On dit que nous sommes parmi les poissons les plus nombreux du monde."
+   ],
+   "propositions": [
+    "Le poisson-lanterne",
+    "Le poisson volant",
+    "Le hareng",
+    "La sardine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je vis tout au fond, dans le noir.",
+    "Une petite lumière pend au bout d'une antenne, sur ma tête.",
+    "Je m'en sers comme d'une canne à pêche pour attirer mes proies.",
+    "On m'appelle aussi « diable de mer »."
+   ],
+   "propositions": [
+    "La baudroie abyssale",
+    "La raie électrique",
+    "Le poisson-lune",
+    "L'espadon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une mer longue et étroite.",
+    "Je sépare l'Afrique de la péninsule Arabique.",
+    "Le canal de Suez me relie à la Méditerranée.",
+    "Mon nom est une couleur."
+   ],
+   "propositions": [
+    "La mer Rouge",
+    "La mer Noire",
+    "La mer Jaune",
+    "La mer Blanche"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un petit poulpe des grandes profondeurs.",
+    "Deux nageoires sur ma tête ressemblent à de grandes oreilles.",
+    "Je bats de ces « oreilles » pour avancer.",
+    "Je porte le nom d'un éléphant de dessin animé qui vole."
+   ],
+   "propositions": [
+    "Le poulpe dumbo",
+    "Le calmar géant",
+    "Le nautile",
+    "La seiche"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une immense chaîne de montagnes, mais on ne me voit presque pas.",
+    "Je traverse un océan du nord au sud, sous l'eau.",
+    "Je sors de l'eau en Islande.",
+    "Là, deux plaques de la Terre s'écartent doucement."
+   ],
+   "propositions": [
+    "La dorsale atlantique",
+    "Les Andes",
+    "L'Himalaya",
+    "Les Alpes"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je descends sous l'eau sans bouteille.",
+    "Il faut retenir son souffle très longtemps.",
+    "Le Français Jacques Mayol est devenu célèbre grâce à moi.",
+    "Le film « Le Grand Bleu » raconte mon histoire."
+   ],
+   "propositions": [
+    "L'apnée",
+    "La spéléologie",
+    "Le surf",
+    "L'aviron"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un crabe tout blanc, couvert de poils.",
+    "On m'a découvert en 2005, dans le Pacifique Sud.",
+    "Je vis près des sources chaudes du fond de la mer.",
+    "Je porte le nom d'une créature des neiges."
+   ],
+   "propositions": [
+    "Le crabe yéti",
+    "Le crabe royal",
+    "Le tourteau",
+    "L'araignée de mer"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis l'océan qui fait le tour d'un continent tout blanc.",
+    "Je suis le plus froid de tous.",
+    "Des manchots y plongent pour pêcher.",
+    "Un grand courant tourne autour du pôle Sud chez moi."
+   ],
+   "propositions": [
+    "L'océan Austral",
+    "L'océan Arctique",
+    "L'océan Indien",
+    "La mer de Béring"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un célèbre navire.",
+    "J'étais d'abord un bateau de l'armée, chargé d'enlever les mines.",
+    "Le commandant Cousteau m'a fait voyager sur toutes les mers.",
+    "Mon nom est celui d'une nymphe de l'Odyssée."
+   ],
+   "propositions": [
+    "La Calypso",
+    "Le Pourquoi-Pas ?",
+    "Le Belem",
+    "L'Hermione"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-cm-11",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je sépare la France et l'Angleterre.",
+    "Un long tunnel passe sous moi.",
+    "Le Mont-Saint-Michel est sur mes bords.",
+    "Je suis l'une des mers où passent le plus de bateaux au monde."
+   ],
+   "propositions": [
+    "La Manche",
+    "La mer du Nord",
+    "La mer d'Irlande",
+    "La mer Baltique"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-cm-12",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "C'est grâce à moi que les bateaux flottent.",
+    "Plus un objet déplace d'eau, plus je le pousse fort vers le haut.",
+    "Un savant grec m'aurait découverte dans son bain.",
+    "Il aurait crié « Eurêka ! »."
+   ],
+   "propositions": [
+    "La poussée d'Archimède",
+    "La gravité",
+    "La force centrifuge",
+    "Le magnétisme"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Nous sommes des cheminées tout au fond de l'océan.",
+    "Notre eau peut dépasser 350 °C sans bouillir, à cause de la pression.",
+    "Des vers géants et des crevettes vivent autour de nous, sans lumière du soleil.",
+    "On nous a découvertes en 1977, près des îles Galápagos."
+   ],
+   "propositions": [
+    "Les sources hydrothermales",
+    "Les geysers",
+    "Les volcans de boue",
+    "Les fontaines de glace"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un réalisateur de cinéma.",
+    "En 2012, je suis descendu tout seul au point le plus profond des océans.",
+    "Mon sous-marin s'appelait le Deepsea Challenger.",
+    "J'ai réalisé « Titanic » et « Avatar »."
+   ],
+   "propositions": [
+    "James Cameron",
+    "Steven Spielberg",
+    "Luc Besson",
+    "George Lucas"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un ver qui peut mesurer 2 mètres.",
+    "Je vis dans un long tube blanc, près des cheminées chaudes du fond.",
+    "Je n'ai ni bouche ni ventre : des bactéries en moi me nourrissent.",
+    "Mon panache tout rouge dépasse du tube."
+   ],
+   "propositions": [
+    "Le ver géant Riftia",
+    "Le ver de terre",
+    "L'anémone de mer",
+    "Le serpent de mer"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un océanographe suisse.",
+    "Avec Don Walsh, je suis descendu à près de 11 000 mètres en 1960.",
+    "Mon père montait aussi très haut dans le ciel, en ballon.",
+    "Notre engin s'appelait le Trieste."
+   ],
+   "propositions": [
+    "Jacques Piccard",
+    "Haroun Tazieff",
+    "Paul-Émile Victor",
+    "Alain Bombard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis la partie de l'océan où la lumière du soleil n'arrive jamais.",
+    "Je commence vers 1 000 mètres de profondeur.",
+    "Les seules lumières, chez moi, sont celles des animaux.",
+    "On m'appelle aussi la zone de minuit."
+   ],
+   "propositions": [
+    "La zone aphotique",
+    "La zone tropicale",
+    "La zone littorale",
+    "La zone polaire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je tombe sans arrêt dans les océans, mais je ne suis pas froide.",
+    "Je suis faite de minuscules débris d'animaux et d'algues.",
+    "Il me faut parfois des semaines pour arriver au fond.",
+    "Les animaux des abysses se nourrissent de moi."
+   ],
+   "propositions": [
+    "La neige marine",
+    "La grêle",
+    "Le sable",
+    "La pluie acide"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un petit sous-marin américain, à trois places.",
+    "Je plonge depuis 1964.",
+    "En 1977, j'ai découvert les sources chaudes près des Galápagos.",
+    "En 1986, j'ai visité l'épave du Titanic."
+   ],
+   "propositions": [
+    "Alvin",
+    "Nautile",
+    "Trieste",
+    "Deepsea Challenger"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis l'endroit de l'océan le plus éloigné de toute terre.",
+    "Je me trouve dans le Pacifique Sud.",
+    "Les humains les plus proches sont parfois les astronautes de la station spatiale.",
+    "Mon nom rend hommage à un capitaine inventé par Jules Verne."
+   ],
+   "propositions": [
+    "Le point Nemo",
+    "Le cap Horn",
+    "Le triangle des Bermudes",
+    "L'île de Pâques"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis la plus grande des tortues de mer.",
+    "Ma carapace n'est pas dure : elle est comme du cuir.",
+    "Je peux plonger à plus de 1 000 mètres.",
+    "Je mange surtout des méduses."
+   ],
+   "propositions": [
+    "La tortue luth",
+    "La tortue verte",
+    "La tortue caouanne",
+    "La tortue imbriquée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une part de la surface de notre planète.",
+    "Vue de l'espace, c'est moi qui rends la Terre toute bleue.",
+    "Je suis un peu plus des deux tiers.",
+    "C'est la part de la Terre couverte par les mers et les océans."
+   ],
+   "propositions": [
+    "Environ 70 %",
+    "Environ 30 %",
+    "Environ 50 %",
+    "Environ 90 %"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-lf-11",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je sépare l'Asie de l'Amérique.",
+    "Je ne mesure qu'environ 82 kilomètres de large.",
+    "Je relie l'océan Pacifique à l'océan Arctique.",
+    "Je porte le nom d'un explorateur danois au service de la Russie."
+   ],
+   "propositions": [
+    "Le détroit de Béring",
+    "Le détroit de Gibraltar",
+    "Le détroit de Magellan",
+    "Le Bosphore"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "abysses-lf-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Grâce à moi, certains êtres vivants fabriquent leur nourriture sans aucune lumière.",
+    "Des bactéries m'utilisent près des sources chaudes du fond.",
+    "Elles se servent de produits chimiques, comme le soufre.",
+    "Je suis la cousine de la photosynthèse, mais dans le noir."
+   ],
+   "propositions": [
+    "La chimiosynthèse",
+    "La photosynthèse",
+    "La fermentation",
+    "La digestion"
+   ],
+   "bonne": 0
+  }
+ ]
+}

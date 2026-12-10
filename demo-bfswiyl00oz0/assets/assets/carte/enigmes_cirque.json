@@ -1,0 +1,1086 @@
+{
+ "_lisezmoi": "Énigmes du Cirque des Automates (carte des mondes), thème cirque (artistes, numéros, chapiteau ; ni clown, ni dompteur, ni animal en cage), automates et mécanismes, musique mécanique, fête foraine, jouets et jeux anciens. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de Pistache Quatre-Bras. 14 étapes dont 3 énigmes : 10 énigmes d'étape et 2 de boss par niveau. Contrôle : test/features/carte/monde_cirque_test.dart. Faits à faire juger : cirque-pt-02 (Monsieur Loyal, du nom de la famille Loyal), cirque-pt-03 (piste de 13 m, liée aux numéros à cheval), cirque-cm-08 (Machines de l'île : dates et noms), cirque-lf-03 (Al-Jazari, 1206), cirque-lf-05 (Blondin : nom de scène et cheveux blonds), cirque-lf-07 (Cirque d'Hiver : polygone à 20 côtés), cirque-lf-11 (Maillardet : abîmé par un incendie, offert en 1928 à l'Institut Franklin, qui l'a réparé).",
+ "monde": "cirque",
+ "enigmes": [
+  {
+   "id": "cirque-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Au cirque, je lance des choses en l'air.",
+    "Des balles, des anneaux, parfois des quilles.",
+    "Je les rattrape toutes, sans en faire tomber une seule.",
+    "Plus j'en ai en l'air en même temps, plus c'est difficile !"
+   ],
+   "propositions": [
+    "Le jongleur",
+    "Le funambule",
+    "Le magicien",
+    "Le trapéziste"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis une très grande maison de toile.",
+    "Je suis souvent rayé de rouge et de blanc, ou de bleu et de jaune.",
+    "Sous moi, il y a une piste ronde et des gradins.",
+    "C'est sous moi que les artistes du cirque font leur spectacle."
+   ],
+   "propositions": [
+    "Le chapiteau",
+    "La tente de camping",
+    "Le parasol",
+    "Le château"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je tourne, je tourne, et je ne vais nulle part.",
+    "On monte sur mes chevaux de bois, mes voitures ou mes avions.",
+    "Ma musique joue pendant que je tourne.",
+    "On me trouve à la fête foraine, et parfois on essaie d'attraper le pompon !"
+   ],
+   "propositions": [
+    "Le manège",
+    "La balançoire",
+    "Le toboggan",
+    "La grande roue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis tout léger, comme un nuage.",
+    "Je suis fait de sucre, et souvent je suis rose.",
+    "On m'enroule autour d'un bâton.",
+    "On me mange à la fête foraine, et je colle aux doigts !"
+   ],
+   "propositions": [
+    "La barbe à papa",
+    "La guimauve",
+    "La sucette",
+    "Le chamallow"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un jouet qui danse sur une seule pointe.",
+    "On me lance d'un coup sec, ou on me fait tourner entre les doigts.",
+    "Tant que je tourne vite, je reste debout.",
+    "Quand je ralentis, je penche, je penche… et je tombe sur le côté."
+   ],
+   "propositions": [
+    "La toupie",
+    "Le yo-yo",
+    "La bille",
+    "Le cerceau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je n'ai qu'une seule roue.",
+    "On me conduit avec les pédales, sans guidon.",
+    "Il faut beaucoup d'équilibre pour rester assis sur moi.",
+    "Au cirque, les acrobates me conduisent, parfois en jonglant en même temps."
+   ],
+   "propositions": [
+    "Le monocycle",
+    "Le tricycle",
+    "La trottinette",
+    "Le skateboard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis accroché tout en haut du chapiteau.",
+    "Je suis une barre tenue par deux cordes.",
+    "Les acrobates se balancent sur moi et volent d'une barre à l'autre.",
+    "En dessous de moi, il y a toujours un grand filet."
+   ],
+   "propositions": [
+    "Le trapèze",
+    "La balançoire",
+    "L'échelle",
+    "Le toboggan"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On peut me rouler, me lancer ou me faire rebondir.",
+    "Je suis tout rond et rempli d'air.",
+    "Au cirque, les otaries me font tenir sur leur nez.",
+    "Je suis souvent rayé de toutes les couleurs."
+   ],
+   "propositions": [
+    "Le ballon",
+    "La bulle de savon",
+    "La balle de tennis",
+    "L'œuf"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un grand anneau léger.",
+    "On peut me faire rouler avec un bâton, ou sauter dedans.",
+    "On peut aussi me faire tourner autour de la taille, sans me faire tomber.",
+    "Au cirque, les acrobates en font tourner plusieurs à la fois."
+   ],
+   "propositions": [
+    "Le cerceau",
+    "Le ballon",
+    "La corde à sauter",
+    "Le pneu"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je vis dans la mer, mais je viens souvent me reposer sur les rochers.",
+    "J'ai des nageoires et de grandes moustaches.",
+    "J'ai de petites oreilles, ce qui me distingue du phoque.",
+    "Je sais tenir un ballon en équilibre sur mon nez."
+   ],
+   "propositions": [
+    "L'otarie",
+    "Le dauphin",
+    "Le pingouin",
+    "La baleine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pc-11",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis tout enroulé sur moi-même, comme un escargot en fer.",
+    "Si on m'écrase, je pousse pour reprendre ma forme.",
+    "Je suis dans les matelas, les stylos et les vieux jouets à clé.",
+    "Quand on remonte un jouet à clé, c'est moi qu'on serre, et je le fais avancer."
+   ],
+   "propositions": [
+    "Le ressort",
+    "Le clou",
+    "La vis",
+    "L'aimant"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pc-12",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis immense, toute ronde, et je tourne très lentement.",
+    "Des petites cabines sont accrochées tout autour de moi.",
+    "Je tourne doucement, et on monte très haut pour voir loin.",
+    "On me trouve dans les fêtes foraines, et à Paris, on m'installe parfois place de la Concorde."
+   ],
+   "propositions": [
+    "La grande roue",
+    "Le manège",
+    "Les montagnes russes",
+    "Le moulin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je travaille tout là-haut, sous le chapiteau.",
+    "Je marche sur un chemin pas plus large que ton doigt.",
+    "Pour garder l'équilibre, je tiens une longue perche ou une ombrelle.",
+    "Mon chemin, c'est un fil tendu au-dessus du vide."
+   ],
+   "propositions": [
+    "Le funambule",
+    "Le trapéziste",
+    "Le jongleur",
+    "L'écuyer"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je porte souvent un chapeau haut-de-forme et une cape.",
+    "Je fais apparaître et disparaître des choses.",
+    "Un foulard, une colombe, une carte… ou un lapin dans mon chapeau !",
+    "Je dis « Abracadabra ! » avant mes tours."
+   ],
+   "propositions": [
+    "Le magicien",
+    "Le jongleur",
+    "Le pâtissier",
+    "Le funambule"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une petite boîte, souvent en bois.",
+    "Quand on soulève mon couvercle, une petite danseuse tourne parfois.",
+    "À l'intérieur, un cylindre à picots gratte de petites lames de métal.",
+    "Je joue un petit air quand on remonte ma clé."
+   ],
+   "propositions": [
+    "La boîte à musique",
+    "Le coffre à jouets",
+    "La boîte aux lettres",
+    "Le tiroir"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une poignée qui tourne en rond.",
+    "Je suis coudée, comme un bras plié.",
+    "Avant, on me tournait pour faire démarrer les vieilles voitures.",
+    "Je fais marcher le moulin à poivre, le taille-crayon de bureau et l'orgue de barbarie."
+   ],
+   "propositions": [
+    "La manivelle",
+    "Le levier",
+    "La pédale",
+    "Le bouton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je monte et je descends au bout d'une ficelle.",
+    "Je suis fait de deux petits disques collés au milieu.",
+    "La ficelle s'enroule autour de mon axe.",
+    "On me lance vers le sol et je remonte tout seul dans la main."
+   ],
+   "propositions": [
+    "Le yo-yo",
+    "La toupie",
+    "Le diabolo",
+    "Le bilboquet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un fruit, mais je porte un manteau brillant.",
+    "Mon manteau est en sucre cuit, rouge et croquant.",
+    "On me tient par un bâton planté dans mon cœur.",
+    "On me croque à la fête foraine."
+   ],
+   "propositions": [
+    "La pomme d'amour",
+    "La barbe à papa",
+    "La cerise confite",
+    "Le chou à la crème"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une boîte toute fermée, avec une manivelle sur le côté.",
+    "Quand on tourne ma manivelle, une petite musique joue.",
+    "À la fin de la chanson… surprise !",
+    "Mon couvercle s'ouvre d'un coup et un personnage jaillit au bout de son ressort."
+   ],
+   "propositions": [
+    "La boîte à surprise",
+    "La boîte à musique",
+    "Le coffre au trésor",
+    "La tirelire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une roue avec un creux tout autour.",
+    "Une corde passe dans mon creux.",
+    "Quand on tire la corde d'un côté, la charge monte de l'autre.",
+    "Au-dessus des puits et sur les chantiers, j'aide à soulever les choses lourdes."
+   ],
+   "propositions": [
+    "La poulie",
+    "Le ressort",
+    "L'engrenage",
+    "La manivelle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une barre qui s'appuie sur un point.",
+    "Si on appuie à un bout, l'autre bout se soulève.",
+    "La balançoire à bascule fonctionne comme moi.",
+    "« Donnez-moi un point d'appui et je soulèverai le monde », aurait dit Archimède en parlant de moi."
+   ],
+   "propositions": [
+    "Le levier",
+    "La poulie",
+    "Le ressort",
+    "La roue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une petite voiture électrique, à la fête foraine.",
+    "J'ai un gros boudin en caoutchouc tout autour de moi.",
+    "Une longue perche me relie au plafond, plein d'étincelles.",
+    "On a le droit de se cogner, c'est même tout le jeu !"
+   ],
+   "propositions": [
+    "Les auto-tamponneuses",
+    "Les montagnes russes",
+    "Le petit train",
+    "Le kart"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pm-11",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis une grande table de jeu, avec une vitre sur le dessus.",
+    "À l'intérieur, une bille d'acier roule, rebondit et fait clignoter des lumières.",
+    "On la renvoie avec deux petites palettes, en appuyant sur les boutons des côtés.",
+    "Si on secoue trop la table : « Tilt ! », la partie s'arrête."
+   ],
+   "propositions": [
+    "Le flipper",
+    "Le baby-foot",
+    "Le billard",
+    "La console de jeux"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pm-12",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis une table de jeu avec de petits joueurs en bois ou en plastique.",
+    "Mes joueurs sont enfilés sur des barres qu'on fait tourner.",
+    "On joue à deux ou à quatre, avec une petite balle.",
+    "C'est du football, mais sur une table !"
+   ],
+   "propositions": [
+    "Le baby-foot",
+    "Le flipper",
+    "Le billard",
+    "Le ping-pong"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis fait de roues qui ont des dents.",
+    "Mes roues se tiennent par les dents, sans jamais se mordre.",
+    "Quand l'une tourne, elle fait tourner sa voisine dans l'autre sens.",
+    "On me trouve dans les vieilles montres, les moulins et les boîtes à musique."
+   ],
+   "propositions": [
+    "L'engrenage",
+    "La poulie",
+    "Le ressort",
+    "Le levier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je ne fais pas de numéro, mais je suis sur la piste à chaque spectacle.",
+    "Je porte souvent un habit rouge à boutons dorés.",
+    "J'annonce les artistes et je présente les numéros.",
+    "En France, on me donne le nom d'une vieille famille de cirque."
+   ],
+   "propositions": [
+    "Monsieur Loyal",
+    "Le régisseur",
+    "Le machiniste",
+    "L'auguste"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Au cirque, je suis toujours ronde.",
+    "Je mesure en général 13 mètres de diamètre.",
+    "Ma taille vient des numéros à cheval : c'est la bonne taille pour qu'un cheval y galope en rond.",
+    "C'est sur moi que se déroule tout le spectacle."
+   ],
+   "propositions": [
+    "La piste",
+    "Le gradin",
+    "La scène",
+    "Le rideau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis lourd, et c'est tout ce qu'on me demande.",
+    "Je pends de l'autre côté de la corde.",
+    "Grâce à moi, un ascenseur ou un décor de théâtre monte sans effort.",
+    "Je fais équilibre à ce qu'on veut soulever."
+   ],
+   "propositions": [
+    "Le contrepoids",
+    "Le levier",
+    "La poulie",
+    "Le treuil"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je chante tout en haut des beffrois et des églises.",
+    "Je suis fait de nombreuses cloches de tailles différentes.",
+    "Un musicien me joue avec un grand clavier qu'il frappe du poing.",
+    "Je sonne aussi tout seul grâce à un tambour à picots, comme une boîte à musique géante."
+   ],
+   "propositions": [
+    "Le carillon",
+    "L'orgue",
+    "Le xylophone",
+    "Le gong"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument à touches noires et blanches, mais personne n'a besoin d'appuyer dessus.",
+    "Mes touches s'enfoncent toutes seules, comme sous des doigts invisibles.",
+    "Je lis un long rouleau de papier percé de petits trous.",
+    "Chaque trou fait jouer une note : on m'appelle aussi pianola."
+   ],
+   "propositions": [
+    "Le piano mécanique",
+    "L'orgue de barbarie",
+    "Le synthétiseur",
+    "Le clavecin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une grande toile tendue par des ressorts.",
+    "On saute sur moi, et je renvoie très haut.",
+    "Au cirque, les acrobates font des saltos grâce à moi.",
+    "Je suis devenu un sport olympique en 2000."
+   ],
+   "propositions": [
+    "Le trampoline",
+    "Le filet",
+    "Le tremplin",
+    "Le matelas"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un jouet tout rond, en bas.",
+    "On peut me pousser, me pencher, me bousculer…",
+    "… je me relève toujours tout seul !",
+    "C'est parce que mon fond est lourd et arrondi."
+   ],
+   "propositions": [
+    "Le culbuto",
+    "La toupie",
+    "Le yo-yo",
+    "La poupée russe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un jeu de fête foraine.",
+    "On lance des balles de chiffon.",
+    "Il faut faire tomber une pyramide de boîtes de conserve.",
+    "Si tout tombe d'un coup, on gagne une peluche."
+   ],
+   "propositions": [
+    "Le chamboule-tout",
+    "La pêche aux canards",
+    "Le tir à la carabine",
+    "Les fléchettes"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un jeu de fête foraine pour les plus petits.",
+    "Mes animaux flottent en file sur un petit ruisseau qui tourne.",
+    "On les attrape avec une canne qui a un crochet au bout.",
+    "Sous chaque canard en plastique, un numéro dit quel lot on gagne."
+   ],
+   "propositions": [
+    "La pêche aux canards",
+    "Le chamboule-tout",
+    "Le manège",
+    "La loterie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pt-11",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis fait de petites billes d'acier serrées dans un anneau.",
+    "Je suis caché dans les roues de vélo, les rollers et les machines.",
+    "Grâce à moi, ce qui tourne frotte beaucoup moins.",
+    "Sans moi, les roues s'useraient vite et tourneraient mal."
+   ],
+   "propositions": [
+    "Le roulement à billes",
+    "L'engrenage",
+    "Le ressort",
+    "La poulie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-pt-12",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis une longue bande souple qui fait une boucle.",
+    "Je passe autour de deux roues, même si elles sont loin l'une de l'autre.",
+    "Quand l'une tourne, je fais tourner l'autre dans le même sens.",
+    "Dans les vieux ateliers, je descendais du plafond jusqu'à chaque machine."
+   ],
+   "propositions": [
+    "La courroie",
+    "La chaîne",
+    "La corde",
+    "Le câble"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je chante dans la rue et dans les fêtes foraines.",
+    "Je n'ai pas besoin de musicien qui sache jouer : il suffit de tourner ma manivelle.",
+    "Ma manivelle souffle de l'air dans mes petits tuyaux.",
+    "Mes chansons sont écrites en trous, sur de longues bandes de carton pliées."
+   ],
+   "propositions": [
+    "L'orgue de barbarie",
+    "L'accordéon",
+    "La boîte à musique",
+    "Le piano mécanique"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un animal, mais je suis en cuivre doré.",
+    "Mon créateur m'a montré à Paris en 1739.",
+    "Je battais des ailes, je buvais, je mangeais du grain… et j'avais l'air de le digérer !",
+    "Jacques de Vaucanson m'a construit : je suis l'un des automates les plus célèbres."
+   ],
+   "propositions": [
+    "Le canard digérateur",
+    "Le coq de Strasbourg",
+    "Le rossignol mécanique",
+    "Le lapin de Vaucanson"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un joueur d'échecs, avec un turban et une longue pipe.",
+    "Wolfgang von Kempelen m'a présenté à l'impératrice Marie-Thérèse en 1770.",
+    "J'ai battu des joueurs célèbres pendant des dizaines d'années.",
+    "En fait, un vrai joueur se cachait dans mon meuble : j'étais une supercherie !"
+   ],
+   "propositions": [
+    "Le Turc mécanique",
+    "L'Écrivain",
+    "Le joueur de flûte",
+    "Deep Blue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une grande machine en bois, née à Lyon au début du XIXe siècle.",
+    "Je fabrique des tissus aux motifs compliqués.",
+    "Je lis les motifs sur une longue chaîne de cartons percés de trous.",
+    "Mon inventeur s'appelait Joseph Marie Jacquard."
+   ],
+   "propositions": [
+    "Le métier Jacquard",
+    "La machine à coudre",
+    "Le rouet",
+    "La presse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un rectangle de carton, et mes trous veulent dire quelque chose.",
+    "On m'a utilisée pour les métiers à tisser et les orgues de foire.",
+    "Plus tard, je donnais leurs ordres aux premiers ordinateurs.",
+    "Chaque trou, ou chaque absence de trou, est une information."
+   ],
+   "propositions": [
+    "La carte perforée",
+    "Le ticket de métro",
+    "La partition",
+    "Le code-barres"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis né au Québec, à Baie-Saint-Paul, en 1984.",
+    "Mes spectacles font le tour du monde, avec des acrobates incroyables.",
+    "Je n'ai jamais eu d'animaux sur ma piste.",
+    "Mon nom fait penser à l'astre qui nous éclaire le jour."
+   ],
+   "propositions": [
+    "Le Cirque du Soleil",
+    "Le cirque Pinder",
+    "Le Cirque d'Hiver",
+    "Le cirque Gruss"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une roue lancée très vite, montée dans des anneaux qui pivotent.",
+    "Quand je tourne, je garde toujours mon axe dans la même direction.",
+    "Léon Foucault m'a donné mon nom en 1852.",
+    "On me trouve dans les avions, les bateaux et les téléphones pour savoir comment ils sont penchés."
+   ],
+   "propositions": [
+    "Le gyroscope",
+    "Le pendule",
+    "La boussole",
+    "Le moulin à vent"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Nous sommes nées à Nantes, sur l'île de Nantes, en 2007.",
+    "Parmi nous, un éléphant de 12 mètres de haut se promène avec des passagers sur le dos.",
+    "Il y a aussi un grand carrousel à trois étages, peuplé de créatures marines.",
+    "Nous sommes des machines de bois et d'acier, imaginées par François Delarozière et Pierre Orefice."
+   ],
+   "propositions": [
+    "Les Machines de l'île",
+    "Le Puy du Fou",
+    "Le Futuroscope",
+    "La Cité des sciences"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'étais un cavalier anglais, ancien soldat.",
+    "En 1768, à Londres, j'ai fait des numéros à cheval sur une piste ronde.",
+    "J'y ai ajouté des acrobates, des jongleurs et de la musique.",
+    "On me considère comme l'inventeur du cirque moderne."
+   ],
+   "propositions": [
+    "Philip Astley",
+    "Phineas Barnum",
+    "Charles Dickens",
+    "Antonio Franconi"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je ressemble à une vis, mais je ne m'enfonce nulle part.",
+    "Je tourne sur place et je fais avancer les dents d'une roue.",
+    "Il faut beaucoup de mes tours pour faire faire un seul tour à la roue.",
+    "Je suis dans les mécaniques qui tendent les cordes des guitares."
+   ],
+   "propositions": [
+    "La vis sans fin",
+    "Le tire-bouchon",
+    "Le ressort",
+    "Le boulon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-cm-11",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un jeu de construction né en Angleterre au début du XXe siècle.",
+    "Mes pièces sont des bandes de métal percées de trous.",
+    "On les assemble avec de petites vis et des écrous.",
+    "Mon inventeur, Frank Hornby, a aussi créé des trains miniatures."
+   ],
+   "propositions": [
+    "Le Meccano",
+    "Le Lego",
+    "Le Kapla",
+    "Les Playmobil"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-cm-12",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un casse-tête inventé en Hongrie en 1974.",
+    "J'ai six faces, et chacune a neuf petits carrés.",
+    "On tourne mes rangées pour remettre chaque couleur sur sa face.",
+    "Mon inventeur, Ernő Rubik, était professeur d'architecture."
+   ],
+   "propositions": [
+    "Le Rubik's Cube",
+    "Le Tangram",
+    "Le Taquin",
+    "Le Sudoku"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un petit garçon assis à mon bureau, mais je ne suis pas vivant.",
+    "On m'a construit en Suisse, dans les années 1770.",
+    "À l'intérieur, des milliers de pièces me font tremper ma plume et écrire de vraies phrases.",
+    "Mon créateur, Pierre Jaquet-Droz, était horloger : je marche avec des rouages et des cames, sans électronique, et on m'appelle un automate."
+   ],
+   "propositions": [
+    "Un automate",
+    "Un robot",
+    "Un pantin",
+    "Une marionnette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'ai vécu en Égypte il y a près de deux mille ans.",
+    "J'ai décrit une boule qui tournait grâce à la vapeur.",
+    "J'ai imaginé des portes de temple qui s'ouvraient toutes seules et un petit théâtre d'automates.",
+    "Je suis ingénieur et mathématicien, de la ville d'Alexandrie."
+   ],
+   "propositions": [
+    "Héron d'Alexandrie",
+    "Archimède",
+    "Euclide",
+    "Ptolémée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'étais ingénieur au service des princes d'Anatolie, au tournant du XIIIe siècle.",
+    "En 1206, j'ai écrit un livre sur les « procédés mécaniques ingénieux ».",
+    "J'y décris une horloge en forme d'éléphant et des musiciens automates.",
+    "On me cite parmi les grands ancêtres de la robotique."
+   ],
+   "propositions": [
+    "Al-Jazari",
+    "Avicenne",
+    "Al-Khwârizmî",
+    "Ibn Battûta"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis né à Toulouse, et j'étais gymnaste.",
+    "En 1859, au Cirque Napoléon à Paris, j'ai volé d'une barre à l'autre.",
+    "J'ai inventé le trapèze volant.",
+    "Mon nom est resté, en anglais, pour un justaucorps."
+   ],
+   "propositions": [
+    "Jules Léotard",
+    "Charles Blondin",
+    "Jean Robert-Houdin",
+    "Auguste Pinder"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'étais un acrobate français.",
+    "Je marchais sur un fil, parfois les yeux bandés ou en poussant une brouette.",
+    "En 1859, j'ai traversé au-dessus des chutes du Niagara.",
+    "Mon nom de scène vient d'un surnom de famille, lié à la couleur blonde des cheveux."
+   ],
+   "propositions": [
+    "Charles Blondin",
+    "Philippe Petit",
+    "Jules Léotard",
+    "Harry Houdini"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un tout petit mécanisme, au cœur des montres et des horloges.",
+    "Je libère l'énergie du ressort petit à petit, un cran à la fois.",
+    "Grâce à moi, les aiguilles avancent régulièrement au lieu de filer d'un coup.",
+    "C'est moi qui fais le « tic-tac »."
+   ],
+   "propositions": [
+    "L'échappement",
+    "Le balancier",
+    "Le remontoir",
+    "Le cadran"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un cirque construit en pierre, à Paris.",
+    "J'ai ouvert en 1852, sous le nom de Cirque Napoléon.",
+    "Ma salle presque ronde a vingt côtés.",
+    "Mon nom vient de la saison où l'on y jouait, quand le cirque d'été fermait."
+   ],
+   "propositions": [
+    "Le Cirque d'Hiver",
+    "Le Cirque du Soleil",
+    "Le Moulin-Rouge",
+    "L'Olympia"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un artiste américain venu vivre à Paris dans les années 1920.",
+    "J'ai fabriqué un petit cirque entier en fil de fer, en liège et en tissu.",
+    "J'animais moi-même mes acrobates et mes animaux devant des amis artistes.",
+    "Je suis surtout célèbre pour avoir inventé le mobile."
+   ],
+   "propositions": [
+    "Alexander Calder",
+    "Jean Tinguely",
+    "Joan Miró",
+    "Pablo Picasso"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une cage minuscule qui tourne sans cesse, dans certaines montres.",
+    "Je fais un tour complet, souvent en une minute.",
+    "Je corrige les petites erreurs dues à la pesanteur quand la montre reste dans la même position.",
+    "Abraham-Louis Breguet m'a breveté en 1801."
+   ],
+   "propositions": [
+    "Le tourbillon",
+    "Le chronographe",
+    "Le quartz",
+    "La répétition minute"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une grande machine à calculer, faite de roues dentées et de manivelles.",
+    "Charles Babbage a imaginé ce genre de machine dans les années 1820, sans jamais la finir.",
+    "En 1991, à Londres, on en a construit une d'après ses plans… et elle marche !",
+    "Je calcule des tables de nombres en additionnant des différences."
+   ],
+   "propositions": [
+    "La machine à différences",
+    "La Pascaline",
+    "Le boulier",
+    "La machine de Turing"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-lf-11",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "J'étais un mécanicien suisse, ancien employé des Jaquet-Droz.",
+    "Vers 1800, j'ai construit un automate qui dessine quatre images et écrit trois poèmes.",
+    "Abîmé par un incendie, il a été offert en 1928 à l'Institut Franklin de Philadelphie, qui l'a réparé : il y est toujours.",
+    "Mon automate a inspiré le livre « L'Invention de Hugo Cabret »."
+   ],
+   "propositions": [
+    "Henri Maillardet",
+    "Jacques de Vaucanson",
+    "Abraham-Louis Breguet",
+    "Pierre Jaquet-Droz"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "cirque-lf-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "J'étais mathématicienne anglaise, fille du poète Lord Byron.",
+    "J'ai travaillé avec Charles Babbage sur sa « machine analytique ».",
+    "En 1843, j'ai écrit pour elle une suite d'instructions pour calculer des nombres.",
+    "On me considère comme la première programmeuse de l'histoire."
+   ],
+   "propositions": [
+    "Ada Lovelace",
+    "Marie Curie",
+    "Grace Hopper",
+    "Sophie Germain"
+   ],
+   "bonne": 0
+  }
+ ]
+}

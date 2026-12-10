@@ -1,0 +1,252 @@
+[
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel super-pouvoir aimerais-tu avoir ?",
+    "propositions": [
+      "Voler",
+      "Être invisible",
+      "Se téléporter",
+      "Parler aux animaux"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel animal aimerais-tu être pendant une journée ?",
+    "propositions": [
+      "Un oiseau",
+      "Un dauphin",
+      "Un chat",
+      "Un lion"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Que ferais-tu avec une journée de libre ?",
+    "propositions": [
+      "Dormir",
+      "Jouer",
+      "Sortir",
+      "Ne rien faire du tout"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle est ta pizza idéale ?",
+    "propositions": [
+      "Margherita",
+      "Quatre fromages",
+      "Chorizo",
+      "Ananas"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Où aimerais-tu partir à l'autre bout du monde ?",
+    "propositions": [
+      "Au Japon",
+      "En Australie",
+      "Au Canada",
+      "Au Brésil"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel objet emporterais-tu sur une île déserte ?",
+    "propositions": [
+      "Un couteau",
+      "Un livre",
+      "Un oreiller",
+      "Un ballon"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Que préfères-tu manger avec les doigts ?",
+    "propositions": [
+      "Des frites",
+      "Du poulet",
+      "Des chips",
+      "Des fraises"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle est ta façon préférée de te réveiller ?",
+    "propositions": [
+      "Tout seul",
+      "Avec un câlin",
+      "Avec une musique",
+      "Avec l'odeur du petit-déjeuner"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel serait ton prénom de pirate ?",
+    "propositions": [
+      "Barbe-Rousse",
+      "Œil-de-Lynx",
+      "Jambe-de-Bois",
+      "Capitaine Crochet"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel monstre te ferait le moins peur ?",
+    "propositions": [
+      "Un vampire",
+      "Un fantôme",
+      "Un dragon",
+      "Un zombie"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel serait ton repas de fête idéal ?",
+    "propositions": [
+      "Une raclette",
+      "Un barbecue",
+      "Une fondue",
+      "Un pique-nique"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Si tu étais une couleur, laquelle ?",
+    "propositions": [
+      "Rouge",
+      "Bleu",
+      "Vert",
+      "Violet"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Que préfères-tu à la plage ?",
+    "propositions": [
+      "Nager",
+      "Construire des châteaux de sable",
+      "Bronzer",
+      "Chercher des coquillages"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel est ton bruit préféré ?",
+    "propositions": [
+      "La pluie",
+      "Les vagues",
+      "Le feu de cheminée",
+      "Les oiseaux"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel parfum de bonbon préfères-tu ?",
+    "propositions": [
+      "Fraise",
+      "Cola",
+      "Citron",
+      "Réglisse"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle créature fantastique aimerais-tu rencontrer ?",
+    "propositions": [
+      "Une licorne",
+      "Un dragon",
+      "Une sirène",
+      "Un lutin"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Que choisis-tu au cinéma ?",
+    "propositions": [
+      "Pop-corn sucré",
+      "Pop-corn salé",
+      "Bonbons",
+      "Rien"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle est la meilleure partie d'un anniversaire ?",
+    "propositions": [
+      "Les cadeaux",
+      "Le gâteau",
+      "Les jeux",
+      "Les invités"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel serait ton véhicule de rêve ?",
+    "propositions": [
+      "Une fusée",
+      "Un sous-marin",
+      "Une montgolfière",
+      "Un tapis volant"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel est ton animal sauvage préféré ?",
+    "propositions": [
+      "Le panda",
+      "Le tigre",
+      "L'éléphant",
+      "Le koala"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Que ferais-tu si tu étais invisible une heure ?",
+    "propositions": [
+      "Faire des blagues",
+      "Visiter un endroit interdit",
+      "Écouter les secrets",
+      "Manger en cachette"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel est ton jeu de cour de récré préféré ?",
+    "propositions": [
+      "Le loup",
+      "La marelle",
+      "Le ballon",
+      "1, 2, 3, soleil"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle odeur préfères-tu ?",
+    "propositions": [
+      "Le gâteau qui cuit",
+      "L'herbe coupée",
+      "Le chocolat chaud",
+      "La lessive propre"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Où construirais-tu ta cabane ?",
+    "propositions": [
+      "Dans un arbre",
+      "Au bord d'un lac",
+      "Dans la neige",
+      "Sous la terre"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel âge aimerais-tu avoir pour toujours ?",
+    "propositions": [
+      "6 ans",
+      "12 ans",
+      "20 ans",
+      "40 ans"
+    ]
+  }
+]

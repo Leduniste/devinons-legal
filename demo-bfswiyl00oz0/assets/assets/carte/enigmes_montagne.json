@@ -1,0 +1,1626 @@
+{
+ "_lisezmoi": "Énigmes de la Montagne des Échos (carte des mondes), thème montagne, neige, animaux des montagnes, sports d'hiver, géographie des massifs, échos et sons. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de Bouboule le Yéti. 12 étapes dont 3 énigmes : 9 énigmes d'étape et 2 de boss par niveau (le minimum, Enigme.minimumPourEtapes et Enigme.minimumBossParNiveau). Contrôle : test/domain/carte/enigmes_test.dart. Énigmes à faire juger (simplifications ou faits à revérifier) : montagne-pm-01 (le sommet du mont Blanc « à la frontière » : son tracé exact est discuté entre la France et l'Italie), montagne-pm-b02 (le tonneau du saint-bernard : une image, dite « dans les dessins »), montagne-pt-07 (Massif central « parmi les plus anciennes » alors que ses volcans sont jeunes), montagne-cm-07 (Tourmalet « col le plus franchi par le Tour de France »), montagne-cm-08 (le ranz des vaches interdit aux soldats suisses : une tradition rapportée, dite « on raconte »), montagne-lf-06 (névé « au moins un été » : définition simplifiée), montagne-lf-07 (l'ascension du Ventoux par Pétrarque, mise au conditionnel), montagne-lf-b01 (l'Elbrouz plus haut sommet d'Europe selon la limite choisie entre l'Europe et l'Asie).",
+ "monde": "montagne",
+ "enigmes": [
+  {
+   "id": "montagne-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me fabrique dehors, quand il a beaucoup neigé.",
+    "J'ai souvent une carotte à la place du nez.",
+    "Je suis fait de deux ou trois grosses boules posées l'une sur l'autre.",
+    "Quand le soleil revient, je fonds tout doucement."
+   ],
+   "propositions": [
+    "Un bonhomme de neige",
+    "Un igloo",
+    "Une luge",
+    "Un ours polaire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On s'assoit sur moi tout en haut d'une pente.",
+    "Je glisse très vite sur la neige.",
+    "Je n'ai ni roues ni moteur.",
+    "Pour remonter la pente, on me tire avec une corde."
+   ],
+   "propositions": [
+    "La luge",
+    "Le vélo",
+    "La trottinette",
+    "La poussette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je tombe du ciel quand il fait très froid.",
+    "Je suis tout léger et je danse dans l'air.",
+    "J'ai souvent six branches, comme une petite étoile.",
+    "Quand je fonds sur ta main, je deviens une goutte d'eau."
+   ],
+   "propositions": [
+    "Un flocon de neige",
+    "Une goutte de pluie",
+    "Une plume",
+    "Une feuille"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'habite dans un terrier, en montagne.",
+    "Je dors presque tout l'hiver, bien au chaud sous la terre.",
+    "Quand je vois un danger, je pousse un grand sifflement.",
+    "Je suis une grosse boule de poils marron qui adore se chauffer au soleil."
+   ],
+   "propositions": [
+    "La marmotte",
+    "Le lapin",
+    "L'écureuil",
+    "La taupe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On nous attache aux chaussures.",
+    "Nous sommes longs et fins, et toujours par deux.",
+    "Avec nous, on descend les pistes enneigées en glissant.",
+    "On nous utilise souvent avec deux bâtons."
+   ],
+   "propositions": [
+    "Les skis",
+    "Les palmes",
+    "Les bottes",
+    "Les chaussons"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je vis dans les montagnes, mais personne ne m'a jamais vu.",
+    "Je répète tout ce que tu dis.",
+    "Si tu cries « Coucou ! », je te réponds « Coucou ! ».",
+    "Je suis ta voix qui rebondit sur les rochers et qui revient."
+   ],
+   "propositions": [
+    "L'écho",
+    "Le vent",
+    "Un perroquet",
+    "Le tonnerre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je passe l'été là-haut, dans les prés de la montagne.",
+    "Je porte souvent une grosse cloche autour du cou.",
+    "Je mange de l'herbe toute la journée.",
+    "Avec mon lait, on fabrique du fromage, et je fais « meuh » !"
+   ],
+   "propositions": [
+    "La vache",
+    "Le cochon",
+    "La poule",
+    "Le canard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis une maison qu'on trouve souvent à la montagne.",
+    "Je suis construit en bois.",
+    "Mon grand toit dépasse loin des murs, pour les protéger de la neige.",
+    "Le soir, on se réchauffe chez moi, près de la cheminée."
+   ],
+   "propositions": [
+    "Le chalet",
+    "Le château",
+    "L'igloo",
+    "La tente"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me met sur la tête quand il fait froid.",
+    "Je cache bien les oreilles.",
+    "Souvent, j'ai une petite boule de laine tout en haut.",
+    "On me tricote en laine pour aller jouer dans la neige."
+   ],
+   "propositions": [
+    "Le bonnet",
+    "La casquette",
+    "Le casque",
+    "La couronne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-b01",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "On raconte que je vis tout en haut des montagnes enneigées.",
+    "Je suis très grand et couvert de longs poils blancs.",
+    "Personne n'a jamais réussi à me prendre en photo pour de vrai.",
+    "Dans les histoires, on me cherche dans l'Himalaya, et mes traces de pas sont géantes."
+   ],
+   "propositions": [
+    "Le yéti",
+    "L'ours polaire",
+    "Le loup",
+    "Le dragon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-b02",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis toute ronde et toute froide.",
+    "On me fabrique en serrant de la neige entre ses mains.",
+    "On me lance pour jouer, mais tout doucement !",
+    "Si on me fait rouler, je grossis… et je peux faire le ventre d'un bonhomme."
+   ],
+   "propositions": [
+    "Une boule de neige",
+    "Un ballon",
+    "Une pomme",
+    "Un glaçon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis le plus haut sommet des Alpes.",
+    "Je dépasse 4 800 mètres d'altitude.",
+    "Je me dresse à la frontière entre la France et l'Italie.",
+    "Mon nom dit ma couleur : je suis toujours couvert de neige."
+   ],
+   "propositions": [
+    "Le mont Blanc",
+    "L'Everest",
+    "Le puy de Dôme",
+    "Le Vésuve"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un animal agile qui saute de rocher en rocher.",
+    "J'ai de petites cornes noires recourbées en crochet.",
+    "Je vis dans les Alpes et, dans les Pyrénées, on m'appelle l'isard.",
+    "Je ressemble à une chèvre sauvage, et une peau toute douce porte mon nom."
+   ],
+   "propositions": [
+    "Le chamois",
+    "Le bouquetin",
+    "Le cerf",
+    "Le mouton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je dévale la pente à toute vitesse.",
+    "Je suis une énorme coulée de neige.",
+    "Dans les stations de ski, un drapeau à damier jaune et noir prévient que le risque est fort.",
+    "Les pisteurs me déclenchent parfois exprès, pour rendre les pistes plus sûres."
+   ],
+   "propositions": [
+    "L'avalanche",
+    "La tempête",
+    "La grêle",
+    "Le glacier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je fais monter les skieurs en haut des pistes.",
+    "Je suis accroché à un long câble.",
+    "On s'assoit sur moi, souvent à plusieurs, en gardant les skis aux pieds.",
+    "Je suis un siège suspendu dans les airs, avec une barrière qu'on baisse devant soi."
+   ],
+   "propositions": [
+    "Le télésiège",
+    "Le téléphérique",
+    "Le téléski",
+    "L'ascenseur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une immense masse de glace.",
+    "Je me forme quand la neige s'entasse pendant des années et des années.",
+    "J'avance tout doucement, comme une rivière très, très lente.",
+    "La Mer de Glace, près de Chamonix, en est un."
+   ],
+   "propositions": [
+    "Le glacier",
+    "L'iceberg",
+    "La banquise",
+    "Le lac"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je grimpe sur des falaises presque verticales.",
+    "Le mâle porte d'immenses cornes recourbées vers l'arrière, couvertes de bosses.",
+    "J'ai failli disparaître des Alpes, mais je suis maintenant protégé.",
+    "Je suis une sorte de grande chèvre sauvage des montagnes."
+   ],
+   "propositions": [
+    "Le bouquetin",
+    "Le chamois",
+    "Le lama",
+    "Le renne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une maison perchée tout en haut, loin des villages.",
+    "On ne m'atteint qu'à pied, après une longue marche.",
+    "Les alpinistes dorment chez moi avant de partir très tôt vers le sommet.",
+    "Je suis un abri de montagne, avec des dortoirs et un gardien."
+   ],
+   "propositions": [
+    "Le refuge",
+    "L'hôtel",
+    "Le phare",
+    "Le moulin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une épreuve de ski.",
+    "Le skieur doit passer entre des piquets plantés dans la neige.",
+    "Il faut tourner très souvent, à droite puis à gauche.",
+    "Ces piquets s'appellent des portes, et il existe même un « géant » dans ma famille."
+   ],
+   "propositions": [
+    "Le slalom",
+    "Le saut à ski",
+    "Le patinage",
+    "Le bobsleigh"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un instrument de musique.",
+    "Je suis en bois et très, très long : souvent plus de trois mètres.",
+    "Mon bout recourbé se pose par terre pendant qu'on souffle dedans.",
+    "En Suisse, on me joue dans les montagnes et mes notes résonnent dans les vallées."
+   ],
+   "propositions": [
+    "Le cor des Alpes",
+    "La flûte",
+    "Le tambour",
+    "La guitare"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-b01",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis une façon de chanter.",
+    "La voix saute très vite d'une note grave à une note aiguë.",
+    "Les bergers des Alpes s'en servaient pour s'appeler d'une montagne à l'autre.",
+    "On m'entend avec des « yo-dé-la-hi-hou » qui résonnent dans la vallée."
+   ],
+   "propositions": [
+    "Le yodel",
+    "Le rap",
+    "L'opéra",
+    "Le slam"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-b02",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un très gros chien.",
+    "Je porte le nom d'un col des Alpes, entre la Suisse et l'Italie.",
+    "Autrefois, avec les moines de l'hospice, j'aidais à retrouver les voyageurs perdus dans la neige.",
+    "Dans les dessins, on me montre souvent avec un petit tonneau autour du cou."
+   ],
+   "propositions": [
+    "Le saint-bernard",
+    "Le caniche",
+    "Le dalmatien",
+    "Le chihuahua"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Les Tibétains m'appellent Chomolungma.",
+    "Je me dresse dans l'Himalaya, entre le Népal et la Chine.",
+    "Edmund Hillary et Tenzing Norgay m'ont gravi les premiers, en 1953.",
+    "Je suis le plus haut sommet du monde, à environ 8 849 mètres."
+   ],
+   "propositions": [
+    "L'Everest",
+    "Le K2",
+    "Le Kilimandjaro",
+    "Le mont Blanc"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Nous sommes une chaîne de montagnes longue d'environ 430 kilomètres.",
+    "Nous séparons deux pays, et un tout petit troisième se niche chez nous.",
+    "Le pic d'Aneto, en Espagne, est notre plus haut sommet.",
+    "Nous formons une frontière naturelle entre la France et l'Espagne."
+   ],
+   "propositions": [
+    "Les Pyrénées",
+    "Les Alpes",
+    "Le Jura",
+    "Les Vosges"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "On me mesure en mètres, à partir du niveau de la mer.",
+    "Plus je suis grande, plus l'air est froid et pauvre en oxygène.",
+    "Tout là-haut, à cause de moi, l'eau bout avant d'atteindre 100 °C.",
+    "Les alpinistes redoutent le « mal » qui porte mon nom."
+   ],
+   "propositions": [
+    "L'altitude",
+    "La latitude",
+    "La longitude",
+    "La profondeur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un sport olympique d'hiver.",
+    "J'associe deux disciplines très différentes.",
+    "Il faut aller vite, puis rester très calme pour viser.",
+    "Je mélange le ski de fond et le tir à la carabine."
+   ],
+   "propositions": [
+    "Le biathlon",
+    "Le combiné nordique",
+    "Le curling",
+    "Le skeleton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un petit animal au corps long et fin.",
+    "En hiver, mon pelage devient tout blanc, sauf le bout de ma queue, qui reste noir.",
+    "On me rencontre en montagne, où je chasse les campagnols.",
+    "La Bretagne a mis mes petites taches noires sur son drapeau."
+   ],
+   "propositions": [
+    "L'hermine",
+    "La belette",
+    "Le furet",
+    "La loutre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "On nous fixe sous les chaussures.",
+    "Nous sommes faits de pointes de métal.",
+    "Grâce à nous, l'alpiniste ne glisse pas sur la glace.",
+    "On nous utilise souvent avec un piolet."
+   ],
+   "propositions": [
+    "Les crampons",
+    "Les raquettes",
+    "Les skis",
+    "Les patins"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Mes montagnes sont parmi les plus anciennes de France, très usées par le temps.",
+    "Beaucoup de mes sommets sont des volcans endormis.",
+    "Le puy de Sancy est mon point culminant.",
+    "Je me trouve au milieu de la France, avec l'Auvergne en mon cœur."
+   ],
+   "propositions": [
+    "Le Massif central",
+    "Les Vosges",
+    "Le Jura",
+    "Les Alpes"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un phénomène sonore.",
+    "Je me produis quand un son rebondit sur une paroi et revient vers toi.",
+    "Plus la falaise est loin, plus j'arrive en retard.",
+    "Dans la mythologie grecque, je suis une nymphe qui ne peut que répéter les derniers mots des autres."
+   ],
+   "propositions": [
+    "L'écho",
+    "La résonance",
+    "Le tonnerre",
+    "Le sifflement"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un passage entre deux sommets.",
+    "Je suis le point le plus bas d'une crête, là où l'on passe d'une vallée à l'autre.",
+    "Le Tour de France me franchit souvent, comme le Galibier ou le Tourmalet.",
+    "Les routes montent jusqu'à moi en lacets."
+   ],
+   "propositions": [
+    "Le col",
+    "Le pic",
+    "La vallée",
+    "Le glacier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-b01",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis un équipement de randonnée d'hiver.",
+    "Je répartis ton poids sur une grande surface.",
+    "Grâce à moi, tu t'enfonces beaucoup moins dans la neige poudreuse.",
+    "Autrefois, on me fabriquait en bois cintré et en lanières de cuir, comme une raquette de tennis."
+   ],
+   "propositions": [
+    "La raquette à neige",
+    "La luge",
+    "Le snowboard",
+    "Le crampon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-b02",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis devenu sport olympique en 1998, à Nagano.",
+    "Sur moi, on glisse de profil, les deux pieds attachés en travers.",
+    "Je ressemble un peu à une planche de surf, mais pour la neige.",
+    "En français, on m'appelle aussi le surf des neiges."
+   ],
+   "propositions": [
+    "Le snowboard",
+    "Le skateboard",
+    "Le monoski",
+    "Le ski de fond"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis le deuxième plus haut sommet du monde.",
+    "Je culmine à 8 611 mètres, dans le massif du Karakoram.",
+    "Je me dresse à la frontière entre le Pakistan et la Chine.",
+    "Mon nom tient en une lettre et un chiffre."
+   ],
+   "propositions": [
+    "Le K2",
+    "L'Annapurna",
+    "Le Lhotse",
+    "Le Kangchenjunga"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une ville au pied d'un très haut sommet.",
+    "J'ai accueilli les tout premiers Jeux olympiques d'hiver, en 1924.",
+    "La Mer de Glace et l'aiguille du Midi sont mes voisines.",
+    "On me dit capitale de l'alpinisme, au pied du mont Blanc."
+   ],
+   "propositions": [
+    "Chamonix",
+    "Grenoble",
+    "Albertville",
+    "Courchevel"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je me forme quand le vent souffle sur la neige.",
+    "Je suis un amas de neige poussée et entassée.",
+    "Je peux bloquer les routes de montagne.",
+    "Les barrières à neige plantées le long des routes servent à m'empêcher de m'y former."
+   ],
+   "propositions": [
+    "La congère",
+    "La corniche",
+    "Le névé",
+    "La moraine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis faite de cailloux, de sable et de gros blocs.",
+    "C'est un glacier qui m'a transportée puis déposée.",
+    "On me trouve sur les côtés ou au bout des glaciers.",
+    "Quand le glacier recule, je reste là, comme la trace de son passage."
+   ],
+   "propositions": [
+    "La moraine",
+    "Le névé",
+    "La crevasse",
+    "Le sérac"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un oiseau des hautes montagnes.",
+    "Mes pattes sont couvertes de plumes, comme des chaussons.",
+    "Mon plumage devient blanc en hiver, pour me cacher dans la neige.",
+    "Je ressemble à une petite poule sauvage, et on m'appelle aussi la perdrix des neiges."
+   ],
+   "propositions": [
+    "Le lagopède alpin",
+    "Le gypaète barbu",
+    "Le chocard",
+    "La perdrix rouge"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un grand vautour des montagnes.",
+    "Je me nourris surtout d'os, que je lâche sur les rochers pour les casser.",
+    "J'avais disparu des Alpes, puis on m'y a réintroduit à partir de 1986.",
+    "Une petite touffe de plumes sous mon bec me fait comme une barbe."
+   ],
+   "propositions": [
+    "Le gypaète barbu",
+    "L'aigle royal",
+    "Le vautour fauve",
+    "Le faucon pèlerin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un col des Pyrénées.",
+    "Je culmine à 2 115 mètres.",
+    "Le Tour de France m'a franchi pour la première fois en 1910.",
+    "Aucun col n'a été franchi aussi souvent que moi par le Tour de France."
+   ],
+   "propositions": [
+    "Le Tourmalet",
+    "Le Galibier",
+    "L'Alpe d'Huez",
+    "Le mont Ventoux"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une mélodie traditionnelle suisse.",
+    "Les bergers me chantaient ou me jouaient pour rappeler leurs troupeaux.",
+    "On raconte qu'on m'interdisait aux soldats suisses partis à l'étranger, de peur qu'ils aient le mal du pays.",
+    "Mon nom parle des bêtes qui montent à l'alpage, cloche au cou."
+   ],
+   "propositions": [
+    "Le ranz des vaches",
+    "La Marseillaise",
+    "Le Boléro",
+    "Frère Jacques"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un volcan endormi, coiffé de glaciers qui fondent.",
+    "Je me dresse tout seul au-dessus de la savane, sans chaîne de montagnes autour.",
+    "Je culmine à 5 895 mètres, en Tanzanie.",
+    "Je suis le plus haut sommet d'Afrique."
+   ],
+   "propositions": [
+    "Le Kilimandjaro",
+    "Le mont Kenya",
+    "Le mont Fuji",
+    "L'Atlas"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-b01",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Nous sommes un peuple de l'Himalaya.",
+    "Nous vivons surtout au Népal, au pied des plus hauts sommets.",
+    "Beaucoup d'entre nous guident et aident les alpinistes en expédition.",
+    "Tenzing Norgay, premier au sommet de l'Everest avec Hillary, était l'un des nôtres."
+   ],
+   "propositions": [
+    "Les Sherpas",
+    "Les Inuits",
+    "Les Touaregs",
+    "Les Massaïs"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-b02",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je m'ouvre dans la glace, parfois sur des dizaines de mètres de profondeur.",
+    "La neige peut me recouvrir d'un pont fragile qui me cache.",
+    "C'est à cause de moi que les alpinistes s'encordent sur les glaciers.",
+    "Je suis une grande fente dans un glacier."
+   ],
+   "propositions": [
+    "La crevasse",
+    "La moraine",
+    "Le sérac",
+    "La cascade"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une montagne du Vercors aux parois presque verticales.",
+    "On me compte parmi les « Sept Merveilles du Dauphiné ».",
+    "Antoine de Ville m'a gravi en 1492, sur ordre du roi Charles VIII.",
+    "Cette ascension est souvent vue comme la naissance de l'alpinisme."
+   ],
+   "propositions": [
+    "Le mont Aiguille",
+    "La Meije",
+    "Le Grand Veymont",
+    "Le Cervin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un savant genevois du XVIIIe siècle.",
+    "J'ai promis une récompense à qui trouverait un chemin jusqu'au plus haut sommet des Alpes.",
+    "En 1787, j'y suis monté moi-même pour y faire des mesures scientifiques.",
+    "Jacques Balmat et Michel Paccard m'avaient précédé au sommet du mont Blanc, en 1786."
+   ],
+   "propositions": [
+    "Horace-Bénédict de Saussure",
+    "Jacques Balmat",
+    "Edward Whymper",
+    "Gaston Rébuffat"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Ma silhouette en pyramide est l'une des plus célèbres des Alpes.",
+    "Je me dresse entre la Suisse et l'Italie, au-dessus de Zermatt.",
+    "Edward Whymper m'a gravi le premier, en 1865.",
+    "Une célèbre barre chocolatée suisse a longtemps porté ma silhouette sur son emballage."
+   ],
+   "propositions": [
+    "Le Cervin",
+    "Le mont Rose",
+    "L'Eiger",
+    "La Jungfrau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Nous sommes la plus longue chaîne de montagnes à l'air libre du monde.",
+    "Nous traversons sept pays, du Venezuela à l'Argentine.",
+    "L'Aconcagua, notre plus haut sommet, dépasse 6 900 mètres.",
+    "Les lamas, les alpagas et les condors vivent chez nous, en Amérique du Sud."
+   ],
+   "propositions": [
+    "Les Andes",
+    "Les Rocheuses",
+    "L'Himalaya",
+    "L'Oural"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "On m'accuse parfois de donner la migraine ou de rendre nerveux.",
+    "Je descends les versants d'une montagne en me réchauffant.",
+    "En arrivant dans la vallée, je suis chaud et sec, et je fais fondre la neige.",
+    "Je suis un vent bien connu en Suisse et en Autriche, et mon nom est allemand."
+   ],
+   "propositions": [
+    "Le foehn",
+    "Le mistral",
+    "La tramontane",
+    "Le sirocco"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis de la neige qui a passé au moins un été sans fondre.",
+    "Je deviens peu à peu plus dure et plus granuleuse.",
+    "Si je continue à m'entasser pendant des années, je finis en glace de glacier.",
+    "Les randonneurs me traversent parfois en plein été, sur les sentiers d'altitude."
+   ],
+   "propositions": [
+    "Le névé",
+    "La congère",
+    "Le givre",
+    "La grêle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "On me surnomme le « Géant de Provence ».",
+    "Mon sommet pelé et caillouteux paraît enneigé même en plein été.",
+    "Pétrarque m'aurait gravi en 1336, pour le seul plaisir d'admirer la vue.",
+    "Le Tour de France grimpe souvent jusqu'à mon sommet, à environ 1 910 mètres."
+   ],
+   "propositions": [
+    "Le mont Ventoux",
+    "Le mont Aigoual",
+    "La Sainte-Victoire",
+    "Le Canigou"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un oiseau noir des hautes montagnes.",
+    "Je suis un cousin des corneilles.",
+    "On m'a vu voler sur l'Everest à plus de 8 000 mètres.",
+    "Les randonneurs me reconnaissent à mon bec jaune et à mes pattes rouges."
+   ],
+   "propositions": [
+    "Le chocard à bec jaune",
+    "Le grand corbeau",
+    "Le merle noir",
+    "La pie bavarde"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis le point culminant d'un massif aux sommets tout ronds.",
+    "Je culmine à 1 424 mètres, en Alsace.",
+    "Plusieurs de mes voisins portent un nom de la même famille, comme celui d'Alsace.",
+    "Je suis le plus haut sommet des Vosges."
+   ],
+   "propositions": [
+    "Le Grand Ballon",
+    "Le Hohneck",
+    "Le crêt de la Neige",
+    "Le puy de Sancy"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-b01",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un ancien volcan aux deux sommets jumeaux.",
+    "Je me dresse dans le Caucase, en Russie.",
+    "À 5 642 mètres, beaucoup me considèrent comme le plus haut sommet d'Europe.",
+    "Je fais partie des « Sept Sommets » que des alpinistes rêvent de gravir tous."
+   ],
+   "propositions": [
+    "L'Elbrouz",
+    "Le mont Blanc",
+    "L'Ararat",
+    "Le Kazbek"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-b02",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis une apparition qu'on voit parfois en montagne.",
+    "Il faut avoir le soleil dans le dos, et une mer de nuages ou de brume devant soi.",
+    "Je suis ton ombre géante projetée sur la brume, entourée d'un halo de couleurs.",
+    "Je porte le nom d'un sommet du Harz, en Allemagne."
+   ],
+   "propositions": [
+    "Le spectre de Brocken",
+    "Le rayon vert",
+    "L'aurore boréale",
+    "Le feu de Saint-Elme"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je viens par deux.",
+    "Je garde tes mains au chaud.",
+    "Je n'ai pas de doigts séparés, juste un pouce.",
+    "Je ressemble à un gant, mais tes doigts sont ensemble."
+   ],
+   "propositions": [
+    "Les moufles",
+    "Les chaussettes",
+    "Les lunettes",
+    "Le chapeau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-11",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On m'enroule autour du cou.",
+    "Je suis longue et souvent en laine.",
+    "Je protège ta gorge du vent glacé.",
+    "Quand il fait froid, tu me mets autour du cou."
+   ],
+   "propositions": [
+    "L'écharpe",
+    "La ceinture",
+    "La cravate",
+    "Le collier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-12",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je fume dans la tasse.",
+    "Je suis une boisson douce et sucrée.",
+    "Après la neige, tu me bois pour te réchauffer.",
+    "Je suis fait de lait chaud et de cacao."
+   ],
+   "propositions": [
+    "Le chocolat chaud",
+    "Le jus d'orange",
+    "L'eau fraîche",
+    "Le sirop"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-13",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me fait avec du lait.",
+    "Il y en a de beaucoup de sortes, certains sentent fort.",
+    "Dans les dessins animés, les souris adorent me grignoter.",
+    "Je fonds dans la raclette et la fondue."
+   ],
+   "propositions": [
+    "Le fromage",
+    "Le gâteau",
+    "Le jambon",
+    "Le yaourt"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-14",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis une cabine qui monte dans les airs.",
+    "Je glisse le long d'un grand câble.",
+    "Je transporte les skieurs jusqu'en haut.",
+    "Je suis une cabine suspendue qui monte la montagne sans route."
+   ],
+   "propositions": [
+    "Le téléphérique",
+    "Le télésiège",
+    "L'ascenseur",
+    "Le train"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-15",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un grand arbre de montagne.",
+    "Mes feuilles sont des aiguilles et je reste vert.",
+    "Mes branches portent de la neige.",
+    "À Noël, on m'installe dans le salon."
+   ],
+   "propositions": [
+    "Le sapin",
+    "Le chêne",
+    "Le palmier",
+    "Le tilleul"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pc-b03",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis très, très haute.",
+    "Mon sommet est souvent recouvert de neige.",
+    "Les marmottes et les chamois vivent sur mes pentes.",
+    "Je suis une très grande colline avec un sommet."
+   ],
+   "propositions": [
+    "La montagne",
+    "La plaine",
+    "La mer",
+    "La ville"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un repas qu'on partage à plusieurs.",
+    "On me mange avec de longues fourchettes.",
+    "On trempe des morceaux de pain dans le caquelon.",
+    "Je suis du fromage fondu, spécialité suisse et savoyarde."
+   ],
+   "propositions": [
+    "La fondue",
+    "La raclette",
+    "Le gratin",
+    "La tartiflette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-11",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une région de montagnes, au Canada.",
+    "Je suis connue pour mes lacs, mes forêts et mes stations de ski, au nord de Montréal.",
+    "Mont-Tremblant est l'un de mes sommets célèbres.",
+    "Mon nom évoque le fleuve Saint-Laurent."
+   ],
+   "propositions": [
+    "Les Laurentides",
+    "Les Rocheuses",
+    "Les Appalaches",
+    "Les Vosges"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-12",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un grand pré de montagne.",
+    "Les vaches et les moutons m'occupent en été.",
+    "On y fabrique du fromage dans un chalet.",
+    "Les troupeaux montent chez moi pendant la transhumance."
+   ],
+   "propositions": [
+    "L'alpage",
+    "Le verger",
+    "Le marais",
+    "Le désert"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-13",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis la plus grande chaîne de montagnes d'Europe de l'Ouest.",
+    "Je traverse la France, la Suisse, l'Italie et d'autres pays.",
+    "Mon plus haut sommet est le mont Blanc.",
+    "Le cor, le yodel et la fondue viennent de chez moi."
+   ],
+   "propositions": [
+    "Les Alpes",
+    "Les Vosges",
+    "Le Jura",
+    "Les Pyrénées"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-14",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une chaîne de montagnes entre la France et la Suisse.",
+    "Mes sommets sont arrondis et couverts de sapins.",
+    "Un canton suisse porte mon nom.",
+    "J'ai donné mon nom à une période géologique : le Jurassique."
+   ],
+   "propositions": [
+    "Le Jura",
+    "Les Alpes",
+    "Les Vosges",
+    "Le Massif central"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-15",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un sport d'hiver.",
+    "On glisse sur des skis fins, sur un terrain presque plat.",
+    "Contrairement à la descente, on avance en poussant sur ses bâtons.",
+    "On fait des kilomètres dans la nature enneigée, avec le talon libre."
+   ],
+   "propositions": [
+    "Le ski de fond",
+    "Le saut à ski",
+    "Le patinage",
+    "Le hockey"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pm-b03",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un gros engin qui travaille la nuit.",
+    "Je roule sur des chenilles, sur la neige.",
+    "Je lisse la neige pour que les skieurs glissent bien.",
+    "Je prépare les pistes avant le lever du jour."
+   ],
+   "propositions": [
+    "La dameuse",
+    "Le chasse-neige",
+    "Le tracteur",
+    "Le traîneau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une chaîne de montagnes d'Afrique.",
+    "Je m'étends sur le Maroc, l'Algérie et la Tunisie.",
+    "Mon plus haut sommet est le Toubkal.",
+    "On peut y skier, avec le désert pas très loin."
+   ],
+   "propositions": [
+    "L'Atlas",
+    "Les Rocheuses",
+    "L'Oural",
+    "Les Carpates"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-11",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis la plus haute chaîne de montagnes du monde.",
+    "Je compte de nombreux sommets de plus de 8 000 mètres.",
+    "Je traverse le Népal, le Tibet, l'Inde et le Bhoutan.",
+    "Mon nom, en sanskrit, veut dire « demeure des neiges »."
+   ],
+   "propositions": [
+    "L'Himalaya",
+    "Les Alpes",
+    "Les Andes",
+    "Les Rocheuses"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-12",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un sport d'hiver sur la glace.",
+    "On y fait glisser une lourde pierre vers une cible.",
+    "Deux équipiers frottent la glace avec des balais.",
+    "Je suis le sport des pierres et des balais."
+   ],
+   "propositions": [
+    "Le curling",
+    "Le hockey",
+    "Le bobsleigh",
+    "Le patinage"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-13",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un sport d'hiver, très rapide.",
+    "On me pratique en équipe de deux ou de quatre.",
+    "On descend un couloir de glace plein de virages.",
+    "Je suis un engin profilé avec un frein à l'arrière."
+   ],
+   "propositions": [
+    "Le bobsleigh",
+    "Le skeleton",
+    "Le saut à ski",
+    "Le curling"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-14",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un phénomène météo.",
+    "Le vent et la neige me composent.",
+    "Avec moi, on voit à peine à quelques mètres.",
+    "Je suis une violente tempête de neige."
+   ],
+   "propositions": [
+    "Le blizzard",
+    "La canicule",
+    "Le verglas",
+    "La brume"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-15",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "On peut m'éprouver quand on monte très haut trop vite.",
+    "Je donne mal à la tête, des vertiges, parfois des nausées.",
+    "L'air manque d'oxygène à cause de la pression plus basse.",
+    "Mon nom indique l'endroit où je me manifeste, au-dessus de 2 500 m."
+   ],
+   "propositions": [
+    "Le mal des montagnes",
+    "Le mal de mer",
+    "Le mal de dents",
+    "Le mal de tête"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-pt-b03",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis un grand rendez-vous sportif.",
+    "Je reviens tous les quatre ans.",
+    "Je réunis des athlètes du monde entier qui font du ski, du patinage et du hockey.",
+    "Chamonix a accueilli ma toute première édition, en 1924."
+   ],
+   "propositions": [
+    "Les Jeux olympiques d'hiver",
+    "Les Jeux olympiques d'été",
+    "La Coupe du monde",
+    "Le Tour de France"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un phénomène géologique.",
+    "Je déforme des couches de roches sans les casser.",
+    "Je suis né quand deux plaques se sont rapprochées et poussées.",
+    "Je forme les chaînes de montagnes : les couches de roches ondulent comme un tissu."
+   ],
+   "propositions": [
+    "Le plissement",
+    "L'érosion",
+    "La sédimentation",
+    "Le volcanisme"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-11",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je règne sur les sommets.",
+    "Mes ailes déployées dépassent parfois 2 mètres.",
+    "Mon nid, l'aire, est construit sur une falaise.",
+    "Je suis un grand rapace brun doré qui plane au-dessus des montagnes."
+   ],
+   "propositions": [
+    "L'aigle royal",
+    "Le vautour",
+    "Le héron",
+    "Le faucon pèlerin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-12",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une fleur de montagne.",
+    "Je peux pousser jusqu'à plus de 2 000 m d'altitude.",
+    "Ma racine sert à fabriquer une boisson amère.",
+    "Mes fleurs sont d'un bleu éclatant, ou jaunes pour mon espèce la plus grande."
+   ],
+   "propositions": [
+    "La gentiane",
+    "Le muguet",
+    "La pâquerette",
+    "Le pissenlit"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-13",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un outil d'alpiniste.",
+    "Je suis court, en métal, avec une pointe et un tranchant.",
+    "Je sers de canne pour marcher et de frein en cas de chute.",
+    "On me plante dans la glace pour monter."
+   ],
+   "propositions": [
+    "Le piolet",
+    "La pioche",
+    "Le râteau",
+    "La hache"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-14",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un danger de montagne.",
+    "Je suis un bloc de neige qui déborde au-dessus du vide, sur une crête.",
+    "Le vent me forme, et je peux céder sous le poids d'un skieur.",
+    "On me reconnaît à mon bord arrondi, au sommet des arêtes."
+   ],
+   "propositions": [
+    "Une corniche",
+    "Un éboulis",
+    "Une crevasse",
+    "Un col"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-15",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un sol de haute montagne et de régions froides.",
+    "Je reste gelé toute l'année.",
+    "En me réchauffant, je libère des rochers qui s'effondrent.",
+    "Mon nom veut dire « gelé en permanence »."
+   ],
+   "propositions": [
+    "Le permafrost",
+    "La banquise",
+    "Le verglas",
+    "Le névé"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-cm-b03",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis une frontière invisible à flanc de montagne.",
+    "Au-dessus de moi, les arbres ne poussent plus.",
+    "Je me situe vers 2 000 m dans les Alpes.",
+    "Plus haut, il ne reste que des prairies, des rochers et de la neige."
+   ],
+   "propositions": [
+    "La limite des arbres",
+    "La ligne de partage des eaux",
+    "Le tropique du Cancer",
+    "L'équateur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un alpiniste français né en 1919.",
+    "En 1950, j'ai dirigé une expédition française au Népal.",
+    "J'ai atteint avec Louis Lachenal le sommet de l'Annapurna.",
+    "J'ai été le premier à vaincre un sommet de plus de 8 000 mètres."
+   ],
+   "propositions": [
+    "Maurice Herzog",
+    "Lionel Terray",
+    "Gaston Rébuffat",
+    "Reinhold Messner"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-11",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis né en 1944, dans le Tyrol du Sud.",
+    "J'ai gravi les quatorze sommets de plus de 8 000 mètres.",
+    "J'ai été le premier à le faire, en 1986.",
+    "En 1978, j'ai gravi l'Everest sans oxygène avec Peter Habeler."
+   ],
+   "propositions": [
+    "Reinhold Messner",
+    "Maurice Herzog",
+    "Edmund Hillary",
+    "Walter Bonatti"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un sommet des Alpes bernoises, en Suisse.",
+    "Mon nom, en allemand, veut dire « jeune fille ».",
+    "Un train à crémaillère monte jusqu'à une gare à 3 454 m, près de moi.",
+    "Avec l'Eiger et le Mönch, je forme un trio célèbre."
+   ],
+   "propositions": [
+    "La Jungfrau",
+    "Le Piz Bernina",
+    "Le Säntis",
+    "Le Cervin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-13",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une station de ski des Alpes françaises.",
+    "Une célèbre montée du Tour de France mène chez moi.",
+    "La route compte vingt et un virages numérotés.",
+    "Chaque virage porte le nom d'un vainqueur d'étape."
+   ],
+   "propositions": [
+    "L'Alpe d'Huez",
+    "Le col du Galibier",
+    "Courchevel",
+    "Chamonix"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-14",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un alpiniste français né à Grenoble en 1921.",
+    "J'ai fait partie de l'expédition française de 1950 à l'Annapurna.",
+    "J'ai gravi le Fitz Roy en 1952 et le Makalu en 1955.",
+    "J'ai écrit « Les Conquérants de l'inutile »."
+   ],
+   "propositions": [
+    "Lionel Terray",
+    "Maurice Herzog",
+    "Louis Lachenal",
+    "Gaston Rébuffat"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-15",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis le point le plus haut d'un petit pays plat.",
+    "Je me trouve en Belgique, dans les Hautes Fagnes.",
+    "Mon altitude est d'à peine 694 mètres.",
+    "Je suis un « sommet » belge que l'on atteint presque en voiture, près d'Eupen."
+   ],
+   "propositions": [
+    "Le signal de Botrange",
+    "Le mont Kemmel",
+    "La Baraque Michel",
+    "Le Mont de l'Enclus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "montagne-lf-b03",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un massif de l'Himalaya, au Népal.",
+    "Mon plus haut sommet dépasse 8 000 mètres.",
+    "Je suis le premier sommet de plus de 8 000 m escaladé, en 1950.",
+    "Maurice Herzog m'a gravi ; mon nom veut dire « déesse de l'abondance »."
+   ],
+   "propositions": [
+    "L'Annapurna",
+    "Le Makalu",
+    "Le Lhotse",
+    "Le Nanga Parbat"
+   ],
+   "bonne": 0
+  }
+ ]
+}

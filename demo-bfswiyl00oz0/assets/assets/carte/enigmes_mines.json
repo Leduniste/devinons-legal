@@ -1,0 +1,1086 @@
+{
+ "_lisezmoi": "Énigmes des Mines de Cristal (carte des mondes), thème mines, roches, minéraux, cristaux, grottes, lumière et couleurs, outils et inventions de la mine, fossiles, animaux des terriers (sans la taupe : Jardin). 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de Pépite Mécanique. 14 étapes dont 3 énigmes : 10 énigmes d'étape et 2 de boss par niveau. Contrôle : test/features/carte/monde_mines_test.dart. Faits à faire juger : mines-pt-02 (l'améthyste contre l'ivresse : croyance grecque), mines-pt-06 (le nom d'Ammon), mines-cm-07 (Lascaux : « plus de 17 000 ans »), mines-lf-07 (l'anecdote de Haüy, au conditionnel), mines-lf-08 (la pierre de soleil des Vikings : hypothèse, au conditionnel), mines-lf-09 (Naica : chaleur et taille des cristaux).",
+ "monde": "mines",
+ "enigmes": [
+  {
+   "id": "mines-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je fais de la lumière.",
+    "On me porte par une anse, ou on m'accroche à un clou.",
+    "Ma petite flamme est protégée par des vitres.",
+    "Les mineurs m'accrochaient aux poutres des galeries."
+   ],
+   "propositions": [
+    "La lanterne",
+    "Le phare",
+    "La bougie",
+    "Le lampadaire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je me pose sur la tête.",
+    "Je suis tout dur, pour la protéger.",
+    "Les ouvriers et les mineurs me portent.",
+    "Souvent je suis jaune, et parfois j'ai une lampe devant."
+   ],
+   "propositions": [
+    "Le casque",
+    "Le bonnet",
+    "La casquette",
+    "La couronne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me tient par un long manche en bois.",
+    "Ma tête en fer est pointue des deux côtés.",
+    "Les mineurs tapent avec moi sur la roche.",
+    "Mon nom ressemble au mot « piocher »."
+   ],
+   "propositions": [
+    "La pioche",
+    "La pelle",
+    "Le râteau",
+    "Le marteau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un long trou sous la terre ou dans la montagne.",
+    "Les trains et les voitures passent dedans.",
+    "Il y fait un peu sombre, alors on allume les phares.",
+    "On entre d'un côté et on ressort de l'autre."
+   ],
+   "propositions": [
+    "Le tunnel",
+    "Le pont",
+    "La route",
+    "La gare"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un grand trou dans la roche.",
+    "Les ours aiment y dormir tout l'hiver.",
+    "Les hommes préhistoriques y ont dessiné des animaux.",
+    "Il y fait frais, et on entend l'eau qui goutte."
+   ],
+   "propositions": [
+    "La grotte",
+    "La cabane",
+    "Le terrier",
+    "Le château"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis petit et tout dur.",
+    "On me trouve par terre, sur les chemins.",
+    "On peut me lancer sur l'eau pour faire des ricochets.",
+    "Le Petit Poucet en semait pour retrouver sa maison."
+   ],
+   "propositions": [
+    "Le caillou",
+    "Le bouton",
+    "La bille",
+    "Le haricot"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai de longues oreilles et une petite queue en pompon.",
+    "Je creuse un terrier pour dormir à l'abri.",
+    "Je saute plutôt que je marche.",
+    "J'adore croquer les feuilles de salade."
+   ],
+   "propositions": [
+    "Le lapin",
+    "Le chat",
+    "L'écureuil",
+    "La souris"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je fais de la lumière avec une petite flamme.",
+    "Je suis faite de cire.",
+    "Plus je brille, plus je deviens petite.",
+    "On souffle dessus sur les gâteaux d'anniversaire."
+   ],
+   "propositions": [
+    "La bougie",
+    "L'ampoule",
+    "L'allumette",
+    "La veilleuse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me tient par un long manche.",
+    "Je sers à creuser la terre.",
+    "Avec mon ami le seau, je vais aussi à la plage.",
+    "Les mineurs me remplissent de cailloux, et hop, dans le wagonnet !"
+   ],
+   "propositions": [
+    "La pelle",
+    "La fourchette",
+    "Le balai",
+    "Le râteau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis lisse et brillant.",
+    "Je renvoie la lumière.",
+    "Quand tu me regardes, tu vois ton visage.",
+    "Dans Blanche-Neige, la reine me pose des questions."
+   ],
+   "propositions": [
+    "Le miroir",
+    "La fenêtre",
+    "L'écran",
+    "La flaque"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pc-b01",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je me pose sur la tête des rois et des reines.",
+    "Je suis en or, et je brille.",
+    "Des pierres précieuses de toutes les couleurs m'entourent.",
+    "On ne me met que pour les grandes fêtes."
+   ],
+   "propositions": [
+    "La couronne",
+    "Le chapeau",
+    "Le collier",
+    "Le bracelet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pc-b02",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je roule sur des rails.",
+    "Je tire une longue file de wagons.",
+    "Ma locomotive est tout devant.",
+    "Je fais « tchou-tchou » en partant de la gare."
+   ],
+   "propositions": [
+    "Le train",
+    "Le bus",
+    "Le bateau",
+    "L'avion"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'habite dans les grottes et je ne bouge jamais.",
+    "Je suis en pierre, mais je grandis goutte après goutte, très lentement.",
+    "Je pends au plafond.",
+    "Ma sœur pousse du sol vers moi : c'est la stalagmite."
+   ],
+   "propositions": [
+    "La stalactite",
+    "La stalagmite",
+    "Le glaçon",
+    "La racine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "De dehors, je ressemble à une pierre grise toute banale.",
+    "Il faut me casser en deux pour voir mon secret.",
+    "Dedans, je suis creuse.",
+    "Mes parois sont couvertes de cristaux brillants, souvent violets."
+   ],
+   "propositions": [
+    "La géode",
+    "Le galet",
+    "L'œuf",
+    "La noix de coco"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis noir et je salis les doigts.",
+    "On m'a sorti des mines pendant très longtemps.",
+    "Je brûle très bien et je donne de la chaleur.",
+    "Autrefois, je faisais avancer les locomotives à vapeur."
+   ],
+   "propositions": [
+    "Le charbon",
+    "Le bois",
+    "Le pétrole",
+    "Le goudron"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un métal jaune et brillant.",
+    "Je ne rouille jamais.",
+    "Les chercheurs me trouvent en pépites dans les rivières.",
+    "On fait avec moi des bijoux et les médailles des champions."
+   ],
+   "propositions": [
+    "L'or",
+    "L'argent",
+    "Le cuivre",
+    "Le fer"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je vis en famille dans des terriers, en Afrique australe.",
+    "Je me tiens souvent debout sur mes pattes arrière pour guetter.",
+    "Pendant que les autres mangent, l'un de nous monte la garde.",
+    "Timon, dans Le Roi lion, en est un."
+   ],
+   "propositions": [
+    "Le suricate",
+    "Le chien de prairie",
+    "L'écureuil",
+    "La mangouste"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un verre bombé.",
+    "Je fais paraître les choses plus grosses.",
+    "Les détectives m'utilisent pour chercher des indices.",
+    "Sherlock Holmes ne se sépare jamais de moi."
+   ],
+   "propositions": [
+    "La loupe",
+    "Les lunettes",
+    "Le miroir",
+    "Le télescope"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une pierre précieuse.",
+    "Je suis verte comme l'herbe au printemps.",
+    "Dans Le Magicien d'Oz, toute une cité porte mon nom.",
+    "On me trouve beaucoup en Colombie."
+   ],
+   "propositions": [
+    "L'émeraude",
+    "Le rubis",
+    "Le saphir",
+    "L'améthyste"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis blanche et toute douce.",
+    "Je suis une roche faite de minuscules coquilles d'êtres marins.",
+    "On écrit avec moi sur le tableau noir.",
+    "Les falaises d'Étretat, en Normandie, sont faites de moi."
+   ],
+   "propositions": [
+    "La craie",
+    "Le plâtre",
+    "Le marbre",
+    "La farine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'aime explorer sous la terre.",
+    "Je descends dans les grottes avec une corde.",
+    "J'ai un casque avec une lampe, et des bottes.",
+    "Mon métier, ou ma passion, c'est la spéléologie."
+   ],
+   "propositions": [
+    "Le spéléologue",
+    "L'astronaute",
+    "Le plongeur",
+    "L'alpiniste"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je monte et je descends sans jamais me fatiguer.",
+    "Je suis une cabine accrochée à des câbles.",
+    "On appuie sur un bouton pour choisir l'étage.",
+    "Dans les mines, on m'appelle la « cage »."
+   ],
+   "propositions": [
+    "L'ascenseur",
+    "L'escalier",
+    "Le toboggan",
+    "La grue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pm-b01",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je fais de la lumière, mais on ne me tient pas à la main.",
+    "Je m'attache autour de la tête avec un élastique.",
+    "J'éclaire toujours là où l'on regarde.",
+    "Les mineurs, les spéléologues et les campeurs m'adorent."
+   ],
+   "propositions": [
+    "La lampe frontale",
+    "La lanterne",
+    "La torche",
+    "Le lampadaire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pm-b02",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un mammifère tout couvert d'écailles.",
+    "Quand j'ai peur, je me roule en boule.",
+    "Je mange des fourmis et des termites avec ma très longue langue.",
+    "Je vis en Afrique et en Asie."
+   ],
+   "propositions": [
+    "Le pangolin",
+    "Le tatou",
+    "Le hérisson",
+    "Le porc-épic"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un morceau de verre ou de cristal bien taillé.",
+    "La lumière blanche entre en moi…",
+    "… et elle ressort en plusieurs couleurs.",
+    "Isaac Newton s'est servi de moi pour montrer que la lumière blanche contient toutes les couleurs."
+   ],
+   "propositions": [
+    "Le prisme",
+    "La loupe",
+    "Le miroir",
+    "Le kaléidoscope"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une pierre violette.",
+    "Je suis en fait une variété de quartz.",
+    "Les Grecs anciens pensaient que je protégeais de l'ivresse.",
+    "On me trouve souvent à l'intérieur des géodes."
+   ],
+   "propositions": [
+    "L'améthyste",
+    "Le rubis",
+    "Le saphir",
+    "L'opale"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je roule sur de petits rails.",
+    "Je suis une caisse en fer, ouverte par le haut.",
+    "Autrefois, des chevaux ou des hommes me poussaient sous la terre.",
+    "Je sors le charbon et les pierres de la mine."
+   ],
+   "propositions": [
+    "Le wagonnet",
+    "La brouette",
+    "Le tramway",
+    "Le chariot"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une roche très dure, faite de grains bien visibles.",
+    "Je contiens du quartz, du feldspath et du mica.",
+    "Je me forme lentement, en profondeur, quand le magma refroidit.",
+    "Une côte de Bretagne, rose, porte mon nom."
+   ],
+   "propositions": [
+    "Le granite",
+    "Le calcaire",
+    "Le basalte",
+    "Le marbre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une roche sombre qui se fend en plaques très fines.",
+    "On me pose sur les toits, surtout en Anjou et en Bretagne.",
+    "Autrefois, les écoliers écrivaient sur moi.",
+    "Au café, mon nom désigne aussi une petite dette."
+   ],
+   "propositions": [
+    "L'ardoise",
+    "La tuile",
+    "Le zinc",
+    "Le marbre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "J'ai vécu dans la mer, au temps des dinosaures.",
+    "Ma coquille s'enroule en spirale.",
+    "Aujourd'hui, on me trouve changée en pierre, dans les roches.",
+    "Mon nom vient d'Ammon, un dieu égyptien aux cornes de bélier."
+   ],
+   "propositions": [
+    "L'ammonite",
+    "L'escargot",
+    "Le trilobite",
+    "La coquille Saint-Jacques"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un petit morceau de métal tout naturel.",
+    "Personne ne m'a fabriquée : la nature m'a façonnée.",
+    "Les chercheurs d'or me trouvent en tamisant le sable des rivières.",
+    "Je porte le même nom que le pangolin de ce monde !"
+   ],
+   "propositions": [
+    "La pépite",
+    "La paillette",
+    "Le lingot",
+    "La médaille"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je mesure le temps, sans pile ni aiguille.",
+    "Je suis en verre, avec deux bulles reliées par un col étroit.",
+    "Des grains coulent de l'une à l'autre.",
+    "Il faut me retourner quand tout est passé."
+   ],
+   "propositions": [
+    "Le sablier",
+    "La clepsydre",
+    "Le cadran solaire",
+    "Le métronome"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis en pierre, dans les grottes.",
+    "Je pousse de bas en haut, très lentement.",
+    "L'eau qui tombe du plafond dépose sur moi un peu de calcaire.",
+    "Quand je rejoins ma sœur du plafond, nous formons une colonne."
+   ],
+   "propositions": [
+    "La stalagmite",
+    "La stalactite",
+    "Le menhir",
+    "Le pilier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis noir, gris et tout doux au toucher.",
+    "Je suis fait de carbone, comme le diamant, mais je suis très tendre.",
+    "On me trouve au cœur des crayons à papier.",
+    "On m'appelle « mine de plomb », mais je ne contiens pas de plomb."
+   ],
+   "propositions": [
+    "Le graphite",
+    "Le charbon",
+    "Le fusain",
+    "La craie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pt-b01",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis une lumière très spéciale, toute droite et très fine.",
+    "Je suis né en 1960, aux États-Unis.",
+    "On m'utilise pour lire les codes-barres au supermarché.",
+    "Mon nom est un sigle anglais."
+   ],
+   "propositions": [
+    "Le laser",
+    "Le néon",
+    "La fibre optique",
+    "Le radar"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-pt-b02",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis un tube qu'on regarde comme une longue-vue.",
+    "Dedans, des miroirs et de petits morceaux de verre colorés.",
+    "Quand on me tourne, les dessins changent sans fin.",
+    "Mon nom vient du grec : « voir de belles formes »."
+   ],
+   "propositions": [
+    "Le kaléidoscope",
+    "Le télescope",
+    "Le périscope",
+    "Le microscope"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un des minéraux les plus courants de la croûte terrestre.",
+    "Quand je suis violet, on m'appelle améthyste.",
+    "Si on m'envoie un peu d'électricité, je vibre très régulièrement.",
+    "C'est pour ça qu'on me met dans les montres."
+   ],
+   "propositions": [
+    "Le quartz",
+    "Le diamant",
+    "Le mica",
+    "Le saphir"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une pierre précieuse rouge.",
+    "Je suis de la même famille que le saphir : le corindon.",
+    "Le tout premier laser, en 1960, utilisait un cristal de moi.",
+    "Mon nom vient du latin qui veut dire « rouge »."
+   ],
+   "propositions": [
+    "Le rubis",
+    "Le grenat",
+    "L'émeraude",
+    "Le saphir"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une pierre verte, rayée de bandes claires et foncées.",
+    "Je suis un minerai de cuivre.",
+    "Les Égyptiens anciens me broyaient pour se maquiller les yeux.",
+    "Une salle entière du palais d'Hiver, à Saint-Pétersbourg, est décorée avec moi."
+   ],
+   "propositions": [
+    "La malachite",
+    "Le jade",
+    "L'émeraude",
+    "La turquoise"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un roman français paru en 1885.",
+    "Je raconte la vie des mineurs du Nord de la France.",
+    "Mon héros s'appelle Étienne Lantier.",
+    "Mon auteur est Émile Zola."
+   ],
+   "propositions": [
+    "Germinal",
+    "Les Misérables",
+    "Le Ventre de Paris",
+    "L'Assommoir"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un minéral si tendre qu'on peut me rayer avec l'ongle.",
+    "Cuit puis mélangé à l'eau, je deviens du plâtre.",
+    "Le sous-sol de Montmartre, à Paris, en était plein.",
+    "On fait aussi avec moi beaucoup de craies pour le tableau."
+   ],
+   "propositions": [
+    "Le gypse",
+    "Le talc",
+    "Le quartz",
+    "Le calcaire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une échelle, mais on ne grimpe pas sur moi.",
+    "Je classe les minéraux de 1 à 10, selon leur dureté.",
+    "Le talc est tout en bas, le diamant tout en haut.",
+    "Je porte le nom d'un minéralogiste allemand."
+   ],
+   "propositions": [
+    "L'échelle de Mohs",
+    "L'échelle de Richter",
+    "L'échelle de Beaufort",
+    "L'échelle Celsius"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une grotte de Dordogne.",
+    "Quatre adolescents m'ont découverte en 1940, avec leur chien.",
+    "Mes murs sont couverts d'animaux peints il y a plus de 17 000 ans.",
+    "On m'appelle la « chapelle Sixtine de la préhistoire »."
+   ],
+   "propositions": [
+    "Lascaux",
+    "Chauvet",
+    "Altamira",
+    "Niaux"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un métal, mais je suis liquide à température ordinaire.",
+    "Autrefois, on me mettait dans les thermomètres.",
+    "On m'extrayait du cinabre, une pierre rouge.",
+    "Je porte le nom d'une planète et d'un dieu messager."
+   ],
+   "propositions": [
+    "Le mercure",
+    "Le plomb",
+    "L'étain",
+    "Le zinc"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis le métal qu'on utilise le plus au monde.",
+    "Avec un peu de carbone, je deviens de l'acier.",
+    "Quand je prends l'humidité, je rouille.",
+    "La tour Eiffel est faite de moi, en poutrelles rivetées."
+   ],
+   "propositions": [
+    "Le fer",
+    "L'aluminium",
+    "Le cuivre",
+    "Le bronze"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un métal orangé et brillant.",
+    "Je conduis très bien l'électricité : on fait des fils avec moi.",
+    "À l'air, je verdis, comme la statue de la Liberté.",
+    "Avec de l'étain, je forme le bronze."
+   ],
+   "propositions": [
+    "Le cuivre",
+    "L'or",
+    "Le laiton",
+    "Le fer"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-cm-b01",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un fil plus fin qu'un cheveu, en verre.",
+    "La lumière voyage en moi en rebondissant sur mes parois.",
+    "Grâce à moi, Internet va très vite.",
+    "Je passe sous les océans, d'un continent à l'autre."
+   ],
+   "propositions": [
+    "La fibre optique",
+    "Le câble de cuivre",
+    "Le satellite",
+    "L'antenne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-cm-b02",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je fais de la lumière en consommant très peu.",
+    "Je suis une diode électroluminescente.",
+    "Ma version bleue a valu un prix Nobel de physique en 2014.",
+    "On me trouve dans les lampes, les écrans et les feux de vélo."
+   ],
+   "propositions": [
+    "La LED",
+    "L'ampoule à incandescence",
+    "Le néon",
+    "La lampe halogène"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une lampe de mineur inventée en 1815.",
+    "Ma flamme est entourée d'une fine toile de métal.",
+    "Grâce à elle, la flamme n'enflamme pas le gaz de la mine, le grisou.",
+    "Je porte le nom d'un chimiste anglais, Humphry."
+   ],
+   "propositions": [
+    "La lampe de Davy",
+    "La lampe à carbure",
+    "La lanterne magique",
+    "La lampe à huile"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un élément découvert en 1898.",
+    "Pierre et Marie Curie m'ont trouvé dans un minerai, la pechblende.",
+    "Dans le noir, je brille d'une faible lueur bleutée.",
+    "Mon nom vient du latin qui veut dire « rayon »."
+   ],
+   "propositions": [
+    "Le radium",
+    "Le polonium",
+    "L'uranium",
+    "Le thorium"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis l'élément le plus abondant de la croûte terrestre, après l'oxygène.",
+    "Avec l'oxygène, je forme le quartz et le sable.",
+    "Purifié, je suis au cœur des puces électroniques.",
+    "Une vallée de Californie porte mon nom en anglais."
+   ],
+   "propositions": [
+    "Le silicium",
+    "Le carbone",
+    "L'aluminium",
+    "Le germanium"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un minéral gris et brillant, qui pousse en petits cubes.",
+    "Je suis le principal minerai de plomb.",
+    "Au début de la radio, on se servait de moi pour capter les ondes.",
+    "Les « postes à » mon nom marchaient sans pile."
+   ],
+   "propositions": [
+    "La galène",
+    "La pyrite",
+    "La blende",
+    "La magnétite"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "On m'appelle « l'or des fous ».",
+    "Je suis jaune et brillante, mais je ne vaux presque rien.",
+    "Mes cristaux poussent souvent en cubes presque parfaits.",
+    "Frappée contre l'acier, je fais des étincelles : mon nom vient du grec « feu »."
+   ],
+   "propositions": [
+    "La pyrite",
+    "La chalcopyrite",
+    "Le soufre",
+    "La galène"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une mine creusée pendant plus de 700 ans, en Pologne.",
+    "On en tirait du sel.",
+    "Des mineurs y ont sculpté une chapelle entière, lustres compris, dans le sel.",
+    "Je suis inscrite au patrimoine mondial de l'Unesco depuis 1978."
+   ],
+   "propositions": [
+    "Wieliczka",
+    "Potosí",
+    "Kiruna",
+    "Lascaux"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un abbé et savant français du XVIIIe siècle.",
+    "J'aurais fait tomber un cristal de calcite… et regardé ses morceaux.",
+    "J'ai compris que les cristaux sont des empilements de petites briques.",
+    "On me considère comme le père de la cristallographie."
+   ],
+   "propositions": [
+    "René Just Haüy",
+    "Antoine Lavoisier",
+    "Blaise Pascal",
+    "Louis Pasteur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une variété de calcite très transparente.",
+    "Posé sur un texte, je montre toutes les lettres en double.",
+    "Les Vikings se seraient servis de moi comme « pierre de soleil » pour naviguer.",
+    "Je porte le nom d'une île du Nord."
+   ],
+   "propositions": [
+    "Le spath d'Islande",
+    "Le cristal de roche",
+    "Le mica",
+    "L'opale"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une grotte du Mexique, découverte sous une mine.",
+    "Il y fait près de 50 °C, avec un air presque saturé d'eau.",
+    "Mes cristaux de gypse, longs de plus de dix mètres, sont parmi les plus grands du monde.",
+    "On me surnomme la « grotte des cristaux »."
+   ],
+   "propositions": [
+    "Naica",
+    "Postojna",
+    "Padirac",
+    "Altamira"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un phénomène découvert en 1880 par Pierre et Jacques Curie.",
+    "Quand on presse certains cristaux, ils produisent de l'électricité.",
+    "À l'inverse, l'électricité les fait vibrer.",
+    "Grâce à moi, les montres à quartz sont précises."
+   ],
+   "propositions": [
+    "La piézoélectricité",
+    "La photosynthèse",
+    "L'électrolyse",
+    "La radioactivité"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-lf-b01",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis une haute charpente de fer ou de bois.",
+    "On me voit dressé au-dessus des puits de mine.",
+    "Je porte les grandes poulies des câbles qui descendent les mineurs.",
+    "Dans le Nord, je suis devenu un symbole du passé minier."
+   ],
+   "propositions": [
+    "Le chevalement",
+    "Le terril",
+    "La grue",
+    "Le beffroi"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "mines-lf-b02",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis une colline, mais ce n'est pas la nature qui m'a faite.",
+    "Je suis un tas de roches sorties des mines de charbon.",
+    "Dans le Nord et le Pas-de-Calais, on en compte des centaines.",
+    "Les jumeaux de Loos-en-Gohelle comptent parmi les plus hauts d'Europe."
+   ],
+   "propositions": [
+    "Le terril",
+    "La dune",
+    "Le menhir",
+    "Le volcan"
+   ],
+   "bonne": 0
+  }
+ ]
+}

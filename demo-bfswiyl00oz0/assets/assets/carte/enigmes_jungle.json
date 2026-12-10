@@ -1,0 +1,1086 @@
+{
+ "_lisezmoi": "Énigmes de la Jungle du Temple Perdu (carte des mondes), thème jungle et forêts tropicales : animaux, plantes, fleuves, pays, temples et explorateurs ; rien d'effrayant (pas de « venimeux », pas de « mortel »). 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de Kiki Totem. 15 étapes dont 3 énigmes : 10 énigmes d'étape (il en faut 9 : Enigme.minimumPourEtapes(3)) et 2 de boss par niveau. Contrôle : test/domain/carte/enigmes_test.dart et test/features/carte/monde_jungle_test.dart. À faire juger : jungle-lf-01 (Salto Angel : 979 m en tout, dont environ 807 m sans interruption), jungle-lf-04 (rafflésie : la plus grande fleur « seule » ; l'arum titan a une plus grande inflorescence), jungle-cm-07 (Iguaçu : environ 275 cascades selon la saison), jungle-lf-05 (Nouvelle-Guinée : plus de 800 langues, surtout en Papouasie-Nouvelle-Guinée).",
+ "monde": "jungle",
+ "enigmes": [
+  {
+   "id": "jungle-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je vis dans les arbres et j'adore grimper.",
+    "J'ai une longue queue qui m'aide à me tenir aux branches.",
+    "Je fais des grimaces et des « hou hou ! ».",
+    "On dit que j'adore les bananes."
+   ],
+   "propositions": [
+    "Le singe",
+    "L'éléphant",
+    "Le crocodile",
+    "Le lion"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai des plumes de toutes les couleurs.",
+    "Mon bec est crochu et très solide.",
+    "Je vis dans les arbres des pays chauds.",
+    "Je sais répéter des mots que j'entends."
+   ],
+   "propositions": [
+    "Le perroquet",
+    "Le pingouin",
+    "Le hibou",
+    "La poule"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un fruit long et un peu courbé.",
+    "On m'épluche avant de me manger.",
+    "Je pousse en grosses grappes qu'on appelle des régimes.",
+    "Je suis jaune, et les singes m'adorent."
+   ],
+   "propositions": [
+    "La banane",
+    "La pomme",
+    "La fraise",
+    "La cerise"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je passe mes journées dans l'eau ou sur la berge.",
+    "Ma peau est couverte d'écailles dures.",
+    "Je flotte sans bouger : seuls mes yeux dépassent.",
+    "J'ai une très longue gueule pleine de dents, et je suis vert."
+   ],
+   "propositions": [
+    "Le crocodile",
+    "Le dauphin",
+    "La girafe",
+    "Le hérisson"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je n'ai ni pattes ni bras.",
+    "J'avance en ondulant sur le sol.",
+    "Je sors souvent ma langue fourchue.",
+    "Je suis long comme une corde et je fais « sssss »."
+   ],
+   "propositions": [
+    "Le serpent",
+    "Le chat",
+    "La vache",
+    "Le kangourou"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je vis près des mares et des rivières.",
+    "Je saute très loin avec mes longues pattes.",
+    "Quand j'étais petit, j'étais un têtard.",
+    "Je fais « croa, croa » !"
+   ],
+   "propositions": [
+    "La grenouille",
+    "Le lapin",
+    "La souris",
+    "Le canard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je fais beaucoup de bruit : ça gronde et ça éclabousse.",
+    "On me trouve dans la montagne ou dans la jungle.",
+    "Je suis de l'eau qui tombe d'une falaise.",
+    "On m'appelle aussi une chute d'eau."
+   ],
+   "propositions": [
+    "La cascade",
+    "Le puits",
+    "La flaque",
+    "Le lac"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis très grand et très lourd.",
+    "J'ai de grandes oreilles qui s'agitent.",
+    "Je bois et je me douche avec mon nez.",
+    "Mon long nez s'appelle une trompe."
+   ],
+   "propositions": [
+    "L'éléphant",
+    "Le zèbre",
+    "Le chameau",
+    "L'ours"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un grand chat sauvage.",
+    "Je vis dans les forêts d'Asie, en Inde par exemple.",
+    "Je rugis très fort.",
+    "Mon pelage est orange avec des rayures noires."
+   ],
+   "propositions": [
+    "Le tigre",
+    "Le lion",
+    "Le panda",
+    "Le loup"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je pousse tout en haut d'un palmier.",
+    "Ma coque est très dure et un peu poilue.",
+    "Dedans, il y a de l'eau et une chair toute blanche.",
+    "Mon nom commence par « noix »."
+   ],
+   "propositions": [
+    "La noix de coco",
+    "L'ananas",
+    "La pomme de terre",
+    "La châtaigne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pc-b01",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis un oiseau des forêts chaudes.",
+    "Mon bec est presque aussi grand que mon corps.",
+    "Mon bec est orange, jaune et noir, mais très léger.",
+    "Mon nid est tout en haut d'un grand arbre, et je fais « toc toc » avec mon gros bec."
+   ],
+   "propositions": [
+    "Le toucan",
+    "Le moineau",
+    "Le flamant rose",
+    "Le cygne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pc-b02",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je marche très, très lentement.",
+    "Je porte ma maison sur mon dos.",
+    "Quand j'ai peur, je rentre la tête et les pattes.",
+    "Ma maison dure s'appelle une carapace."
+   ],
+   "propositions": [
+    "La tortue",
+    "L'escargot",
+    "Le hérisson",
+    "La coccinelle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je vis suspendu aux branches, souvent la tête en bas.",
+    "Je dors une grande partie de la journée.",
+    "J'ai de très longues griffes et je vis en Amérique du Sud.",
+    "Je suis l'animal le plus lent de la forêt."
+   ],
+   "propositions": [
+    "Le paresseux",
+    "Le koala",
+    "Le singe",
+    "L'écureuil"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Mes deux yeux peuvent regarder chacun de son côté.",
+    "Ma langue est plus longue que mon corps.",
+    "J'attrape les insectes d'un coup de langue.",
+    "Je peux changer de couleur."
+   ],
+   "propositions": [
+    "Le caméléon",
+    "La salamandre",
+    "La tortue",
+    "Le crapaud"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je vis dans les forêts d'Afrique.",
+    "Je mange surtout des plantes et des fruits.",
+    "Je me tape sur la poitrine pour impressionner.",
+    "Je suis le plus grand de tous les singes."
+   ],
+   "propositions": [
+    "Le gorille",
+    "Le chimpanzé",
+    "L'orang-outan",
+    "Le babouin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un continent.",
+    "Le grand désert du Sahara est chez moi.",
+    "Lions, girafes et éléphants y vivent en liberté.",
+    "L'Égypte, le Kenya et le Sénégal sont chez moi."
+   ],
+   "propositions": [
+    "L'Afrique",
+    "L'Asie",
+    "L'Europe",
+    "L'Océanie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un grand félin qui nage très bien.",
+    "Mon pelage jaune est couvert de taches en forme de fleurs.",
+    "Je vis dans la forêt d'Amazonie.",
+    "Je suis le plus grand félin d'Amérique."
+   ],
+   "propositions": [
+    "Le jaguar",
+    "Le guépard",
+    "Le lion",
+    "Le lynx"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je pousse sur un arbre des pays chauds.",
+    "Mes fèves sont cachées dans un gros fruit appelé cabosse.",
+    "On fait sécher et griller mes fèves.",
+    "Avec moi, on fabrique le chocolat."
+   ],
+   "propositions": [
+    "Le cacao",
+    "Le café",
+    "La vanille",
+    "Le sucre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je vis avec des milliers de sœurs, autour d'une reine.",
+    "Je peux porter bien plus lourd que moi.",
+    "Dans la jungle, certaines d'entre nous transportent des morceaux de feuilles.",
+    "Ma maison s'appelle une fourmilière."
+   ],
+   "propositions": [
+    "La fourmi",
+    "L'abeille",
+    "La coccinelle",
+    "Le papillon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Avant, j'étais une chenille.",
+    "Ensuite, j'ai dormi dans une chrysalide.",
+    "J'ai de grandes ailes colorées.",
+    "Je vole de fleur en fleur."
+   ],
+   "propositions": [
+    "Le papillon",
+    "La libellule",
+    "L'abeille",
+    "La mouche"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une plante qui pousse très, très vite.",
+    "Ma tige est creuse, avec des nœuds.",
+    "On fait avec moi des meubles et des cannes.",
+    "Le panda adore me grignoter."
+   ],
+   "propositions": [
+    "Le bambou",
+    "Le chêne",
+    "Le cactus",
+    "Le sapin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un grand singe au pelage roux.",
+    "Je passe presque toute ma vie dans les arbres.",
+    "Je vis sur les îles de Bornéo et de Sumatra.",
+    "Mon nom veut dire « homme de la forêt »."
+   ],
+   "propositions": [
+    "L'orang-outan",
+    "Le gorille",
+    "Le chimpanzé",
+    "Le gibbon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pm-b01",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Les explorateurs m'emportent toujours.",
+    "J'ai une petite aiguille qui bouge.",
+    "Mon aiguille montre toujours le nord.",
+    "Avec moi, on ne se perd pas dans la jungle."
+   ],
+   "propositions": [
+    "La boussole",
+    "La montre",
+    "La loupe",
+    "Le thermomètre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pm-b02",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un fruit des pays chauds.",
+    "Je pousse au ras du sol, pas dans un arbre.",
+    "Ma peau ressemble à des écailles.",
+    "Je porte une couronne de feuilles piquantes sur la tête."
+   ],
+   "propositions": [
+    "L'ananas",
+    "La noix de coco",
+    "La mangue",
+    "Le kiwi"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une immense forêt d'Amérique du Sud.",
+    "On m'appelle parfois « le poumon de la planète ».",
+    "Un très grand fleuve porte presque le même nom que moi.",
+    "Je m'étends surtout sur le Brésil."
+   ],
+   "propositions": [
+    "L'Amazonie",
+    "Le Sahara",
+    "La Sibérie",
+    "La Patagonie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un fleuve d'Amérique du Sud.",
+    "Je prends ma source dans les montagnes du Pérou.",
+    "Je roule plus d'eau que n'importe quel autre fleuve du monde.",
+    "Je traverse le Brésil et je me jette dans l'océan Atlantique."
+   ],
+   "propositions": [
+    "L'Amazone",
+    "Le Nil",
+    "Le Mississippi",
+    "Le Danube"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Les plantes vertes me font toute la journée.",
+    "J'ai besoin de lumière, d'eau et de gaz carbonique.",
+    "Grâce à moi, les feuilles rejettent de l'oxygène.",
+    "C'est ainsi que les plantes fabriquent leur nourriture avec le soleil."
+   ],
+   "propositions": [
+    "La photosynthèse",
+    "La digestion",
+    "La respiration",
+    "L'évaporation"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis le plus grand pays d'Amérique du Sud.",
+    "Chez moi, on parle portugais.",
+    "La plus grande partie de l'Amazonie est chez moi.",
+    "Ma capitale est Brasília, et Rio de Janeiro est chez moi."
+   ],
+   "propositions": [
+    "Le Brésil",
+    "L'Argentine",
+    "Le Pérou",
+    "La Colombie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis tout en haut de la forêt tropicale.",
+    "Je reçois presque toute la lumière du soleil.",
+    "Singes, oiseaux et insectes y vivent sans jamais descendre.",
+    "Je suis le toit formé par la cime des arbres."
+   ],
+   "propositions": [
+    "La canopée",
+    "Le sous-bois",
+    "La clairière",
+    "La lisière"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une ancienne cité perchée dans la montagne.",
+    "Les Incas m'ont construite il y a plus de cinq siècles.",
+    "Le monde entier m'a découverte en 1911.",
+    "Je suis dans les Andes, au Pérou."
+   ],
+   "propositions": [
+    "Le Machu Picchu",
+    "Angkor Vat",
+    "Petra",
+    "Chichén Itzá"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une gousse longue et noire, très parfumée.",
+    "Je viens d'une fleur de la famille des orchidées.",
+    "Madagascar me produit en grande quantité.",
+    "Je parfume les crèmes, les gâteaux et les glaces."
+   ],
+   "propositions": [
+    "La vanille",
+    "La cannelle",
+    "Le poivre",
+    "Le safran"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je bats des ailes si vite qu'elles bourdonnent.",
+    "Je peux voler sur place, et même en arrière.",
+    "Je bois le nectar des fleurs avec mon long bec.",
+    "L'un d'entre nous est le plus petit oiseau du monde."
+   ],
+   "propositions": [
+    "Le colibri",
+    "Le moineau",
+    "La mésange",
+    "Le martin-pêcheur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un grand fleuve d'Afrique.",
+    "Je traverse deux fois l'équateur.",
+    "Je coule dans la deuxième plus grande forêt tropicale du monde.",
+    "Kinshasa et Brazzaville, deux capitales, se font face sur mes rives."
+   ],
+   "propositions": [
+    "Le Congo",
+    "Le Niger",
+    "Le Zambèze",
+    "Le Nil"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une très grande île de l'océan Indien.",
+    "Des baobabs géants poussent chez moi.",
+    "Les lémuriens ne vivent nulle part ailleurs.",
+    "Je suis au large de l'Afrique, et ma capitale est Antananarivo."
+   ],
+   "propositions": [
+    "Madagascar",
+    "La Réunion",
+    "Le Sri Lanka",
+    "La Sicile"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pt-b01",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis une ligne imaginaire.",
+    "Je partage la Terre en deux moitiés, le nord et le sud.",
+    "Autour de moi, il fait chaud toute l'année et poussent les forêts tropicales.",
+    "Un pays d'Amérique du Sud porte mon nom."
+   ],
+   "propositions": [
+    "L'équateur",
+    "Le méridien de Greenwich",
+    "Le tropique du Cancer",
+    "Le cercle polaire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-pt-b02",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis une forêt qui a les pieds dans l'eau salée.",
+    "On me trouve au bord des mers chaudes.",
+    "Mes arbres, les palétuviers, ont des racines comme des échasses.",
+    "Les poissons et les crabes se cachent entre mes racines."
+   ],
+   "propositions": [
+    "La mangrove",
+    "La toundra",
+    "La savane",
+    "La steppe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un très grand temple, couvert de sculptures.",
+    "La forêt m'a longtemps caché, avec ses racines et ses lianes.",
+    "On me voit sur le drapeau de mon pays.",
+    "Je me trouve au Cambodge."
+   ],
+   "propositions": [
+    "Angkor Vat",
+    "Le Taj Mahal",
+    "Le Machu Picchu",
+    "La Grande Muraille"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une ancienne cité cachée au milieu de la jungle.",
+    "Mes pyramides dépassent la cime des arbres.",
+    "Les Mayas m'ont construite il y a plus de mille ans.",
+    "Je me trouve au Guatemala."
+   ],
+   "propositions": [
+    "Tikal",
+    "Petra",
+    "Teotihuacan",
+    "Cuzco"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Nous vivions en Amérique centrale, au milieu des forêts.",
+    "Nous avons bâti des pyramides à degrés.",
+    "Nous écrivions avec des dessins, et notre calendrier était très précis.",
+    "Nous buvions déjà du cacao, il y a des siècles."
+   ],
+   "propositions": [
+    "Les Mayas",
+    "Les Vikings",
+    "Les Romains",
+    "Les Égyptiens"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je vis en Afrique, en groupe.",
+    "Je fabrique des outils : un bâton pour pêcher les termites.",
+    "Avec mon cousin le bonobo, je suis le plus proche parent de l'humain.",
+    "Jane Goodall m'a observé pendant des années."
+   ],
+   "propositions": [
+    "Le chimpanzé",
+    "Le gorille",
+    "Le macaque",
+    "Le gibbon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un pays fait de milliers d'îles.",
+    "Je partage l'île de Bornéo avec deux voisins.",
+    "Java, Sumatra et Bali sont chez moi.",
+    "Ma capitale est Jakarta."
+   ],
+   "propositions": [
+    "L'Indonésie",
+    "Les Philippines",
+    "Le Japon",
+    "La Thaïlande"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis d'abord une sève blanche qui coule d'un arbre.",
+    "Cet arbre, l'hévéa, vient d'Amazonie.",
+    "On me récolte en entaillant son écorce.",
+    "On fait avec moi des pneus, des bottes et des gommes."
+   ],
+   "propositions": [
+    "Le caoutchouc",
+    "Le plastique",
+    "Le verre",
+    "Le coton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Nous sommes près de trois cents cascades côte à côte.",
+    "Notre nom veut dire « grande eau » dans la langue des Guaranis.",
+    "Un grand parc de forêt tropicale nous entoure.",
+    "Nous sommes à la frontière entre le Brésil et l'Argentine."
+   ],
+   "propositions": [
+    "Les chutes d'Iguaçu",
+    "Les chutes du Niagara",
+    "Les chutes Victoria",
+    "Le Salto Angel"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je vis caché dans la forêt du Congo.",
+    "Mes pattes ont des rayures, comme celles d'un zèbre.",
+    "Je suis pourtant un cousin de la girafe.",
+    "J'ai une longue langue bleue qui me lave même les oreilles."
+   ],
+   "propositions": [
+    "L'okapi",
+    "Le zèbre",
+    "L'antilope",
+    "Le tapir"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un territoire français d'Amérique du Sud.",
+    "La forêt amazonienne me recouvre presque entièrement.",
+    "Des fusées décollent de chez moi, à Kourou.",
+    "Ma ville principale est Cayenne."
+   ],
+   "propositions": [
+    "La Guyane",
+    "La Martinique",
+    "La Guadeloupe",
+    "La Nouvelle-Calédonie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je vis dans les forêts d'Amérique du Sud et d'Asie.",
+    "Je nage très bien et j'aime me baigner.",
+    "Mes petits naissent couverts de rayures et de taches.",
+    "Mon nez est une petite trompe qui bouge."
+   ],
+   "propositions": [
+    "Le tapir",
+    "Le fourmilier",
+    "Le sanglier",
+    "L'hippopotame"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-cm-b01",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis une famille de fleurs immense, avec des milliers d'espèces.",
+    "Dans la jungle, beaucoup d'entre nous poussent sur les arbres sans les abîmer.",
+    "La vanille est l'une d'entre nous.",
+    "On m'offre en pot, avec mes fleurs aux formes étonnantes."
+   ],
+   "propositions": [
+    "L'orchidée",
+    "La rose",
+    "La tulipe",
+    "Le tournesol"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-cm-b02",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un grand fleuve d'Asie.",
+    "Je prends ma source sur les hauts plateaux du Tibet.",
+    "Je traverse six pays, dont le Laos et le Cambodge.",
+    "Mon grand delta est au Vietnam."
+   ],
+   "propositions": [
+    "Le Mékong",
+    "Le Gange",
+    "Le Yangtsé",
+    "L'Indus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis la plus haute chute d'eau du monde.",
+    "Je tombe de presque 1 000 mètres.",
+    "Je me trouve au Venezuela, au milieu de la forêt.",
+    "Je porte le nom d'un aviateur qui m'a fait connaître : Jimmie Angel."
+   ],
+   "propositions": [
+    "Le Salto Angel",
+    "Les chutes du Niagara",
+    "Les chutes Victoria",
+    "Les chutes d'Iguaçu"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis la troisième plus grande île du monde.",
+    "Je suis couverte d'une forêt très ancienne.",
+    "Je suis dans l'Asie du Sud-Est, entre plusieurs mers.",
+    "L'Indonésie, la Malaisie et Brunei se partagent mes forêts, où vivent les orangs-outans."
+   ],
+   "propositions": [
+    "Bornéo",
+    "Madagascar",
+    "Sumatra",
+    "Le Groenland"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'étais un savant et un explorateur allemand.",
+    "De 1799 à 1804, j'ai exploré l'Amérique du Sud et ses forêts.",
+    "J'ai remonté l'Orénoque et grimpé sur des volcans.",
+    "Un courant froid du Pacifique porte mon nom."
+   ],
+   "propositions": [
+    "Alexander von Humboldt",
+    "Christophe Colomb",
+    "Marco Polo",
+    "James Cook"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je n'ai ni feuilles, ni tige, ni racines.",
+    "Je vis accrochée à une liane, à Sumatra et à Bornéo.",
+    "Je sens très mauvais, pour attirer les mouches.",
+    "Je suis la plus grande fleur du monde."
+   ],
+   "propositions": [
+    "La rafflésie",
+    "Le nénuphar géant",
+    "Le tournesol",
+    "Le lotus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis la deuxième plus grande île du monde.",
+    "Deux pays se partagent mon territoire.",
+    "Les oiseaux de paradis dansent dans mes forêts.",
+    "On parle chez moi des centaines de langues différentes."
+   ],
+   "propositions": [
+    "La Nouvelle-Guinée",
+    "Bornéo",
+    "Madagascar",
+    "Le Groenland"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un oiseau aux plumes vert brillant.",
+    "Les Mayas et les Aztèques me trouvaient sacré.",
+    "Ma queue est bien plus longue que mon corps.",
+    "La monnaie du Guatemala porte mon nom."
+   ],
+   "propositions": [
+    "Le quetzal",
+    "Le toucan",
+    "Le colibri",
+    "L'ara"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un pays d'Afrique centrale.",
+    "La forêt couvre presque neuf dixièmes de mon territoire.",
+    "L'équateur me traverse.",
+    "Ma capitale est Libreville."
+   ],
+   "propositions": [
+    "Le Gabon",
+    "Le Sénégal",
+    "Le Maroc",
+    "Le Kenya"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis couvert d'écailles, mais je suis un mammifère.",
+    "Quand j'ai peur, je me roule en boule.",
+    "Je mange des fourmis et des termites avec ma longue langue.",
+    "Je vis en Afrique et en Asie."
+   ],
+   "propositions": [
+    "Le pangolin",
+    "Le tatou",
+    "Le hérisson",
+    "Le fourmilier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis le plus grand temple bouddhiste du monde.",
+    "On m'a construit il y a plus de mille ans.",
+    "Cendres de volcan et jungle m'ont caché pendant des siècles.",
+    "Je me trouve sur l'île de Java, en Indonésie."
+   ],
+   "propositions": [
+    "Borobudur",
+    "Angkor Vat",
+    "Le Taj Mahal",
+    "La Cité interdite"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un arbre né en Amazonie.",
+    "Au XIXe siècle, mes graines ont voyagé jusqu'en Asie.",
+    "Aujourd'hui, on me plante surtout en Asie du Sud-Est.",
+    "Ma sève blanche donne le caoutchouc naturel."
+   ],
+   "propositions": [
+    "L'hévéa",
+    "Le baobab",
+    "L'acajou",
+    "Le teck"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-lf-b01",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis une grande ville au milieu de la forêt amazonienne.",
+    "Près de moi, une rivière noire et une rivière couleur sable coulent côte à côte sans se mélanger.",
+    "Mon opéra a été construit au temps du caoutchouc.",
+    "Je suis au Brésil, capitale de l'État d'Amazonas."
+   ],
+   "propositions": [
+    "Manaus",
+    "Rio de Janeiro",
+    "Lima",
+    "Bogota"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "jungle-lf-b02",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je tiens dans la main d'un adulte.",
+    "Je fais des petits trous dans l'écorce pour boire la sève des arbres.",
+    "Je vis dans l'ouest de l'Amazonie.",
+    "Je suis le plus petit singe du monde, un cousin de Kiki."
+   ],
+   "propositions": [
+    "Le ouistiti pygmée",
+    "Le tarsier",
+    "Le capucin",
+    "Le macaque"
+   ],
+   "bonne": 0
+  }
+ ]
+}

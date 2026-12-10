@@ -1,0 +1,1086 @@
+{
+ "_lisezmoi": "Énigmes du Marais des Brumes (carte des mondes), thème marais et zones humides : bêtes de l'eau et des roseaux (ni serpent, ni sangsue, ni moustique, ni crocodile), plantes de marais, brouillard et feux follets, zones humides du monde, contes, fables et tableaux de l'eau. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de Brumeau le Grand Monstre. 14 étapes dont 3 énigmes : 10 énigmes d'étape et 2 de boss par niveau. Contrôle : test/features/carte/monde_marais_test.dart. Faits vérifiés le 22/11 (sources dans le compte rendu) ; à faire juger : marais-lf-10 (Arabes des marais et jardin d'Éden, une tradition, pas un fait établi).",
+ "monde": "marais",
+ "enigmes": [
+  {
+   "id": "marais-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je nage dans la mare, avec une grosse tête ronde et une longue queue.",
+    "Je n'ai pas encore de pattes, mais elles vont bientôt pousser.",
+    "Un jour, ma queue va disparaître.",
+    "Quand je serai grand, je ferai « coa, coa » sur un nénuphar !"
+   ],
+   "propositions": [
+    "Le têtard",
+    "Le poisson rouge",
+    "La crevette",
+    "L'escargot"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je permets de traverser la rivière sans se mouiller les pieds.",
+    "Je peux être en bois, en pierre ou en corde.",
+    "Les bateaux passent parfois sous moi.",
+    "Dans une chanson, on danse sur moi, à Avignon !"
+   ],
+   "propositions": [
+    "Le pont",
+    "Le tunnel",
+    "L'escalier",
+    "Le bateau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un tout petit coin d'eau, bien plus petit qu'un lac.",
+    "Mon eau ne coule pas, comme celle d'une rivière : elle reste tranquille.",
+    "Les grenouilles, les tritons et les libellules aiment vivre chez moi.",
+    "Dans le jardin, on peut en creuser une, et les canards y barbotent."
+   ],
+   "propositions": [
+    "La mare",
+    "La mer",
+    "La piscine",
+    "La cascade"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je nage sur l'étang en pédalant avec mes pattes palmées.",
+    "J'ai un bec plat et des plumes qui ne se mouillent pas.",
+    "Je plonge la tête sous l'eau pour chercher à manger.",
+    "Je fais « coin-coin » !"
+   ],
+   "propositions": [
+    "Le canard",
+    "La poule",
+    "Le pigeon",
+    "Le cygne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis une plante très haute et très fine.",
+    "Je pousse les pieds dans l'eau, au bord des étangs.",
+    "Quand le vent souffle, je plie mais je ne casse pas.",
+    "Dans une fable, le chêne se moque de moi… mais c'est lui qui tombe !"
+   ],
+   "propositions": [
+    "Le roseau",
+    "Le tournesol",
+    "Le cactus",
+    "Le sapin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai de grandes dents orange qui ne s'arrêtent jamais de pousser.",
+    "Je coupe des arbres en les rongeant.",
+    "Avec les branches, je construis un barrage sur la rivière.",
+    "J'ai une queue toute plate, comme une raquette."
+   ],
+   "propositions": [
+    "Le castor",
+    "Le lapin",
+    "L'écureuil",
+    "Le hérisson"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai de très longues pattes fines et un long cou.",
+    "Je reste dans l'eau sans bouger, très longtemps.",
+    "D'un coup de bec rapide, j'attrape un poisson.",
+    "Je suis un grand oiseau gris des marais."
+   ],
+   "propositions": [
+    "Le héron",
+    "La poule",
+    "Le hibou",
+    "Le moineau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis comme un nuage posé tout près du sol.",
+    "Quand je suis là, on ne voit plus très loin.",
+    "Les voitures allument leurs phares pour me traverser.",
+    "Je suis fait de minuscules gouttes d'eau qui flottent dans l'air."
+   ],
+   "propositions": [
+    "Le brouillard",
+    "La neige",
+    "La fumée",
+    "Le vent"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je nage très bien, sur le dos ou sur le ventre.",
+    "Ma fourrure est si épaisse que l'eau ne touche jamais ma peau.",
+    "Je mange surtout des poissons.",
+    "Je vis au bord des rivières et je fais des glissades dans la boue."
+   ],
+   "propositions": [
+    "La loutre",
+    "Le chat",
+    "Le lapin",
+    "La taupe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un jeu qu'on fait au bord de l'eau.",
+    "Il faut un caillou bien plat.",
+    "On le lance presque à l'horizontale, d'un geste vif.",
+    "Le caillou rebondit plusieurs fois sur l'eau avant de couler !"
+   ],
+   "propositions": [
+    "Le ricochet",
+    "La marelle",
+    "Le cerf-volant",
+    "Le château de sable"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pc-11",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis un grand oiseau blanc aux ailes noires.",
+    "J'ai un long bec rouge et de longues pattes rouges.",
+    "Je construis un énorme nid tout en haut des cheminées ou des clochers.",
+    "On raconte que c'est moi qui apporte les bébés !"
+   ],
+   "propositions": [
+    "La cigogne",
+    "Le cygne",
+    "La mouette",
+    "Le flamant rose"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pc-12",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis un grand oiseau des étangs, tout rose.",
+    "Je dors souvent debout, sur une seule patte.",
+    "Je mange la tête à l'envers, le bec dans l'eau.",
+    "Ma couleur rose vient des petites crevettes et des algues que je mange."
+   ],
+   "propositions": [
+    "Le flamant rose",
+    "Le perroquet",
+    "Le paon",
+    "La cigogne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'ai quatre ailes transparentes et un long corps fin.",
+    "Je vole en faisant du sur-place, et je vais très vite.",
+    "Je me pose sur les roseaux, près de l'eau.",
+    "Je suis bleue, verte ou rouge, et mes petits vivent sous l'eau avant de me ressembler."
+   ],
+   "propositions": [
+    "La libellule",
+    "Le papillon",
+    "La mouche",
+    "Le bourdon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un petit oiseau aux couleurs vives : bleu brillant et orange.",
+    "Je guette sur une branche, au-dessus de la rivière.",
+    "Je plonge d'un coup dans l'eau, comme une flèche.",
+    "J'en ressors avec un petit poisson dans mon long bec."
+   ],
+   "propositions": [
+    "Le martin-pêcheur",
+    "Le moineau",
+    "Le rouge-gorge",
+    "La mésange"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un grand oiseau blanc au très long cou.",
+    "Je glisse sur les lacs avec élégance.",
+    "Petit, je suis tout gris : un conte raconte qu'on m'a pris pour un vilain petit canard.",
+    "Mon cou forme parfois un joli S."
+   ],
+   "propositions": [
+    "Le cygne",
+    "L'oie",
+    "La cigogne",
+    "Le goéland"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une plante des marais aux longues feuilles plates.",
+    "Au bout de ma tige, il y a un épi marron, tout doux.",
+    "On me compare à une saucisse ou à un cigare.",
+    "En automne, mon épi s'ouvre et laisse s'envoler des milliers de graines duveteuses."
+   ],
+   "propositions": [
+    "La massette",
+    "Le roseau",
+    "Le jonc",
+    "Le blé"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une toute petite plante qui flotte.",
+    "Mes feuilles rondes sont à peine plus grandes qu'une miette.",
+    "Je me multiplie si vite que je couvre parfois toute la mare d'un tapis vert.",
+    "Les canards adorent me manger, et mon nom ressemble à celui d'un légume sec."
+   ],
+   "propositions": [
+    "La lentille d'eau",
+    "Le trèfle",
+    "La mousse",
+    "Le nénuphar"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une toute petite grenouille, vert vif.",
+    "Au bout de mes doigts, j'ai de petites ventouses.",
+    "Grâce à elles, je grimpe dans les arbustes et les roseaux.",
+    "Mon chant est très fort pour ma taille : on m'entend de loin, la nuit."
+   ],
+   "propositions": [
+    "La rainette",
+    "Le crapaud",
+    "Le lézard",
+    "La salamandre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un endroit où la terre et l'eau se mélangent.",
+    "L'eau y est peu profonde, et souvent immobile.",
+    "Roseaux, nénuphars, grenouilles et hérons y vivent.",
+    "On dit de moi que je suis une zone humide."
+   ],
+   "propositions": [
+    "Le marais",
+    "Le désert",
+    "La montagne",
+    "La plage"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Chez moi, le mâle a la tête vert brillant, comme du métal.",
+    "Il porte un petit collier blanc autour du cou.",
+    "La femelle est toute brune, pour se cacher sur son nid.",
+    "Je suis le canard sauvage le plus connu d'Europe."
+   ],
+   "propositions": [
+    "Le canard colvert",
+    "Le cygne",
+    "La poule d'eau",
+    "L'oie cendrée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je ressemble à un petit lézard, mais j'ai la peau humide.",
+    "Je passe le printemps dans l'eau de la mare.",
+    "À cette saison, le mâle porte une crête sur le dos.",
+    "Je suis un amphibien, cousin de la salamandre."
+   ],
+   "propositions": [
+    "Le triton",
+    "Le lézard",
+    "Le gecko",
+    "L'orvet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je flotte sur l'eau, sans moteur et sans voile.",
+    "Pour avancer, on rame, ou on pousse avec une longue perche.",
+    "Dans le Marais poitevin, on m'utilise pour circuler sur les canaux.",
+    "Je suis un petit bateau tout simple, souvent en bois."
+   ],
+   "propositions": [
+    "La barque",
+    "Le paquebot",
+    "Le voilier",
+    "Le sous-marin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pm-11",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un gros rongeur qui vit au bord de l'eau.",
+    "Je viens d'Amérique du Sud, mais je vis maintenant en France.",
+    "J'ai de grandes dents orange et de longues moustaches.",
+    "On me confond avec le castor, mais ma queue est ronde, pas plate."
+   ],
+   "propositions": [
+    "Le ragondin",
+    "Le castor",
+    "La loutre",
+    "Le hamster"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pm-12",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis une petite lumière qui danse la nuit au-dessus des marais.",
+    "Dans les légendes, je suis un esprit farceur qui joue à cache-cache.",
+    "Quand on s'approche de moi, je recule.",
+    "Les savants pensent que je viens de gaz du marais qui s'enflamment tout seuls."
+   ],
+   "propositions": [
+    "Le feu follet",
+    "La luciole",
+    "L'étoile filante",
+    "Le phare"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Mes grandes feuilles rondes flottent à plat sur l'eau de la mare.",
+    "Mes racines s'accrochent au fond de la mare.",
+    "Ma fleur s'ouvre le matin et se referme en fin de journée.",
+    "Un peintre célèbre m'a peint des centaines de fois dans son jardin de Giverny."
+   ],
+   "propositions": [
+    "Le nénuphar",
+    "Le lotus",
+    "La lentille d'eau",
+    "Le roseau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "On m'appelle la « Venise verte ».",
+    "Je suis une grande zone humide de l'ouest de la France.",
+    "Mes canaux sont bordés d'arbres taillés en têtards et parcourus de barques.",
+    "Je m'étends de Niort jusqu'à l'océan, au nord de La Rochelle."
+   ],
+   "propositions": [
+    "Le Marais poitevin",
+    "La Camargue",
+    "La Sologne",
+    "La baie de Somme"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un arbre qui aime avoir les pieds dans l'eau.",
+    "Mes branches souples servent à tresser des paniers.",
+    "Mon écorce a aidé à mettre au point l'aspirine.",
+    "Une de mes espèces laisse tomber ses branches jusqu'à l'eau, comme si elle pleurait."
+   ],
+   "propositions": [
+    "Le saule",
+    "Le chêne",
+    "Le pin",
+    "Le bouleau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une immense zone humide du sud des États-Unis.",
+    "On m'appelle parfois la « rivière d'herbe ».",
+    "Je suis au bout de la Floride, et je suis un parc national.",
+    "On me parcourt en hydroglisseur, poussé par une grande hélice."
+   ],
+   "propositions": [
+    "Les Everglades",
+    "Le Pantanal",
+    "Le delta du Nil",
+    "Les Grands Lacs"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une petite plante verte au goût piquant.",
+    "Je pousse dans une eau claire qui coule doucement.",
+    "On me cultive dans des bassins appelés cressonnières.",
+    "On me mange en salade, ou en soupe avec des pommes de terre."
+   ],
+   "propositions": [
+    "Le cresson",
+    "Le persil",
+    "La mâche",
+    "L'épinard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une céréale qui pousse les pieds dans l'eau.",
+    "Mes champs inondés, en escalier, couvrent les collines d'Asie.",
+    "En France, on me cultive en Camargue.",
+    "Je suis le petit grain blanc qu'on mange avec un curry ou dans les sushis."
+   ],
+   "propositions": [
+    "Le riz",
+    "Le blé",
+    "Le maïs",
+    "L'orge"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis l'une des plus grandes zones humides du monde.",
+    "Je me trouve surtout au Brésil, mais aussi en Bolivie et au Paraguay.",
+    "À la saison des pluies, je suis presque entièrement sous l'eau.",
+    "Des jaguars, des capybaras et des aras vivent chez moi."
+   ],
+   "propositions": [
+    "Le Pantanal",
+    "L'Amazonie",
+    "Les Everglades",
+    "La Camargue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis le plus gros rongeur du monde.",
+    "Je vis en Amérique du Sud, au bord des rivières et des marais.",
+    "Mes pattes sont un peu palmées, et je nage très bien.",
+    "Je suis si calme que des oiseaux viennent s'asseoir sur mon dos."
+   ],
+   "propositions": [
+    "Le capybara",
+    "Le castor",
+    "Le ragondin",
+    "Le cochon d'Inde"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je me forme très lentement dans les marais, avec les plantes mortes.",
+    "Comme l'eau me protège de l'air, je ne pourris presque pas.",
+    "Il me faut environ mille ans pour grandir d'un mètre.",
+    "Séchée, je peux servir de combustible, comme en Irlande."
+   ],
+   "propositions": [
+    "La tourbe",
+    "Le charbon",
+    "L'argile",
+    "Le sable"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je ressemble au nénuphar, mais ma fleur se dresse bien au-dessus de l'eau.",
+    "Mes feuilles sont si lisses que l'eau roule dessus en emportant la poussière.",
+    "En Asie, je suis une fleur sacrée.",
+    "Je suis la fleur nationale de l'Inde."
+   ],
+   "propositions": [
+    "Le lotus",
+    "Le nénuphar",
+    "La rose",
+    "Le jasmin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pt-11",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je me forme quand un fleuve se divise en plusieurs bras avant d'arriver à la mer.",
+    "Ma forme ressemble souvent à un triangle.",
+    "Mon nom vient d'une lettre grecque.",
+    "Le Nil, le Rhône et le Danube en forment chacun un."
+   ],
+   "propositions": [
+    "Le delta",
+    "L'estuaire",
+    "La source",
+    "Le méandre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-pt-12",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis un oiseau brun rayé, caché dans les roseaux.",
+    "Quand j'ai peur, je pointe mon bec vers le ciel et je me balance comme les roseaux.",
+    "Mon chant grave ressemble à quelqu'un qui souffle dans une bouteille.",
+    "On m'entend à des kilomètres, mais on me voit très rarement."
+   ],
+   "propositions": [
+    "Le butor étoilé",
+    "Le héron cendré",
+    "Le hibou grand-duc",
+    "La bécasse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis né à Paris en 1840 et je suis mort en 1926.",
+    "Je suis un chef du mouvement qu'on appelle l'impressionnisme.",
+    "Mon tableau « Impression, soleil levant » a donné son nom à ce mouvement.",
+    "J'ai peint des dizaines de nymphéas dans le bassin de mon jardin, à Giverny."
+   ],
+   "propositions": [
+    "Claude Monet",
+    "Auguste Renoir",
+    "Edgar Degas",
+    "Paul Cézanne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une mousse des tourbières.",
+    "Je peux retenir environ vingt fois mon poids en eau, comme une éponge.",
+    "En mourant, je forme peu à peu la tourbe.",
+    "On m'utilise en jardinerie pour garder les plantes humides."
+   ],
+   "propositions": [
+    "La sphaigne",
+    "Le lichen",
+    "La fougère",
+    "La prêle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis l'un des plus grands deltas d'Europe.",
+    "Je me trouve surtout en Roumanie, au bord de la mer Noire.",
+    "Je suis inscrit au patrimoine mondial de l'Unesco depuis 1991.",
+    "Des milliers de pélicans y nichent, au milieu d'immenses roselières."
+   ],
+   "propositions": [
+    "Le delta du Danube",
+    "Le delta du Rhône",
+    "Le delta du Pô",
+    "Le delta de l'Èbre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une série de plusieurs centaines de tableaux.",
+    "Mon peintre m'a peinte pendant les trente dernières années de sa vie.",
+    "Huit de mes immenses compositions sont exposées au musée de l'Orangerie, à Paris.",
+    "J'ai été peinte dans le jardin d'eau de Giverny."
+   ],
+   "propositions": [
+    "Les Nymphéas",
+    "Les Tournesols",
+    "La Joconde",
+    "Le Déjeuner sur l'herbe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une région couverte de milliers d'étangs.",
+    "Je suis dans le département de l'Indre, au cœur de la France.",
+    "Mes étangs ne sont pas naturels : on les a creusés, dès le Moyen Âge, pour élever des poissons.",
+    "Je suis un parc naturel régional, refuge de la cistude, une petite tortue."
+   ],
+   "propositions": [
+    "La Brenne",
+    "La Dombes",
+    "La Sologne",
+    "Le Morvan"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un gaz sans couleur et sans odeur.",
+    "Je me forme quand des plantes pourrissent au fond de l'eau, à l'abri de l'air.",
+    "On m'appelait autrefois le « gaz des marais ».",
+    "Je suis le principal composant du gaz naturel qui chauffe les maisons."
+   ],
+   "propositions": [
+    "Le méthane",
+    "L'oxygène",
+    "Le dioxyde de carbone",
+    "L'hélium"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un bras d'eau lent et marécageux.",
+    "Mon nom vient d'une langue amérindienne, le choctaw.",
+    "Je suis typique de la Louisiane, où l'on parle encore français.",
+    "Des cyprès chauves, aux racines qui sortent de l'eau, me bordent."
+   ],
+   "propositions": [
+    "Le bayou",
+    "Le fjord",
+    "Le canyon",
+    "Le lagon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je pousse dans les marais salants, au bord de la mer.",
+    "Ma tige verte et charnue ressemble à de petits doigts.",
+    "On m'appelle aussi « haricot de mer ».",
+    "On me mange en salade, ou conservée dans le vinaigre."
+   ],
+   "propositions": [
+    "La salicorne",
+    "Le haricot vert",
+    "Le cresson",
+    "L'oseille"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je travaille dans les marais salants.",
+    "Avec un grand râteau, je récolte ce que le soleil et le vent ont laissé.",
+    "À Guérande, je ramasse aussi la fleur de sel.",
+    "Mon métier vient d'un mot latin qui veut dire « marais »."
+   ],
+   "propositions": [
+    "Le paludier",
+    "Le pêcheur",
+    "Le meunier",
+    "Le berger"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un conte écrit au Danemark en 1843.",
+    "Mon héros est moqué par toute la basse-cour, parce qu'il est gris et maladroit.",
+    "Il passe un hiver bien rude, tout seul, dans un marais.",
+    "Au printemps, il découvre qu'il est devenu un magnifique cygne."
+   ],
+   "propositions": [
+    "Le Vilain Petit Canard",
+    "La Petite Sirène",
+    "La Reine des neiges",
+    "Poucette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-cm-11",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un ogre vert qui vit tout seul dans un marais.",
+    "Je n'aime pas qu'on vienne déranger ma tranquillité.",
+    "Un âne bavard devient mon meilleur ami.",
+    "Je suis le héros d'un film d'animation sorti en 2001."
+   ],
+   "propositions": [
+    "Shrek",
+    "Hulk",
+    "Le Grinch",
+    "Gru"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-cm-12",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis une grenouille verte, célèbre à la télévision.",
+    "Je suis une marionnette, et je chante parfois en jouant du banjo.",
+    "Une cochonne nommée Miss Piggy est amoureuse de moi.",
+    "Je présente le Muppet Show."
+   ],
+   "propositions": [
+    "Kermit",
+    "Elmo",
+    "Bugs Bunny",
+    "Woody"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une grande zone humide du sud de la France, dans le delta d'un fleuve.",
+    "On y élève des chevaux blancs et des taureaux noirs.",
+    "Des milliers de flamants roses y vivent, et certains y passent l'hiver.",
+    "Je suis entre Arles et la mer Méditerranée, à l'embouchure du Rhône."
+   ],
+   "propositions": [
+    "La Camargue",
+    "La Sologne",
+    "La Dombes",
+    "Les Landes"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un traité international signé en 1971.",
+    "Je porte le nom d'une ville d'Iran, au bord de la mer Caspienne.",
+    "Je protège les zones humides du monde entier.",
+    "Le 2 février, jour de ma signature, est devenu la Journée mondiale des zones humides."
+   ],
+   "propositions": [
+    "La convention de Ramsar",
+    "Le protocole de Kyoto",
+    "La convention de Genève",
+    "L'accord de Paris"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Nous vivons sur un grand lac, à plus de 3 800 mètres d'altitude.",
+    "Nos îles flottent : nous les fabriquons avec des roseaux appelés totora.",
+    "Nos bateaux aussi sont faits de roseaux tressés.",
+    "Notre lac, le Titicaca, est partagé entre le Pérou et la Bolivie."
+   ],
+   "propositions": [
+    "Les Uros",
+    "Les Incas",
+    "Les Mayas",
+    "Les Inuits"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis l'un des plus grands marais du monde, en Afrique.",
+    "Le Nil Blanc s'y étale et y perd près de la moitié de son eau.",
+    "Mon nom veut dire « barrière » en arabe : mes plantes bloquaient les bateaux.",
+    "Je me trouve au Soudan du Sud."
+   ],
+   "propositions": [
+    "Le Sudd",
+    "Le delta de l'Okavango",
+    "Le lac Tchad",
+    "Le lac Victoria"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un delta qui ne se jette pas dans la mer.",
+    "Mon fleuve se perd dans le désert du Kalahari.",
+    "Je suis au Botswana, inscrit au patrimoine mondial depuis 2014.",
+    "Ma crue arrive pendant la saison sèche, des mois après les pluies tombées en Angola."
+   ],
+   "propositions": [
+    "Le delta de l'Okavango",
+    "Le delta du Nil",
+    "Le delta du Mékong",
+    "Le delta du Niger"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une fable de La Fontaine.",
+    "Mes héroïnes, lassées de vivre sans chef, en réclament un à Jupiter.",
+    "Il leur envoie d'abord une simple poutre, qui tombe dans leur marais avec un grand plouf.",
+    "Mécontentes de ce roi trop tranquille, elles en demandent un autre, bien moins commode."
+   ],
+   "propositions": [
+    "Les Grenouilles qui demandent un roi",
+    "La Grenouille et le Bœuf",
+    "Le Lièvre et la Tortue",
+    "La Cigale et la Fourmi"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une comédie grecque jouée en 405 avant notre ère.",
+    "Dans mon histoire, le dieu Dionysos descend aux Enfers pour en ramener un poète.",
+    "Pendant qu'il traverse un lac en barque, un chœur lui chante « Brekekekex koax koax ».",
+    "Mon auteur, Aristophane, m'a donné le nom de ce chœur qui coasse."
+   ],
+   "propositions": [
+    "Les Grenouilles",
+    "Les Oiseaux",
+    "Les Guêpes",
+    "Les Nuées"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une région de plus de mille étangs, dans le département de l'Ain.",
+    "Tous les quelques années, on vide un étang pour y cultiver des céréales : c'est l'assec.",
+    "On y élève des carpes, pêchées en automne quand on vide les étangs.",
+    "Je suis entre Lyon et Bourg-en-Bresse."
+   ],
+   "propositions": [
+    "La Dombes",
+    "La Brenne",
+    "La Sologne",
+    "La Bresse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un ballet créé à Moscou en 1877.",
+    "Ma musique a été composée par Tchaïkovski.",
+    "Mon héroïne, Odette, est changée en oiseau blanc par un sorcier.",
+    "Le jour, elle nage sur un lac ; elle ne redevient une jeune fille que la nuit."
+   ],
+   "propositions": [
+    "Le Lac des cygnes",
+    "Casse-Noisette",
+    "La Belle au bois dormant",
+    "Giselle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Nous vivons dans les marais du sud de l'Irak, entre le Tigre et l'Euphrate.",
+    "Nos grandes maisons, les mudhifs, sont faites de roseaux géants tressés en arches.",
+    "Nous nous déplaçons dans des pirogues longues et fines.",
+    "Certains pensent que nos marais ont inspiré l'histoire du jardin d'Éden."
+   ],
+   "propositions": [
+    "Les Arabes des marais",
+    "Les Touaregs",
+    "Les Bédouins",
+    "Les Kurdes"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-lf-11",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis une petite tortue d'eau douce.",
+    "Ma carapace est sombre, piquetée de petits points jaunes.",
+    "Je vis dans les étangs et les marais, en France notamment dans la Brenne.",
+    "Je peux vivre plusieurs dizaines d'années, souvent plus de quarante ans."
+   ],
+   "propositions": [
+    "La cistude d'Europe",
+    "La tortue d'Hermann",
+    "La tortue luth",
+    "La tortue de Floride"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "marais-lf-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un arbre qu'on taille d'une façon bien particulière.",
+    "On coupe toutes mes branches au même endroit, tous les quelques années.",
+    "Mon tronc devient alors gros et noueux, avec une grosse tête.",
+    "Dans le Marais poitevin, on me croise le long des canaux ; je porte le même nom que le petit de la grenouille."
+   ],
+   "propositions": [
+    "L'arbre têtard",
+    "Le bonsaï",
+    "L'espalier",
+    "Le baliveau"
+   ],
+   "bonne": 0
+  }
+ ]
+}

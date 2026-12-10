@@ -1,0 +1,1086 @@
+{
+ "_lisezmoi": "Énigmes de la Vallée des Dinos Dormeurs (carte des mondes), thème dinosaures (herbivores et carnivores, sans peur), fossiles et paléontologie, œufs et nids, plantes d'autrefois, ères géologiques, grandes découvertes et musées. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de Coquillette Rex. 15 étapes dont 3 énigmes : 10 énigmes d'étape et 2 de boss par niveau. Contrôle : test/features/carte/monde_dinos_test.dart. Faits vérifiés le 26/11 ; à faire juger : dinos-lf-05 (le lien avec Indiana Jones est une tradition, d'où « on dit »), dinos-pm-12 (Loch Ness : « certains disent »).",
+ "monde": "dinos",
+ "enigmes": [
+  {
+   "id": "dinos-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un dinosaure qui mange des plantes.",
+    "J'ai une grande collerette autour du cou, comme un bouclier.",
+    "Mon nom veut dire « tête à trois cornes ».",
+    "J'ai deux grandes cornes au-dessus des yeux et une petite sur le nez."
+   ],
+   "propositions": [
+    "Le tricératops",
+    "Le stégosaure",
+    "Le diplodocus",
+    "Le tyrannosaure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un dinosaure très, très long, qui mange des feuilles.",
+    "Mon cou est immense, et ma queue fine comme un fouet.",
+    "Je marche à quatre pattes, lentement, comme une maison qui avance.",
+    "Mon nom commence comme « diplôme » et finit en « docus »."
+   ],
+   "propositions": [
+    "Le diplodocus",
+    "Le tricératops",
+    "Le ptérodactyle",
+    "Le crocodile"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis blanc, crème ou tacheté, et tout rond d'un côté.",
+    "Une maman poule, une maman tortue ou une maman dino me pond.",
+    "Un jour, un bébé fait « crac » et sort de ma coquille.",
+    "Au petit-déjeuner, on me mange à la coque ou au plat."
+   ],
+   "propositions": [
+    "L'œuf",
+    "La boule",
+    "La pierre",
+    "Le caillou"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis une petite maison ronde, faite de brindilles et d'herbe.",
+    "Les oiseaux me construisent avec leur bec, brin par brin.",
+    "On y garde les œufs bien au chaud jusqu'à ce qu'ils éclosent.",
+    "Quand les petits oiseaux y piaillent, la maman leur apporte à manger."
+   ],
+   "propositions": [
+    "Le nid",
+    "Le terrier",
+    "La niche",
+    "La ruche"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je reste dans la boue ou le sable quand quelqu'un passe.",
+    "Il y a les tiennes sur la plage, et celles du chat dans la neige.",
+    "Celles des dinosaures sont parfois grandes comme une baignoire.",
+    "On me fait avec le pied, en marchant."
+   ],
+   "propositions": [
+    "L'empreinte",
+    "L'ombre",
+    "La flaque",
+    "Le chemin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis une trace très, très ancienne, restée dans la pierre.",
+    "On me trouve en creusant, avec une petite pelle et un pinceau.",
+    "Je peux être un coquillage, une feuille ou un os de dinosaure devenus pierre.",
+    "On m'expose au musée pour montrer les animaux d'autrefois."
+   ],
+   "propositions": [
+    "Le fossile",
+    "Le trésor",
+    "Le diamant",
+    "Le galet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis caché à l'intérieur de ton corps.",
+    "Je suis fait de plus de 200 os, et je te tiens debout.",
+    "Au musée, on montre celui des dinosaures, tout en os.",
+    "À Halloween, on se déguise parfois en moi, avec un costume noir et blanc."
+   ],
+   "propositions": [
+    "Le squelette",
+    "Le cœur",
+    "Le muscle",
+    "Le cerveau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai vécu il y a très, très longtemps, bien avant les humains.",
+    "Certains de mes cousins étaient petits comme une poule, d'autres grands comme un immeuble.",
+    "Mon nom veut dire « terrible lézard », mais beaucoup d'entre nous mangeaient des plantes.",
+    "Le tricératops, le diplodocus et le T-rex en font partie."
+   ],
+   "propositions": [
+    "Le dinosaure",
+    "Le dragon",
+    "Le mammouth",
+    "Le crocodile"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis une plante verte qui n'a jamais de fleurs.",
+    "Mes feuilles sont découpées en plein de petites folioles, comme une plume.",
+    "Quand je suis jeune, ma feuille est roulée en crosse, comme un escargot.",
+    "J'aime l'ombre des sous-bois, et les dinosaures me mangeaient déjà."
+   ],
+   "propositions": [
+    "La fougère",
+    "La rose",
+    "Le cactus",
+    "Le pissenlit"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je protège un œuf, tout autour.",
+    "Je suis dure, mais je casse quand on me tape doucement.",
+    "Quand le poussin sort, il me laisse en morceaux.",
+    "Les escargots et les noix en ont une aussi."
+   ],
+   "propositions": [
+    "La coquille",
+    "La peau",
+    "La croûte",
+    "L'écorce"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pc-11",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis un très grand dinosaure qui marche sur deux pattes.",
+    "Mes bras sont tout petits, avec seulement deux doigts.",
+    "On me surnomme « T-rex ».",
+    "Mon nom veut dire « roi des lézards tyrans »."
+   ],
+   "propositions": [
+    "Le tyrannosaure",
+    "Le diplodocus",
+    "Le tricératops",
+    "Le stégosaure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pc-12",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je volais au-dessus des dinosaures, mais je n'étais pas un oiseau.",
+    "Mes ailes étaient faites de peau, tendue sur un doigt très long.",
+    "Je n'avais pas de plumes, et pas tout à fait de bec d'oiseau.",
+    "Mon nom veut dire « aile doigt »."
+   ],
+   "propositions": [
+    "Le ptérodactyle",
+    "Le perroquet",
+    "La chauve-souris",
+    "Le diplodocus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'ai vécu bien avant les humains, et je mangeais des plantes.",
+    "Mon cerveau était tout petit pour mon grand corps.",
+    "Ma queue portait quatre grandes pointes.",
+    "Mon dos portait deux rangées de grandes plaques."
+   ],
+   "propositions": [
+    "Le stégosaure",
+    "L'ankylosaure",
+    "Le tricératops",
+    "Le brachiosaure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un très grand dinosaure qui mangeait des feuilles.",
+    "Mes pattes de devant sont plus longues que celles de derrière.",
+    "Je tiens mon cou bien droit, comme une girafe géante.",
+    "Mon nom veut dire « lézard à bras »."
+   ],
+   "propositions": [
+    "Le brachiosaure",
+    "Le stégosaure",
+    "Le vélociraptor",
+    "Le tyrannosaure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un dinosaure bas sur pattes, qui mange des plantes.",
+    "Mon dos est couvert de plaques dures, comme une armure.",
+    "On me compare souvent à un char d'assaut.",
+    "Au bout de ma queue, j'ai une grosse massue en os."
+   ],
+   "propositions": [
+    "L'ankylosaure",
+    "Le stégosaure",
+    "Le diplodocus",
+    "La tortue géante"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je coulais d'un arbre, il y a des millions d'années.",
+    "Avec le temps, je suis devenu dur comme une pierre.",
+    "Je suis doré comme du miel, et la lumière passe à travers moi.",
+    "Parfois, un insecte est resté pris dedans depuis la nuit des temps."
+   ],
+   "propositions": [
+    "L'ambre",
+    "Le miel",
+    "Le verre",
+    "Le caramel"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une boîte en os.",
+    "Je protège ce qui te sert à penser.",
+    "On voit en moi les trous des yeux et du nez.",
+    "Au musée, celui du T-rex est aussi long qu'un enfant est grand."
+   ],
+   "propositions": [
+    "Le crâne",
+    "Le genou",
+    "La colonne vertébrale",
+    "La mâchoire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis au bout d'un doigt ou d'un orteil.",
+    "Je suis pointue et un peu courbée.",
+    "Les chats rentrent les leurs quand ils font patte de velours.",
+    "Le vélociraptor en avait une très grande sur chaque pied."
+   ],
+   "propositions": [
+    "La griffe",
+    "La plume",
+    "L'écaille",
+    "La corne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'étais un dinosaure qui marchait sur deux ou quatre pattes et mangeait des plantes.",
+    "J'avais un bec plat, un peu comme un canard.",
+    "Sur ma tête, une longue crête creuse partait vers l'arrière.",
+    "On pense que ma crête faisait des sons, comme une trompette."
+   ],
+   "propositions": [
+    "Le parasaurolophus",
+    "Le tricératops",
+    "L'ankylosaure",
+    "Le spinosaure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une plante très ancienne, déjà là avant les dinosaures.",
+    "Je n'ai ni fleurs ni graines, mais des spores.",
+    "Ma tige creuse est faite de petits tubes emboîtés les uns dans les autres.",
+    "Ma tige est si rugueuse qu'on s'en servait pour récurer les casseroles."
+   ],
+   "propositions": [
+    "La prêle",
+    "Le bambou",
+    "Le roseau",
+    "La fougère"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un dinosaure qui mangeait des plantes.",
+    "J'avais une grosse pointe à la place du pouce.",
+    "Mes dents ressemblent à celles d'un iguane, d'où mon nom.",
+    "Pendant longtemps, on a cru que ma pointe de pouce était une corne sur mon nez."
+   ],
+   "propositions": [
+    "L'iguanodon",
+    "Le tricératops",
+    "Le tyrannosaure",
+    "Le stégosaure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un grand bâtiment où l'on vient regarder, sans toucher.",
+    "On y trouve des tableaux, des statues ou des squelettes.",
+    "On y entre parfois avec un billet, et on y parle à voix basse.",
+    "Le Louvre, à Paris, est le plus célèbre de France."
+   ],
+   "propositions": [
+    "Le musée",
+    "La gare",
+    "Le magasin",
+    "L'école"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pm-11",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "J'étais un petit dinosaure, à peu près de la taille d'une dinde.",
+    "J'avais des plumes, mais je ne volais pas.",
+    "J'ai vécu dans les déserts de l'actuelle Mongolie.",
+    "Dans les films, on me montre bien plus grand que je ne l'étais."
+   ],
+   "propositions": [
+    "Le vélociraptor",
+    "Le tricératops",
+    "Le ptérodactyle",
+    "Le diplodocus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pm-12",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je nageais dans la mer, au temps des dinosaures, mais je n'en étais pas un.",
+    "J'avais quatre grandes nageoires, comme des rames.",
+    "Mon long cou portait une toute petite tête.",
+    "Certains disent que le monstre du Loch Ness me ressemble."
+   ],
+   "propositions": [
+    "Le plésiosaure",
+    "Le requin",
+    "Le dauphin",
+    "L'ichtyosaure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je travaille souvent avec un pinceau, mais je ne peins pas.",
+    "Je dégage la roche tout doucement, avec de petits outils.",
+    "Je cherche des traces de vies très anciennes.",
+    "J'étudie les fossiles, et les dinosaures sont mes stars."
+   ],
+   "propositions": [
+    "Le paléontologue",
+    "L'archéologue",
+    "Le géologue",
+    "Le spéléologue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une très longue période, il y a environ 150 millions d'années.",
+    "Je viens après le Trias et avant le Crétacé.",
+    "Le stégosaure et le diplodocus ont vécu à mon époque.",
+    "Mon nom vient d'un massif de montagnes entre la France et la Suisse."
+   ],
+   "propositions": [
+    "Le Jurassique",
+    "Le Crétacé",
+    "Le Paléolithique",
+    "Le Carbonifère"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "J'avais des plumes et des ailes, comme un oiseau.",
+    "Mais j'avais aussi des dents, une longue queue osseuse et des griffes aux ailes.",
+    "On m'a trouvé dans une pierre très fine d'Allemagne, en 1861.",
+    "Je suis souvent présenté comme un ancêtre des oiseaux."
+   ],
+   "propositions": [
+    "L'archéoptéryx",
+    "Le ptérodactyle",
+    "Le vélociraptor",
+    "Le dodo"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je ne mange jamais de viande.",
+    "Les vaches, les lapins et les girafes sont comme moi.",
+    "Le diplodocus et le tricératops l'étaient aussi.",
+    "Je me nourris de plantes : feuilles, herbes, fruits."
+   ],
+   "propositions": [
+    "Herbivore",
+    "Carnivore",
+    "Omnivore",
+    "Insectivore"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je mange surtout de la viande.",
+    "Les lions, les loups et les requins sont comme moi.",
+    "Le tyrannosaure l'était aussi.",
+    "Mon nom vient du latin et veut dire « qui mange la chair »."
+   ],
+   "propositions": [
+    "Carnivore",
+    "Herbivore",
+    "Végétarien",
+    "Frugivore"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "J'étais un très grand dinosaure, plus long encore que le tyrannosaure.",
+    "Je vivais près des fleuves de l'Afrique du Nord.",
+    "J'adorais le poisson, et j'avais un museau long comme celui d'un crocodile.",
+    "Sur mon dos se dressait une grande voile."
+   ],
+   "propositions": [
+    "Le spinosaure",
+    "Le stégosaure",
+    "Le brachiosaure",
+    "Le diplodocus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un fossile, mais pas un os.",
+    "Je raconte ce qu'un animal a mangé.",
+    "Les paléontologues m'étudient sans se boucher le nez : je suis devenu pierre.",
+    "Je suis un caca fossilisé !"
+   ],
+   "propositions": [
+    "Le coprolithe",
+    "La géode",
+    "Le gastrolithe",
+    "Le silex"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Au musée, je ressemble trait pour trait à un vrai os.",
+    "Je suis bien plus léger que le fossile, et je ne casse pas.",
+    "On me fabrique en coulant du plâtre ou de la résine dans un creux.",
+    "Grâce à moi, plusieurs musées peuvent montrer le même squelette."
+   ],
+   "propositions": [
+    "Le moulage",
+    "Le dessin",
+    "Le puzzle",
+    "Le miroir"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "J'étais un énorme continent, au temps des premiers dinosaures.",
+    "Toutes les terres d'aujourd'hui étaient collées en moi.",
+    "Un seul immense océan m'entourait.",
+    "Mon nom veut dire « toute la Terre », et je me suis ensuite fendu en morceaux."
+   ],
+   "propositions": [
+    "La Pangée",
+    "L'Atlantide",
+    "Le Gondwana",
+    "L'Eurasie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je nageais très vite dans la mer, au temps des dinosaures.",
+    "Je ressemblais à un dauphin, avec de grands yeux.",
+    "Je ne pondais pas d'œufs : mes bébés naissaient dans l'eau.",
+    "Mon nom veut dire « lézard poisson »."
+   ],
+   "propositions": [
+    "L'ichtyosaure",
+    "Le plésiosaure",
+    "Le mosasaure",
+    "Le requin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pt-11",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Mon squelette a été trouvé tout près d'un nid d'œufs.",
+    "Les savants ont cru que je volais ces œufs, et m'ont donné un nom qui le dit.",
+    "Bien plus tard, on a compris que je couvais mes propres œufs, en vraie maman.",
+    "Mon nom veut dire « voleur d'œufs »."
+   ],
+   "propositions": [
+    "L'oviraptor",
+    "Le vélociraptor",
+    "L'œuf de Pâques",
+    "Le coucou"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-pt-12",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "J'étais un dinosaure qui marchait sur deux pattes et mangeait des plantes.",
+    "Le dessus de ma tête formait un dôme d'os très épais.",
+    "Des bosses et de petites pointes entouraient mon dôme.",
+    "Mon nom veut dire « lézard à tête épaisse »."
+   ],
+   "propositions": [
+    "Le pachycéphalosaure",
+    "L'ankylosaure",
+    "Le tricératops",
+    "Le parasaurolophus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une très longue période, il y a des dizaines de millions d'années.",
+    "Les plantes à fleurs se sont répandues pendant moi.",
+    "Le tyrannosaure et le tricératops ont vécu à mon époque.",
+    "Mon nom vient de la craie, et je me suis terminé il y a environ 66 millions d'années."
+   ],
+   "propositions": [
+    "Le Crétacé",
+    "Le Jurassique",
+    "Le Trias",
+    "Le Permien"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis la toute première période de l'ère des dinosaures.",
+    "Les premiers dinosaures sont apparus pendant moi, il y a environ 230 millions d'années.",
+    "Les terres formaient alors un seul grand continent.",
+    "Mon nom vient de trois couches de roche étudiées en Allemagne."
+   ],
+   "propositions": [
+    "Le Trias",
+    "Le Crétacé",
+    "Le Jurassique",
+    "Le Quaternaire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une ère, bien plus longue qu'une simple période.",
+    "Je réunis le Trias, le Jurassique et le Crétacé.",
+    "On m'appelle aussi « l'ère secondaire », ou « l'âge des reptiles ».",
+    "Mon nom veut dire « vie du milieu »."
+   ],
+   "propositions": [
+    "Le Mésozoïque",
+    "Le Paléozoïque",
+    "Le Cénozoïque",
+    "Le Précambrien"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un savant français, né en 1769.",
+    "J'ai montré que des espèces avaient disparu pour toujours.",
+    "J'étais capable de reconstituer un animal à partir de quelques os.",
+    "C'est moi qui ai donné son nom au ptérodactyle, en 1809."
+   ],
+   "propositions": [
+    "Georges Cuvier",
+    "Louis Pasteur",
+    "Buffon",
+    "Jean-Baptiste Lamarck"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'étais un grand dinosaure qui marchait sur deux pattes et mangeait de la viande.",
+    "On a trouvé mes os en Angleterre.",
+    "Mon nom veut dire « grand lézard ».",
+    "En 1824, j'ai été le tout premier dinosaure décrit par un savant."
+   ],
+   "propositions": [
+    "Le mégalosaure",
+    "L'iguanodon",
+    "Le tyrannosaure",
+    "Le brachiosaure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un petit caillou, mais je n'étais pas au bord de la rivière.",
+    "Certains dinosaures m'avalaient exprès.",
+    "Dans leur ventre, j'aidais à broyer les plantes, comme chez les poules.",
+    "Mon nom veut dire « pierre d'estomac »."
+   ],
+   "propositions": [
+    "Le gastrolithe",
+    "Le coprolithe",
+    "Le galet",
+    "La géode"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un animal à sang chaud qui pond des œufs.",
+    "Les savants disent que je suis un dinosaure qui a survécu jusqu'à aujourd'hui.",
+    "J'ai des plumes, comme beaucoup de dinosaures en avaient.",
+    "Je n'ai plus de dents, mais un bec, et je chante parfois le matin."
+   ],
+   "propositions": [
+    "L'oiseau",
+    "Le crocodile",
+    "Le lézard",
+    "La chauve-souris"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'étais un grand continent du sud, après la séparation de la Pangée.",
+    "L'Afrique, l'Amérique du Sud, l'Inde, l'Australie et l'Antarctique étaient réunies en moi.",
+    "Mon nom vient d'une région de l'Inde.",
+    "Mon voisin du nord s'appelait la Laurasie."
+   ],
+   "propositions": [
+    "Le Gondwana",
+    "L'Atlantide",
+    "La Pangée",
+    "La Patagonie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'étais un long-cou, un titanosaure qui mangeait des plantes.",
+    "J'ai vécu en Amérique du Sud, au Crétacé.",
+    "Une seule de mes vertèbres était plus haute qu'un enfant.",
+    "Je suis parmi les plus grands animaux qui aient jamais marché sur Terre, et je porte le nom de mon pays."
+   ],
+   "propositions": [
+    "L'argentinosaure",
+    "Le diplodocus",
+    "Le brachiosaure",
+    "Le spinosaure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis légère, et je pousse sur la peau.",
+    "Je tiens chaud, et je peux aider à voler.",
+    "Beaucoup de dinosaures en avaient, même ceux qui ne volaient pas.",
+    "Les oiseaux en sont couverts."
+   ],
+   "propositions": [
+    "La plume",
+    "L'écaille",
+    "Le poil",
+    "La griffe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-cm-11",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "J'étais un dinosaure à bec de canard qui mangeait des plantes.",
+    "On a trouvé de nombreux nids de mon espèce, réunis comme un grand village, aux États-Unis.",
+    "Mes petits restaient au nid, et leurs parents s'en occupaient.",
+    "Mon nom veut dire « lézard bonne mère »."
+   ],
+   "propositions": [
+    "Le maiasaura",
+    "L'oviraptor",
+    "Le tricératops",
+    "Le parasaurolophus"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-cm-12",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis né à Paris, il y a plus de deux cents ans, dans un grand jardin.",
+    "Ma galerie de paléontologie montre des centaines de squelettes depuis 1898.",
+    "On y visite aussi la Grande Galerie de l'Évolution.",
+    "Je suis au Jardin des Plantes, et Georges Cuvier y a travaillé."
+   ],
+   "propositions": [
+    "Le Muséum national d'Histoire naturelle",
+    "Le musée du Louvre",
+    "Le Palais de la découverte",
+    "La Cité des sciences"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis née en 1799 dans le sud de l'Angleterre.",
+    "Je ramassais des fossiles sur les falaises au bord de la mer pour les vendre.",
+    "Vers 12 ans, j'ai dégagé avec mon frère le squelette d'un grand reptile marin, un ichtyosaure.",
+    "Ma ville, Lyme Regis, est sur la « côte jurassique »."
+   ],
+   "propositions": [
+    "Mary Anning",
+    "Marie Curie",
+    "Ada Lovelace",
+    "Jane Goodall"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un naturaliste anglais du XIXe siècle.",
+    "Je me suis battu pour créer le grand musée d'histoire naturelle de Londres.",
+    "En 1842, j'ai réuni de grands reptiles disparus sous un même nom.",
+    "C'est moi qui ai inventé le mot « dinosaure »."
+   ],
+   "propositions": [
+    "Richard Owen",
+    "Charles Darwin",
+    "Isaac Newton",
+    "William Buckland"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'étais médecin dans le sud de l'Angleterre, au début du XIXe siècle.",
+    "Je collectionnais les fossiles avec passion, au point d'en remplir ma maison.",
+    "J'ai décrit de drôles de dents qui ressemblaient à celles d'un iguane.",
+    "En 1825, j'ai donné son nom à l'iguanodon."
+   ],
+   "propositions": [
+    "Gideon Mantell",
+    "Richard Owen",
+    "Charles Darwin",
+    "Georges Cuvier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'étais un géologue anglais, professeur à Oxford.",
+    "J'adorais goûter toutes sortes d'animaux, même les plus étranges.",
+    "J'ai étudié les excréments fossiles et leur ai donné le nom de coprolithes.",
+    "En 1824, j'ai décrit le mégalosaure, le premier dinosaure nommé."
+   ],
+   "propositions": [
+    "William Buckland",
+    "Gideon Mantell",
+    "Richard Owen",
+    "Charles Lyell"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un explorateur américain, né en 1884.",
+    "Dans les années 1920, j'ai mené de grandes expéditions dans le désert de Gobi.",
+    "J'y ai trouvé, en 1923, des nids d'œufs de dinosaures, une grande première.",
+    "On dit que je ressemblais à Indiana Jones, avec mon chapeau et mon goût de l'aventure."
+   ],
+   "propositions": [
+    "Roy Chapman Andrews",
+    "Barnum Brown",
+    "Theodore Roosevelt",
+    "Ernest Shackleton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une rivalité célèbre de la fin du XIXe siècle, aux États-Unis.",
+    "Deux savants, Cope et Marsh, s'y sont affrontés pendant des années.",
+    "Espionnage, coups bas et même dynamite : tout était bon pour trouver le plus de fossiles.",
+    "Grâce à moi, on a découvert des dizaines de nouvelles espèces de dinosaures."
+   ],
+   "propositions": [
+    "La guerre des os",
+    "La ruée vers l'or",
+    "La guerre de Sécession",
+    "La guerre des étoiles"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un chasseur de fossiles américain, né en 1873.",
+    "Je portais un grand manteau de fourrure, même sur les chantiers de fouilles.",
+    "Je portais le prénom d'un célèbre homme de cirque.",
+    "En 1902, j'ai découvert le premier squelette de tyrannosaure."
+   ],
+   "propositions": [
+    "Barnum Brown",
+    "Roy Chapman Andrews",
+    "Othniel Marsh",
+    "Buffalo Bill"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une commune de Belgique, dans le Hainaut.",
+    "En 1878, des mineurs de charbon ont trouvé des os sous terre, à plus de 300 mètres.",
+    "Ils ont dégagé près de trente iguanodons, presque entiers.",
+    "Mes iguanodons sont exposés à Bruxelles, debout dans une grande verrière."
+   ],
+   "propositions": [
+    "Bernissart",
+    "Waterloo",
+    "Dinant",
+    "Bastogne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un village de Bavière, en Allemagne.",
+    "Ma pierre très fine et très plate servait à imprimer des images : la lithographie.",
+    "Dans mes carrières, on trouve des fossiles d'une finesse incroyable.",
+    "C'est chez moi qu'on a découvert l'archéoptéryx."
+   ],
+   "propositions": [
+    "Solnhofen",
+    "Lyme Regis",
+    "Bernissart",
+    "Neandertal"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un paléontologue français, né en 1940.",
+    "Dans les années 1960 et 1970, j'ai fouillé le désert du Niger.",
+    "J'y ai découvert un dinosaure à voile, l'ouranosaure, que j'ai décrit en 1976.",
+    "J'ai ensuite dirigé le Muséum national d'Histoire naturelle, à Paris."
+   ],
+   "propositions": [
+    "Philippe Taquet",
+    "Théodore Monod",
+    "Georges Cuvier",
+    "Yves Coppens"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-lf-11",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un paléontologue allemand, né en 1871.",
+    "Au début du XXe siècle, j'ai étudié des fossiles trouvés dans le désert d'Égypte.",
+    "En 1915, j'ai décrit le spinosaure et sa grande voile.",
+    "Mes précieux fossiles ont été détruits à Munich, pendant la Seconde Guerre mondiale."
+   ],
+   "propositions": [
+    "Ernst Stromer",
+    "Richard Owen",
+    "Barnum Brown",
+    "Gideon Mantell"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "dinos-lf-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "J'étais un immense reptile marin, cousin des lézards, à la fin du Crétacé.",
+    "Mon premier crâne a été trouvé dans une carrière près de Maastricht, aux Pays-Bas.",
+    "En 1795, des soldats français l'ont emporté à Paris, où il est toujours.",
+    "Mon nom vient de la Meuse, la rivière qui passe près de là."
+   ],
+   "propositions": [
+    "Le mosasaure",
+    "Le plésiosaure",
+    "L'ichtyosaure",
+    "Le mégalosaure"
+   ],
+   "bonne": 0
+  }
+ ]
+}

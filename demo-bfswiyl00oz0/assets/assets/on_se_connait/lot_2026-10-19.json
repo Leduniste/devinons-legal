@@ -1,0 +1,162 @@
+[
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel bruit d'animal imites-tu le mieux ?",
+    "devinette": "Quel bruit d'animal imite le mieux {nom} ?",
+    "propositions": [
+      "Le chat",
+      "Le chien",
+      "Le coq",
+      "Le loup"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Comment es-tu le matin au réveil ?",
+    "devinette": "Comment est {nom} le matin au réveil ?",
+    "propositions": [
+      "De bonne humeur",
+      "Un peu grognon",
+      "Encore dans la lune",
+      "Avec une faim de loup"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle est ta garniture de crêpe préférée ?",
+    "devinette": "Quelle est la garniture de crêpe préférée de {nom} ?",
+    "propositions": [
+      "Le sucre",
+      "La confiture",
+      "Le chocolat",
+      "Le miel"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Si tu étais un animal de la ferme, lequel serais-tu ?",
+    "devinette": "Si {nom} était un animal de la ferme, ce serait lequel ?",
+    "propositions": [
+      "Un poussin",
+      "Un mouton",
+      "Un poney",
+      "Un canard"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel déguisement choisirais-tu pour une fête ?",
+    "devinette": "Quel déguisement choisirait {nom} pour une fête ?",
+    "propositions": [
+      "Pirate",
+      "Super-héros",
+      "Astronaute",
+      "Dinosaure"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel est ton jeu préféré au parc ?",
+    "devinette": "Quel est le jeu préféré de {nom} au parc ?",
+    "propositions": [
+      "Le toboggan",
+      "La balançoire",
+      "Le tourniquet",
+      "Le bac à sable"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Que mettrais-tu en premier dans ta valise ?",
+    "devinette": "Que mettrait {nom} en premier dans sa valise ?",
+    "propositions": [
+      "Un doudou",
+      "Un livre",
+      "Un maillot de bain",
+      "Des bonbons"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle forme de nuage aimerais-tu voir passer ?",
+    "devinette": "Quelle forme de nuage aimerait voir passer {nom} ?",
+    "propositions": [
+      "Un dragon",
+      "Un cœur",
+      "Une baleine",
+      "Un château"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel parfum de glace inventerais-tu ?",
+    "propositions": [
+      "Glace aux bonbons",
+      "Glace à la pizza",
+      "Glace aux frites",
+      "Glace arc-en-ciel"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel animal aimerais-tu avoir comme voisin ?",
+    "propositions": [
+      "Un hibou",
+      "Un écureuil",
+      "Un hérisson",
+      "Une girafe"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel objet magique voudrais-tu trouver ?",
+    "propositions": [
+      "Une baguette magique",
+      "Une cape invisible",
+      "Des bottes de géant",
+      "Une lampe à génie"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel goûter emporterais-tu sur la Lune ?",
+    "propositions": [
+      "Des crêpes",
+      "Une banane",
+      "Des biscuits",
+      "Du fromage"
+    ]
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de parler en dormant ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de faire un câlin à un arbre ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de mettre ses chaussettes à l'envers ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de donner un prénom à une plante ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a construit le plus beau château de sable ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui danse le plus souvent dans la cuisine ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui trouve toujours la meilleure cachette à cache-cache ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a inventé le jeu le plus rigolo de la famille ?"
+  }
+]

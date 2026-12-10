@@ -1,0 +1,996 @@
+{
+ "_lisezmoi": "Énigmes du Château des Fantômes Chatouilleux (carte des mondes), thème châteaux, chevaliers, rois et reines, Moyen Âge et Renaissance, monuments, peinture, sculpture et architecture (rien d'effrayant). 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de Plumette Cuirassée. 14 étapes dont 3 énigmes : 9 énigmes d'étape et 2 de boss par niveau (le minimum, Enigme.minimumPourEtapes et Enigme.minimumBossParNiveau). Contrôle : test/domain/carte/enigmes_test.dart. Énigmes à faire juger (simplifications ou faits à revérifier) : chateau-pt-02 (tapisserie « près de 70 mètres » : environ 68,4 m), chateau-pt-03 (« plus de cinquante tours » : 52 tours souvent citées), chateau-pt-05 (la chanson « Sacré Charlemagne », dite « pas tout à fait vraie »), chateau-pt-b02 (bornes du Moyen Âge, 476 et 1492 : convention scolaire), chateau-cm-06 (« on pense que » cinq tapisseries figurent les sens), chateau-lf-01 (l'idée de l'escalier attribuée à Léonard de Vinci : hypothèse, dite « on dit »), chateau-lf-03 (flèche de Viollet-le-Duc, posée en 1859), chateau-lf-06 (Château-Gaillard bâti en 1196-1198), chateau-lf-b02 (Villers-Cotterêts, août 1539).",
+ "monde": "chateau",
+ "enigmes": [
+  {
+   "id": "chateau-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On m'a construit avec de très grosses pierres.",
+    "J'ai des tours, des créneaux et un donjon.",
+    "Un fossé plein d'eau m'entoure : les douves.",
+    "Pour entrer chez moi, on baisse le pont-levis."
+   ],
+   "propositions": [
+    "Le château fort",
+    "Le moulin",
+    "Le phare",
+    "La cabane"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je porte une armure en métal qui fait « gling, glong ».",
+    "Je monte un grand cheval.",
+    "J'ai une épée, un bouclier et souvent un blason.",
+    "Pour le devenir, on était adoubé : touché à l'épaule avec une épée."
+   ],
+   "propositions": [
+    "Le chevalier",
+    "Le pirate",
+    "Le cow-boy",
+    "Le cosmonaute"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis ronde et souvent dorée.",
+    "On me pose sur la tête, jamais sur les pieds.",
+    "Je suis parfois décorée de pierres précieuses.",
+    "Le roi et la reine me portent."
+   ],
+   "propositions": [
+    "La couronne",
+    "Le chapeau",
+    "Le bonnet",
+    "La casquette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Dans les contes, je garde parfois un trésor.",
+    "J'ai des ailes, des écailles et une longue queue.",
+    "Je ressemble à un très grand lézard volant.",
+    "Je crache du feu… mais seulement dans les histoires !"
+   ],
+   "propositions": [
+    "Le dragon",
+    "La licorne",
+    "Le lutin",
+    "Le géant"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Dans les contes, je vis souvent dans un château.",
+    "Je suis la fille d'un roi et d'une reine.",
+    "Je porte parfois une petite couronne, un diadème.",
+    "Cendrillon le devient en épousant le prince."
+   ],
+   "propositions": [
+    "La princesse",
+    "La sorcière",
+    "La fée",
+    "La bergère"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis fait de grosses planches de bois.",
+    "On me baisse pour entrer, on me remonte pour fermer.",
+    "Des chaînes me tirent vers le haut.",
+    "Je passe au-dessus des douves du château."
+   ],
+   "propositions": [
+    "Le pont-levis",
+    "Le toboggan",
+    "L'ascenseur",
+    "La balançoire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis en bois ou en métal.",
+    "On me tient d'une main, devant soi.",
+    "Je protège des coups, comme un petit mur qu'on transporte.",
+    "Le chevalier y peint son blason."
+   ],
+   "propositions": [
+    "Le bouclier",
+    "Le parapluie",
+    "Le panier",
+    "Le cerf-volant"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis haute et souvent ronde.",
+    "On monte chez moi par un escalier en colimaçon.",
+    "Raiponce laisse pendre ses longs cheveux par ma fenêtre.",
+    "Tout en haut de moi, le guetteur voit arriver les visiteurs de loin."
+   ],
+   "propositions": [
+    "La tour",
+    "La cave",
+    "La cabane",
+    "Le puits"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un siège très spécial.",
+    "Je suis souvent grand et doré, avec un coussin rouge.",
+    "On me trouve dans la grande salle du château.",
+    "Seul le roi ou la reine s'assoit sur moi."
+   ],
+   "propositions": [
+    "Le trône",
+    "Le tabouret",
+    "Le banc",
+    "Le hamac"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pc-b01",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis tout blanc et je flotte dans les airs.",
+    "Dans les histoires, je vis dans les vieux châteaux.",
+    "On me dessine souvent comme un drap avec deux yeux.",
+    "Plumette en est une, et elle préfère chatouiller que faire peur !"
+   ],
+   "propositions": [
+    "Le fantôme",
+    "Le nuage",
+    "Le bonhomme de neige",
+    "La mouette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pc-b02",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "J'habite le plus grand château du royaume.",
+    "Je porte une couronne et un grand manteau.",
+    "Je m'assois sur le trône.",
+    "Ma femme est la reine."
+   ],
+   "propositions": [
+    "Le roi",
+    "Le boulanger",
+    "Le jardinier",
+    "Le facteur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis dessiné sur les boucliers et les drapeaux.",
+    "On m'utilisait pour reconnaître une famille ou une ville.",
+    "J'ai des couleurs et souvent un animal : un lion, un aigle…",
+    "Je suis un peu comme le logo d'un chevalier."
+   ],
+   "propositions": [
+    "Le blason",
+    "Le timbre",
+    "Le tatouage",
+    "Le badge"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Nous sommes un grand fossé creusé dans la terre.",
+    "Nous sommes souvent remplies d'eau.",
+    "Nous faisons le tour du château pour le protéger.",
+    "Pour nous traverser, on baisse le pont-levis."
+   ],
+   "propositions": [
+    "Les douves",
+    "Les égouts",
+    "Les dunes",
+    "Les terrasses"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis faite de plaques de métal.",
+    "On me porte sur le corps pour se protéger.",
+    "Je pèse lourd et je fais du bruit quand on marche.",
+    "Le chevalier me porte, avec un heaume sur la tête."
+   ],
+   "propositions": [
+    "L'armure",
+    "Le scaphandre",
+    "La salopette",
+    "La cape"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis la plus grande et la plus solide des tours.",
+    "Je suis au cœur du château fort.",
+    "Le seigneur pouvait s'y réfugier en dernier recours.",
+    "On me reconnaît de loin : c'est la grande tour du milieu du château."
+   ],
+   "propositions": [
+    "Le donjon",
+    "Le moulin",
+    "Le clocher",
+    "Le phare"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une abbaye perchée sur un rocher.",
+    "La mer m'entoure à marée haute.",
+    "Je suis entre la Normandie et la Bretagne.",
+    "On m'appelle la « Merveille de l'Occident »."
+   ],
+   "propositions": [
+    "Le Mont-Saint-Michel",
+    "Carcassonne",
+    "Versailles",
+    "Chambord"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je portais un bonnet à grelots.",
+    "Je faisais rire le roi et sa cour.",
+    "Je racontais des blagues et je faisais des pirouettes.",
+    "Mon costume avait souvent deux couleurs vives."
+   ],
+   "propositions": [
+    "Le bouffon",
+    "Le forgeron",
+    "Le meunier",
+    "Le cuisinier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Le roi Louis XIV m'a rendu immense.",
+    "Mes jardins ont des fontaines et de grands bassins.",
+    "Ma galerie des Glaces est célèbre dans le monde entier.",
+    "Je suis près de Paris, et on m'appelle souvent juste par le nom de ma ville."
+   ],
+   "propositions": [
+    "Le château de Versailles",
+    "Le château de Chambord",
+    "Le château de Chenonceau",
+    "Le château de Fontainebleau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une machine en bois.",
+    "Au Moyen Âge, je servais à attaquer les châteaux.",
+    "Mon grand bras lançait de grosses pierres très loin.",
+    "Je ressemble à un énorme lance-pierre."
+   ],
+   "propositions": [
+    "La catapulte",
+    "La grue",
+    "La brouette",
+    "La charrue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "J'allais de château en château.",
+    "Je chantais des poèmes d'amour.",
+    "Je m'accompagnais souvent d'un instrument, comme le luth.",
+    "J'étais un poète-musicien du Moyen Âge, dans le sud de la France."
+   ],
+   "propositions": [
+    "Le troubadour",
+    "Le moine",
+    "Le marchand",
+    "Le berger"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pm-b01",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "J'étais un jeune garçon au service d'un seigneur.",
+    "Je portais son bouclier et je m'occupais de son cheval.",
+    "J'apprenais à me battre et à monter à cheval.",
+    "Après des années, je pouvais être adoubé chevalier."
+   ],
+   "propositions": [
+    "L'écuyer",
+    "Le moine",
+    "Le jongleur",
+    "Le berger"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pm-b02",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis en métal et je protège la tête.",
+    "J'ai une fente pour voir, ou une visière qui se lève.",
+    "On peut me décorer d'un panache de plumes.",
+    "Je suis le casque du chevalier."
+   ],
+   "propositions": [
+    "Le heaume",
+    "La toque",
+    "Le béret",
+    "Le sombrero"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis fait de petits morceaux de verre de toutes les couleurs.",
+    "Des baguettes de plomb me tiennent ensemble.",
+    "Quand le soleil me traverse, le sol se colore.",
+    "On m'admire dans les cathédrales et à la Sainte-Chapelle, à Paris."
+   ],
+   "propositions": [
+    "Le vitrail",
+    "La mosaïque",
+    "La tapisserie",
+    "La fresque"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une très longue broderie de près de 70 mètres.",
+    "Je raconte une conquête de l'an 1066.",
+    "On y voit Guillaume le Conquérant traverser la Manche.",
+    "Je suis exposée dans une ville de Normandie qui me donne mon nom."
+   ],
+   "propositions": [
+    "La tapisserie de Bayeux",
+    "La Dame à la licorne",
+    "Le Radeau de la Méduse",
+    "La Joconde"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une cité médiévale entourée de deux enceintes.",
+    "Mes remparts comptent plus de cinquante tours.",
+    "L'architecte Viollet-le-Duc m'a restaurée au XIXe siècle.",
+    "Je suis dans l'Aude, et un jeu de société porte mon nom."
+   ],
+   "propositions": [
+    "Carcassonne",
+    "Avignon",
+    "Saint-Malo",
+    "Provins"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "J'ai d'abord été une forteresse, puis un palais royal.",
+    "Je suis devenu un musée à la fin du XVIIIe siècle.",
+    "Une pyramide de verre marque mon entrée.",
+    "La Joconde est mon trésor le plus célèbre."
+   ],
+   "propositions": [
+    "Le Louvre",
+    "Le musée d'Orsay",
+    "Le Centre Pompidou",
+    "Le Grand Palais"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "J'ai été couronné empereur à Rome, en l'an 800.",
+    "Ma ville préférée était Aix-la-Chapelle.",
+    "Une chanson dit que j'ai inventé l'école… ce n'est pas tout à fait vrai !",
+    "Mon nom veut dire « Charles le Grand »."
+   ],
+   "propositions": [
+    "Charlemagne",
+    "Clovis",
+    "Saint Louis",
+    "Napoléon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une sculpture accrochée en haut des cathédrales.",
+    "J'ai souvent une tête d'animal ou de monstre rigolo.",
+    "Quand il pleut, l'eau sort par ma bouche.",
+    "Je protège les murs en crachant l'eau de pluie loin d'eux."
+   ],
+   "propositions": [
+    "La gargouille",
+    "La girouette",
+    "La rosace",
+    "La cloche"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une petite peinture dans un livre ancien.",
+    "Les moines me peignaient à la main, sur du parchemin.",
+    "On utilisait parfois de la feuille d'or pour me faire briller.",
+    "Je décore souvent la première lettre d'un chapitre."
+   ],
+   "propositions": [
+    "L'enluminure",
+    "La bande dessinée",
+    "L'affiche",
+    "La fresque"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "On m'appelle le « château des Dames ».",
+    "Je suis bâti au-dessus d'une rivière, le Cher.",
+    "Ma longue galerie traverse la rivière comme un pont.",
+    "Je suis un célèbre château de la Loire, en Touraine."
+   ],
+   "propositions": [
+    "Le château de Chenonceau",
+    "Le château de Chambord",
+    "Le château d'Amboise",
+    "Le château de Blois"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis née à Domrémy, en Lorraine, vers 1412.",
+    "J'ai entendu des voix qui me demandaient d'aider le roi.",
+    "J'ai participé à la libération d'Orléans en 1429.",
+    "On m'appelle la Pucelle d'Orléans."
+   ],
+   "propositions": [
+    "Jeanne d'Arc",
+    "Aliénor d'Aquitaine",
+    "Catherine de Médicis",
+    "Marie-Antoinette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pt-b01",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Ma construction a commencé au XIIe siècle.",
+    "Victor Hugo a écrit un roman à mon nom, avec Quasimodo.",
+    "Un grand incendie m'a abîmée en 2019.",
+    "J'ai rouvert mes portes en décembre 2024, sur l'île de la Cité."
+   ],
+   "propositions": [
+    "Notre-Dame de Paris",
+    "Le Sacré-Cœur",
+    "La Sainte-Chapelle",
+    "Le Panthéon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-pt-b02",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis une longue période de l'histoire, d'environ mille ans.",
+    "On me fait commencer en 476, avec la fin de l'Empire romain d'Occident.",
+    "Je suis l'époque des châteaux forts et des chevaliers.",
+    "On me fait finir vers 1492, quand Christophe Colomb arrive en Amérique."
+   ],
+   "propositions": [
+    "Le Moyen Âge",
+    "La Préhistoire",
+    "L'Antiquité",
+    "La Renaissance"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un portrait dont le regard semble suivre ceux qui passent.",
+    "On ne me voit pas de sourcils.",
+    "Un génie italien m'a peinte au début des années 1500.",
+    "Je souris au musée du Louvre, derrière une vitre."
+   ],
+   "propositions": [
+    "La Joconde",
+    "La Jeune Fille à la perle",
+    "La Liberté guidant le peuple",
+    "La Nuit étoilée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "J'ai été reine de France, puis reine d'Angleterre.",
+    "J'ai épousé Louis VII, puis Henri II Plantagenêt.",
+    "Deux de mes fils sont devenus rois d'Angleterre, dont Richard Cœur de Lion.",
+    "J'étais duchesse d'une grande région du sud-ouest de la France."
+   ],
+   "propositions": [
+    "Aliénor d'Aquitaine",
+    "Blanche de Castille",
+    "Anne de Bretagne",
+    "Catherine de Médicis"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un élément d'architecture en forme de demi-arc.",
+    "J'appuie de l'extérieur sur les murs des cathédrales gothiques.",
+    "Grâce à moi, les murs montent plus haut et ont de grands vitraux.",
+    "Mon nom commence par le mot « arc »."
+   ],
+   "propositions": [
+    "L'arc-boutant",
+    "Le pilier",
+    "La coupole",
+    "Le portique"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis né en Italie en 1452.",
+    "J'étais peintre, ingénieur et inventeur.",
+    "Le roi François Ier m'a invité en France, au Clos Lucé, près d'Amboise.",
+    "J'ai peint La Joconde."
+   ],
+   "propositions": [
+    "Léonard de Vinci",
+    "Michel-Ange",
+    "Raphaël",
+    "Botticelli"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un style né en France au XIIe siècle.",
+    "J'aime les arcs brisés et les voûtes en ogive.",
+    "Mes églises sont hautes et pleines de lumière grâce aux vitraux.",
+    "Notre-Dame de Paris et la cathédrale de Chartres sont de ce style."
+   ],
+   "propositions": [
+    "Le gothique",
+    "Le roman",
+    "Le baroque",
+    "L'art nouveau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une série de six tapisseries.",
+    "On pense que cinq d'entre elles représentent les cinq sens.",
+    "On me voit au musée de Cluny, à Paris.",
+    "Une jeune femme y pose avec un lion et un animal blanc à une corne."
+   ],
+   "propositions": [
+    "La Dame à la licorne",
+    "La tapisserie de Bayeux",
+    "La Liberté guidant le peuple",
+    "Le Radeau de la Méduse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis devenu roi de France à 12 ans, en 1226.",
+    "Ma mère, Blanche de Castille, a gouverné pour moi au début.",
+    "J'ai fait construire la Sainte-Chapelle, à Paris.",
+    "On raconte que je rendais la justice sous un chêne, à Vincennes."
+   ],
+   "propositions": [
+    "Saint Louis",
+    "Philippe Auguste",
+    "Charlemagne",
+    "Louis XIV"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une époque qui suit le Moyen Âge.",
+    "Je suis née en Italie, au XVe siècle.",
+    "Mon nom dit qu'on fait revivre l'art de l'Antiquité.",
+    "C'est l'époque de Léonard de Vinci et de François Ier."
+   ],
+   "propositions": [
+    "La Renaissance",
+    "Le Moyen Âge",
+    "Les Lumières",
+    "La Belle Époque"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un artiste italien de la Renaissance.",
+    "J'ai sculpté un immense David dans un seul bloc de marbre.",
+    "J'ai peint le plafond de la chapelle Sixtine, à Rome.",
+    "Mon prénom est celui d'un archange."
+   ],
+   "propositions": [
+    "Michel-Ange",
+    "Léonard de Vinci",
+    "Le Caravage",
+    "Donatello"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-cm-b01",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je mesure environ 73 mètres de long.",
+    "Je brille de 357 miroirs, face à 17 grandes fenêtres.",
+    "Le traité qui a mis fin à la Première Guerre mondiale y a été signé en 1919.",
+    "Je suis la salle la plus célèbre du château de Versailles."
+   ],
+   "propositions": [
+    "La galerie des Glaces",
+    "La Sainte-Chapelle",
+    "La salle du Jeu de paume",
+    "La galerie d'Apollon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-cm-b02",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un roi d'Angleterre du XIIe siècle.",
+    "Je parlais surtout français, et ma mère était Aliénor d'Aquitaine.",
+    "Dans l'histoire de Robin des Bois, on attend mon retour de croisade.",
+    "Mon surnom parle d'un animal courageux."
+   ],
+   "propositions": [
+    "Richard Cœur de Lion",
+    "Guillaume le Conquérant",
+    "Henri VIII",
+    "Jean sans Terre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Mon escalier à double révolution permet de monter et de descendre sans jamais se croiser.",
+    "On dit que Léonard de Vinci en aurait inspiré l'idée.",
+    "Le roi François Ier m'a fait construire à partir de 1519.",
+    "Je suis le plus grand des châteaux de la Loire."
+   ],
+   "propositions": [
+    "Le château de Chambord",
+    "Le château de Chenonceau",
+    "Le château de Versailles",
+    "Le château de Fontainebleau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'ai été construite en quelques années seulement, au XIIIe siècle.",
+    "Saint Louis m'a fait bâtir pour abriter des reliques, dont la couronne d'épines.",
+    "Mes murs sont presque entièrement faits de vitraux.",
+    "Je suis sur l'île de la Cité, à Paris, dans l'enceinte du Palais de justice."
+   ],
+   "propositions": [
+    "La Sainte-Chapelle",
+    "Notre-Dame de Paris",
+    "La basilique de Saint-Denis",
+    "Le Sacré-Cœur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un architecte français du XIXe siècle.",
+    "J'ai restauré beaucoup de monuments du Moyen Âge.",
+    "J'ai dessiné la flèche de Notre-Dame de Paris, posée en 1859.",
+    "J'ai aussi restauré la cité de Carcassonne et le château de Pierrefonds."
+   ],
+   "propositions": [
+    "Viollet-le-Duc",
+    "Gustave Eiffel",
+    "Le Corbusier",
+    "Haussmann"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une forteresse du temps des croisades.",
+    "Je suis en Syrie, perché sur une colline.",
+    "Les chevaliers Hospitaliers m'ont agrandi aux XIIe et XIIIe siècles.",
+    "Mon nom contient le mot « chevaliers »."
+   ],
+   "propositions": [
+    "Le krak des Chevaliers",
+    "Château-Gaillard",
+    "La tour de Londres",
+    "L'Alhambra"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un palais et une forteresse, en Espagne.",
+    "Mon nom vient de l'arabe et veut dire « la rouge ».",
+    "Mes cours ont des fontaines, dont la célèbre cour des Lions.",
+    "Je domine la ville de Grenade, en Andalousie."
+   ],
+   "propositions": [
+    "L'Alhambra",
+    "L'Escurial",
+    "La Sagrada Família",
+    "L'Alcazar de Séville"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une forteresse bâtie très vite, à la fin du XIIe siècle.",
+    "Richard Cœur de Lion m'a fait construire.",
+    "Je domine la Seine, aux Andelys, en Normandie.",
+    "Philippe Auguste m'a pris en 1204."
+   ],
+   "propositions": [
+    "Château-Gaillard",
+    "Le château de Falaise",
+    "Le château de Vincennes",
+    "Le château d'Angers"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un livre d'heures très célèbre du XVe siècle.",
+    "Les frères de Limbourg ont commencé mes peintures.",
+    "Mes pages de calendrier montrent des châteaux et les travaux des champs.",
+    "Je suis gardé au château de Chantilly, et mon nom parle d'un duc."
+   ],
+   "propositions": [
+    "Les Très Riches Heures du duc de Berry",
+    "Le Livre de Kells",
+    "La tapisserie de Bayeux",
+    "Le Roman de Renart"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une galerie en saillie, tout en haut des murs d'un château.",
+    "Mon plancher est percé d'ouvertures qui donnent sur le pied des murailles.",
+    "Par mes trous, on laissait tomber des pierres pour défendre le château.",
+    "On me trouve sous les créneaux, posé sur de grosses consoles de pierre."
+   ],
+   "propositions": [
+    "Le mâchicoulis",
+    "La meurtrière",
+    "La herse",
+    "Le chemin de ronde"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un orfèvre allemand du XVe siècle.",
+    "Vers 1450, j'ai mis au point l'imprimerie à caractères mobiles en métal.",
+    "Ma célèbre Bible a été imprimée à Mayence.",
+    "Grâce à moi, les livres ont pu être copiés bien plus vite qu'à la main."
+   ],
+   "propositions": [
+    "Gutenberg",
+    "Galilée",
+    "Copernic",
+    "Christophe Colomb"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-lf-b01",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis roi de France de 1515 à 1547.",
+    "J'ai gagné la bataille de Marignan l'année de mon sacre.",
+    "J'ai accueilli Léonard de Vinci et fait construire Chambord.",
+    "Mon emblème est la salamandre."
+   ],
+   "propositions": [
+    "François Ier",
+    "Henri IV",
+    "Louis XII",
+    "Charles VIII"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "chateau-lf-b02",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un texte signé en 1539, dans un château de l'Aisne.",
+    "J'impose le français dans les actes officiels, à la place du latin.",
+    "Le roi François Ier m'a signée.",
+    "Mon nom est celui de la ville de ce château."
+   ],
+   "propositions": [
+    "L'ordonnance de Villers-Cotterêts",
+    "L'édit de Nantes",
+    "La Grande Charte",
+    "Le serment de Strasbourg"
+   ],
+   "bonne": 0
+  }
+ ]
+}

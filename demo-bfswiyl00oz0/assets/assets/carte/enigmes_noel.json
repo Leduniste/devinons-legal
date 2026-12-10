@@ -1,0 +1,1284 @@
+{
+ "_lisezmoi": "Énigmes du Village des Neiges (monde de Noël de la carte), thème Noël et hiver. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première (« bonne »: 0), l'appli mélange. « boss »: true = coup final (ouvrir le paquet du Père Noël). Contrôle : test/domain/carte/enigmes_test.dart. Énigmes à faire juger : voir le rapport de l'agent AZ.",
+ "monde": "noel",
+ "enigmes": [
+  {
+   "id": "noel-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me fabrique dehors quand il a neigé.",
+    "J'ai souvent un nez en carotte.",
+    "Je suis fait de deux ou trois grosses boules blanches.",
+    "Je fonds quand le soleil revient."
+   ],
+   "propositions": [
+    "Le bonhomme de neige",
+    "L'ours blanc",
+    "Le nuage",
+    "Le pingouin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je reste vert même en hiver.",
+    "J'ai des aiguilles, mais je ne couds pas.",
+    "En décembre, on me décore de boules et de guirlandes.",
+    "On pose les cadeaux à mon pied."
+   ],
+   "propositions": [
+    "Le sapin",
+    "Le chêne",
+    "Le cactus",
+    "Le palmier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai quatre pattes et je vis dans le froid.",
+    "J'ai de grands bois sur la tête.",
+    "Je tire un traîneau dans le ciel.",
+    "Le plus connu d'entre nous a le nez rouge."
+   ],
+   "propositions": [
+    "Le renne",
+    "Le cheval",
+    "Le lapin",
+    "Le chat"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "D'habitude, on me porte au pied.",
+    "À Noël, on m'accroche près de la cheminée.",
+    "On me remplit de petites surprises.",
+    "Je suis rouge et blanche, parfois avec ton prénom dessus."
+   ],
+   "propositions": [
+    "La chaussette",
+    "Le gant",
+    "Le bonnet",
+    "L'écharpe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je tombe du ciel quand il fait très froid.",
+    "Je suis tout petit et très léger.",
+    "J'ai six branches et je suis tout blanc.",
+    "Avec beaucoup de mes amis, je fais un tapis de neige."
+   ],
+   "propositions": [
+    "Le flocon",
+    "La goutte de pluie",
+    "La feuille",
+    "La plume"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "J'ai une grande barbe blanche.",
+    "Je suis habillé de rouge.",
+    "Je voyage la nuit dans un traîneau.",
+    "Je passe par la cheminée pour déposer les cadeaux."
+   ],
+   "propositions": [
+    "Le Père Noël",
+    "Le pirate",
+    "Le magicien",
+    "Le roi"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me met quand il fait froid.",
+    "Je n'ai qu'une place à part, pour le pouce.",
+    "Je garde tes mains bien au chaud.",
+    "Je ressemble à un gant, mais sans doigts séparés."
+   ],
+   "propositions": [
+    "Les moufles",
+    "Les chaussures",
+    "Les lunettes",
+    "Le chapeau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me trouve au pied du sapin.",
+    "Je suis enveloppé de papier brillant.",
+    "J'ai souvent un ruban et un nœud.",
+    "On m'ouvre avec impatience le matin de Noël."
+   ],
+   "propositions": [
+    "Le cadeau",
+    "Le gâteau",
+    "Le livre",
+    "Le ballon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-09",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "C'est un endroit où il fait très, très froid.",
+    "Il y a de la glace et de la neige partout.",
+    "Les ours blancs y vivent.",
+    "Le Père Noël y a sa maison et son atelier."
+   ],
+   "propositions": [
+    "Le pôle Nord",
+    "La plage",
+    "La forêt tropicale",
+    "Le désert"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-10",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Pour ouvrir le paquet du Père Noël, il te faut mon aide.",
+    "J'ai deux anneaux pour mettre tes doigts.",
+    "Je coupe le papier et les rubans.",
+    "Mes deux lames font « clic-clac »."
+   ],
+   "propositions": [
+    "Les ciseaux",
+    "La cuillère",
+    "Le crayon",
+    "La brosse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-11",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je glisse sur la neige.",
+    "Je n'ai pas de roues.",
+    "Des rennes me tirent dans le ciel.",
+    "Le Père Noël y pose sa hotte pleine de jouets."
+   ],
+   "propositions": [
+    "Le traîneau",
+    "Le vélo",
+    "La voiture",
+    "Le bateau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une plante qui reste verte en hiver.",
+    "Mes feuilles piquent sur les bords.",
+    "J'ai de petites boules rouges.",
+    "On m'utilise dans les décorations de Noël, avec le gui."
+   ],
+   "propositions": [
+    "Le houx",
+    "Le lierre",
+    "La rose",
+    "Le trèfle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un dessert du repas de fête.",
+    "Je suis roulée avec de la crème.",
+    "Souvent au chocolat, je ressemble à un morceau de bois.",
+    "Mon nom est celui d'un gros morceau de bois qu'on brûle."
+   ],
+   "propositions": [
+    "La bûche de Noël",
+    "La tarte aux pommes",
+    "Le flan",
+    "La galette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je compte les jours jusqu'à une grande fête.",
+    "J'ai souvent 24 petites fenêtres.",
+    "On en ouvre une chaque jour de décembre.",
+    "Derrière mes cases, il y a parfois des chocolats."
+   ],
+   "propositions": [
+    "Le calendrier de l'Avent",
+    "L'agenda",
+    "L'horloge",
+    "Le réveil"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une maison très froide.",
+    "Je suis construit avec des blocs de neige tassée.",
+    "J'ai la forme d'une demi-boule.",
+    "Les Inuits me construisaient pour s'abriter en voyage."
+   ],
+   "propositions": [
+    "L'igloo",
+    "La cabane",
+    "Le chalet",
+    "La tente"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un renne.",
+    "Je suis le plus célèbre de l'équipe du traîneau.",
+    "Mon nez rouge brille dans la nuit.",
+    "Je guide le traîneau quand il y a du brouillard."
+   ],
+   "propositions": [
+    "Rudolphe",
+    "Tornade",
+    "Comète",
+    "Fringant"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "On m'installe dans les maisons en décembre.",
+    "On y voit un âne et un bœuf.",
+    "Il y a de petits personnages appelés santons.",
+    "Je représente la naissance de Jésus dans une étable."
+   ],
+   "propositions": [
+    "La crèche",
+    "Le château",
+    "La ferme",
+    "Le moulin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je pousse sur les branches d'autres arbres.",
+    "Mes petites boules sont blanches.",
+    "On m'accroche au-dessus des portes pour le Nouvel An.",
+    "On dit qu'il faut s'embrasser sous moi."
+   ],
+   "propositions": [
+    "Le gui",
+    "Le houx",
+    "Le lierre",
+    "La vigne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis très glissante.",
+    "On vient chez moi avec des patins.",
+    "Je suis une grande plaque de glace.",
+    "En hiver, on m'installe parfois sur la place de la ville."
+   ],
+   "propositions": [
+    "La patinoire",
+    "La piscine",
+    "La plage",
+    "Le toboggan"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-09",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Gribouille l'a serré très fort sur le paquet du Père Noël.",
+    "On le fait avec un ruban.",
+    "Il a souvent deux boucles, comme des oreilles de lapin.",
+    "Pour ouvrir le cadeau, il faut le défaire."
+   ],
+   "propositions": [
+    "Le nœud",
+    "La fermeture éclair",
+    "Le bouton",
+    "La serrure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-10",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Le Père Noël la porte sur son dos.",
+    "Elle est toujours pleine à craquer.",
+    "C'est un grand sac, ou un grand panier.",
+    "Il y range tous les jouets à distribuer."
+   ],
+   "propositions": [
+    "La hotte",
+    "La valise",
+    "Le cartable",
+    "Le seau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une région du nord de l'Europe.",
+    "Je m'étends sur la Norvège, la Suède, la Finlande et la Russie.",
+    "On y élève des rennes.",
+    "On dit que le Père Noël y a son village, à Rovaniemi."
+   ],
+   "propositions": [
+    "La Laponie",
+    "La Bretagne",
+    "La Sicile",
+    "L'Écosse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une pâtisserie très ancienne.",
+    "On me parfume à la cannelle, au gingembre et au miel.",
+    "Dijon et Reims sont célèbres pour moi.",
+    "On me découpe parfois en forme de petit bonhomme."
+   ],
+   "propositions": [
+    "Le pain d'épices",
+    "Le macaron",
+    "Le croissant",
+    "La madeleine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je reviens chaque année vers le 21 décembre.",
+    "Ce jour-là, la nuit est la plus longue de l'année chez nous.",
+    "Je marque le début de l'hiver.",
+    "Après moi, les jours rallongent peu à peu."
+   ],
+   "propositions": [
+    "Le solstice d'hiver",
+    "L'équinoxe de printemps",
+    "La pleine lune",
+    "L'éclipse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "On me fête le 6 décembre, surtout dans l'est de la France.",
+    "Je porte une mitre et une crosse.",
+    "Le Père Fouettard m'accompagne.",
+    "J'apporte des friandises aux enfants, avec mon âne."
+   ],
+   "propositions": [
+    "Saint Nicolas",
+    "Saint Valentin",
+    "Saint Martin",
+    "Saint Patrick"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une tradition de Provence.",
+    "On me sert après le gros souper de Noël.",
+    "Je compte des fruits secs, des nougats et la pompe à l'huile.",
+    "Mon nombre rappelle Jésus et les douze apôtres."
+   ],
+   "propositions": [
+    "Les treize desserts",
+    "La galette des rois",
+    "Les crêpes",
+    "Le gâteau basque"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Nous sommes de petites figurines.",
+    "On nous fabrique souvent en argile, en Provence.",
+    "Nous peuplons la crèche de Noël.",
+    "Notre nom vient du provençal et veut dire « petit saint »."
+   ],
+   "propositions": [
+    "Les santons",
+    "Les marionnettes",
+    "Les poupées russes",
+    "Les soldats de plomb"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un phénomène lumineux dans le ciel.",
+    "On me voit surtout près des pôles, les nuits d'hiver.",
+    "Je danse en rubans verts, parfois violets.",
+    "Je suis causée par des particules venues du Soleil."
+   ],
+   "propositions": [
+    "L'aurore boréale",
+    "L'arc-en-ciel",
+    "L'étoile filante",
+    "L'éclair"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un repas de fête.",
+    "Je dure souvent tard dans la nuit.",
+    "On me fait le 24 décembre, et aussi le 31.",
+    "Mon nom vient de « réveiller » : on veille tard !"
+   ],
+   "propositions": [
+    "Le réveillon",
+    "Le brunch",
+    "Le goûter",
+    "Le pique-nique"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Gribouille en a utilisé des mètres pour emballer le Père Noël.",
+    "On me plie autour des boîtes.",
+    "Je suis décoré d'étoiles, de sapins ou de rayures.",
+    "On me déchire avec joie le matin de Noël."
+   ],
+   "propositions": [
+    "Le papier cadeau",
+    "Le papier journal",
+    "Le papier peint",
+    "Le carton"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis la porte d'entrée préférée du Père Noël.",
+    "Je suis souvent faite de briques.",
+    "La fumée s'échappe par mon conduit.",
+    "On y fait du feu, et on y accroche les chaussettes."
+   ],
+   "propositions": [
+    "La cheminée",
+    "La fenêtre",
+    "La cave",
+    "Le grenier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une fête du mois de janvier.",
+    "Je rappelle la visite de trois voyageurs venus d'Orient.",
+    "Ce jour-là, on partage une galette.",
+    "Celui qui trouve la fève devient roi."
+   ],
+   "propositions": [
+    "L'Épiphanie",
+    "La Chandeleur",
+    "Mardi gras",
+    "La Toussaint"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Nous avons fait un long voyage en suivant une étoile.",
+    "Nous apportons de l'or, de l'encens et de la myrrhe.",
+    "Nos noms : Melchior, Gaspard et Balthazar.",
+    "Nous arrivons à la crèche le jour de l'Épiphanie."
+   ],
+   "propositions": [
+    "Les Rois mages",
+    "Les trois mousquetaires",
+    "Les bergers",
+    "Les trois petits cochons"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un chant de Noël.",
+    "J'ai été composé en Autriche en 1818.",
+    "Mon titre allemand est « Stille Nacht ».",
+    "En français, on chante « … sainte nuit »."
+   ],
+   "propositions": [
+    "Douce nuit",
+    "Vive le vent",
+    "Petit Papa Noël",
+    "Mon beau sapin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une région de France.",
+    "Un sapin de Noël y est mentionné dès 1521, à Sélestat.",
+    "On y trouve l'un des plus vieux marchés de Noël.",
+    "Ma plus grande ville est Strasbourg."
+   ],
+   "propositions": [
+    "L'Alsace",
+    "La Normandie",
+    "La Provence",
+    "La Bretagne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "On m'installe en décembre sur les places des villes.",
+    "J'ai des petits chalets en bois.",
+    "On y trouve des décorations et des gourmandises.",
+    "Le plus célèbre de France est celui de Strasbourg."
+   ],
+   "propositions": [
+    "Le marché de Noël",
+    "La brocante",
+    "La fête foraine",
+    "Le carnaval"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un chien.",
+    "Je supporte très bien le grand froid.",
+    "J'ai souvent les yeux bleus.",
+    "On m'attelle pour tirer des traîneaux en Sibérie ou en Alaska."
+   ],
+   "propositions": [
+    "Le husky",
+    "Le caniche",
+    "Le teckel",
+    "Le dalmatien"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un personnage vert, toujours de mauvaise humeur.",
+    "J'habite une montagne au-dessus du village de Chouville.",
+    "J'ai été inventé par le Dr Seuss.",
+    "J'ai voulu voler Noël… puis mon cœur a grandi."
+   ],
+   "propositions": [
+    "Le Grinch",
+    "Shrek",
+    "Hulk",
+    "Kermit"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "On me fête le 31 décembre.",
+    "Je porte le nom d'un pape du IVe siècle.",
+    "Ce soir-là, on attend les douze coups de minuit.",
+    "Je termine l'année et j'ouvre la nouvelle."
+   ],
+   "propositions": [
+    "La Saint-Sylvestre",
+    "La Saint-Jean",
+    "La Saint-Nicolas",
+    "La Saint-Valentin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-09",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Gribouille m'a enroulé partout autour du Père Noël.",
+    "Je suis un ruban fin et brillant.",
+    "Je frise quand on me fait glisser sur une lame de ciseaux.",
+    "Mon nom viendrait de Bois-le-Duc, une ville des Pays-Bas."
+   ],
+   "propositions": [
+    "Le bolduc",
+    "Le raphia",
+    "Le galon",
+    "Le lacet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-10",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je brille dans le ciel du soir ou du matin.",
+    "On m'appelle étoile, mais je suis une planète.",
+    "Après la Lune, je suis l'astre le plus brillant de la nuit.",
+    "On me surnomme « l'étoile du Berger »."
+   ],
+   "propositions": [
+    "Vénus",
+    "Mars",
+    "Jupiter",
+    "Sirius"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un ballet.",
+    "Ma musique est de Tchaïkovski.",
+    "J'ai été créé à Saint-Pétersbourg en 1892.",
+    "Mon héros est un jouet qui casse les noix."
+   ],
+   "propositions": [
+    "Casse-Noisette",
+    "Le Lac des cygnes",
+    "Giselle",
+    "Coppélia"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un conte publié en 1843.",
+    "Mon auteur est anglais : Charles Dickens.",
+    "Trois esprits rendent visite à un vieil avare.",
+    "Mon héros s'appelle Ebenezer Scrooge."
+   ],
+   "propositions": [
+    "Un chant de Noël",
+    "Oliver Twist",
+    "Les Misérables",
+    "Peter Pan"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "On me fête le 13 décembre.",
+    "En Suède, on me célèbre avec une couronne de bougies.",
+    "Une jeune fille en robe blanche mène le cortège.",
+    "Mon prénom vient du latin « lux », la lumière."
+   ],
+   "propositions": [
+    "Sainte Lucie",
+    "Sainte Catherine",
+    "Sainte Barbe",
+    "Sainte Geneviève"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "J'étais une fête de la Rome antique.",
+    "On me célébrait en décembre, autour du solstice.",
+    "Ce jour-là, on échangeait de petits cadeaux.",
+    "Je portais le nom du dieu Saturne."
+   ],
+   "propositions": [
+    "Les Saturnales",
+    "Les Lupercales",
+    "Les jeux Olympiques",
+    "Les Bacchanales"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je me suis passée pendant la Première Guerre mondiale.",
+    "C'était en décembre 1914, sur le front.",
+    "Des soldats des deux camps ont chanté et échangé des cadeaux.",
+    "Pendant quelques heures, on a cessé de se battre pour Noël."
+   ],
+   "propositions": [
+    "La trêve de Noël",
+    "L'armistice",
+    "Le traité de Versailles",
+    "La bataille de la Marne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un chant de Noël.",
+    "Je viens d'Allemagne.",
+    "Mon titre original est « O Tannenbaum ».",
+    "En français, je commence par « … roi des forêts »."
+   ],
+   "propositions": [
+    "Mon beau sapin",
+    "Douce nuit",
+    "Il est né le divin enfant",
+    "Vive le vent"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une ville de Gironde.",
+    "Les lettres au Père Noël arrivent chez moi.",
+    "Son secrétariat y répond aux enfants depuis 1967.",
+    "Je suis connue pour mes vins, près de Saint-Émilion."
+   ],
+   "propositions": [
+    "Libourne",
+    "Bordeaux",
+    "Arcachon",
+    "Périgueux"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Les druides me cueillaient avec une serpe d'or.",
+    "Je pousse sur les pommiers et les chênes, sans toucher le sol.",
+    "Mes baies sont blanches et collantes.",
+    "« Au … l'an neuf ! », criait-on autrefois."
+   ],
+   "propositions": [
+    "Le gui",
+    "Le houx",
+    "Le lierre",
+    "Le buis"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Gribouille voulait renvoyer le paquet dans un pays du Grand Nord.",
+    "Ma capitale est Helsinki.",
+    "On y trouve Rovaniemi, sur le cercle polaire.",
+    "Le Père Noël y reçoit des visiteurs toute l'année."
+   ],
+   "propositions": [
+    "La Finlande",
+    "La Norvège",
+    "L'Islande",
+    "Le Danemark"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis une ligne imaginaire.",
+    "Je passe à environ 66° de latitude nord.",
+    "Au-delà de moi, le soleil ne se couche pas au solstice d'été.",
+    "Le village du Père Noël, à Rovaniemi, est posé sur moi."
+   ],
+   "propositions": [
+    "Le cercle polaire arctique",
+    "L'équateur",
+    "Le tropique du Cancer",
+    "Le méridien de Greenwich"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-12",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je brille dans la maison en décembre.",
+    "Je suis longue et pleine de petites lumières.",
+    "On m'enroule autour du sapin.",
+    "Je suis une longue ficelle lumineuse."
+   ],
+   "propositions": [
+    "La guirlande",
+    "La corde à sauter",
+    "Le tuyau",
+    "L'écharpe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-13",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis ronde et brillante.",
+    "Je suis fragile : je peux casser si je tombe.",
+    "On m'accroche à une branche avec un petit fil.",
+    "Je suis une décoration pour le sapin."
+   ],
+   "propositions": [
+    "La boule de Noël",
+    "La balle",
+    "Le ballon",
+    "La bille"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-14",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me met aux pieds dans la maison.",
+    "Je suis tout doux.",
+    "Je garde tes pieds au chaud quand tu n'as pas tes chaussures.",
+    "Je suis une paire de pantoufles."
+   ],
+   "propositions": [
+    "Les chaussons",
+    "Les bottes",
+    "Les sandales",
+    "Les patins"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pc-15",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis presque la dernière décoration qu'on pose.",
+    "Je me tiens tout en haut, plus haut que toutes les boules.",
+    "J'ai plusieurs branches pointues, et je brille.",
+    "Je suis la décoration au sommet du sapin."
+   ],
+   "propositions": [
+    "L'étoile du sapin",
+    "La cloche",
+    "Le ruban",
+    "Le houx"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-11",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une vieille dame très gentille d'Italie.",
+    "Je passe dans la nuit du 5 au 6 janvier.",
+    "Je vole sur un balai.",
+    "J'apporte des bonbons aux enfants sages, dans leurs chaussettes."
+   ],
+   "propositions": [
+    "La Befana",
+    "La fée des dents",
+    "Mère Noël",
+    "La marraine bonne fée"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-12",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une date de l'hiver.",
+    "En Belgique, au Luxembourg et dans l'est de la France, les enfants m'attendent avec impatience.",
+    "Les enfants préparent une carotte pour l'âne.",
+    "C'est la fête de saint Nicolas."
+   ],
+   "propositions": [
+    "Le 6 décembre",
+    "Le 14 février",
+    "Le 1er mai",
+    "Le 31 octobre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-13",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un biscuit.",
+    "Je suis très croustillant et brun.",
+    "J'ai un parfum de cannelle et de caramel.",
+    "En Belgique, on me mange surtout autour de la Saint-Nicolas."
+   ],
+   "propositions": [
+    "Le spéculoos",
+    "Le sablé",
+    "Le macaron",
+    "Le palmier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pm-14",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Nous sommes de petits personnages de légende.",
+    "Nous avons de grandes oreilles pointues.",
+    "Nous travaillons à l'atelier du Père Noël.",
+    "Nous fabriquons les jouets, et nous portons un bonnet pointu."
+   ],
+   "propositions": [
+    "Les lutins",
+    "Les géants",
+    "Les sirènes",
+    "Les dragons"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-11",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un plat de fête du Québec.",
+    "Je suis une tourte ronde, avec une croûte dorée.",
+    "Mon intérieur contient de la viande hachée et des épices.",
+    "On me mange au réveillon de Noël, au Québec."
+   ],
+   "propositions": [
+    "La tourtière",
+    "La poutine",
+    "La quiche",
+    "Le pâté chinois"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-12",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une fête qui dure huit jours.",
+    "Je tombe en général en décembre.",
+    "On allume un chandelier à neuf branches, une bougie de plus chaque soir.",
+    "Les enfants jouent à la toupie, la dreidel."
+   ],
+   "propositions": [
+    "Hanoukka",
+    "Pâques",
+    "Diwali",
+    "Mardi gras"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-13",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une fête qui dure sept jours.",
+    "Je commence le 26 décembre.",
+    "Je célèbre la culture et les valeurs des Afro-Américains.",
+    "On allume sept bougies dans un candélabre appelé kinara."
+   ],
+   "propositions": [
+    "Kwanzaa",
+    "Hanoukka",
+    "Diwali",
+    "Noël"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-pt-14",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "On m'attend tous ensemble, à la fin de l'année.",
+    "On me compte un par un, les yeux sur l'horloge.",
+    "On trinque, on s'embrasse et on dit « bonne année ».",
+    "Je sonne douze fois à minuit, le 31 décembre."
+   ],
+   "propositions": [
+    "Les douze coups de minuit",
+    "Les trois coups du théâtre",
+    "Le coup de foudre",
+    "Le coup de sifflet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-11",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis cachée dans un gâteau.",
+    "Celui qui me trouve devient roi ou reine.",
+    "Je suis un petit objet en porcelaine.",
+    "On me trouve dans la galette de l'Épiphanie."
+   ],
+   "propositions": [
+    "La fève",
+    "La perle",
+    "Le bouton",
+    "Le pépin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-12",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un cercle végétal.",
+    "Je compte quatre bougies.",
+    "Une bougie de plus s'allume chaque dimanche avant Noël.",
+    "Je suis faite de branches de sapin, tressées, avec des bougies."
+   ],
+   "propositions": [
+    "La couronne de l'Avent",
+    "La couronne de laurier",
+    "La couronne des rois",
+    "Le bouquet de Noël"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-13",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis souvent servie au repas de fête.",
+    "Je suis un gros oiseau de ferme.",
+    "On me farcit volontiers aux marrons.",
+    "Je viens d'Amérique et je suis un plat de fête classique."
+   ],
+   "propositions": [
+    "La dinde",
+    "L'oie",
+    "Le chapon",
+    "Le canard"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-ch-14",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis une petite ville de l'est de la France.",
+    "Ma bibliothèque humaniste est célèbre.",
+    "Un texte de 1521 conservé chez moi est souvent considéré comme la plus ancienne mention d'un sapin de Noël.",
+    "Je me trouve en Alsace, entre Strasbourg et Colmar."
+   ],
+   "propositions": [
+    "Sélestat",
+    "Mulhouse",
+    "Obernai",
+    "Saverne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-11",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une ville de l'est de la France.",
+    "J'ai l'un des plus anciens marchés de Noël d'Europe, né en 1570.",
+    "Mon grand sapin trône place Kléber.",
+    "On m'a surnommée la capitale de Noël."
+   ],
+   "propositions": [
+    "Strasbourg",
+    "Metz",
+    "Nancy",
+    "Mulhouse"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une brioche.",
+    "Je suis une spécialité de Belgique.",
+    "Je ressemble à un petit bonhomme au ventre arrondi.",
+    "Mon nom change selon les villes : cougnolle ou cougnou."
+   ],
+   "propositions": [
+    "Le cougnou",
+    "Le kouglof",
+    "Le panettone",
+    "La galette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-13",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un compositeur français du XIXe siècle.",
+    "J'ai aussi écrit le ballet Giselle.",
+    "En 1847, j'ai composé « Minuit, chrétiens ».",
+    "Cette mélodie est chantée dans le monde entier chaque 24 décembre."
+   ],
+   "propositions": [
+    "Adolphe Adam",
+    "Hector Berlioz",
+    "Georges Bizet",
+    "Léo Delibes"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "noel-lg-14",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un compositeur allemand du baroque.",
+    "J'ai été cantor à l'église Saint-Thomas de Leipzig.",
+    "J'ai écrit un « Oratorio de Noël ».",
+    "J'ai aussi composé la Passion selon saint Matthieu et la Toccata et fugue en ré mineur."
+   ],
+   "propositions": [
+    "Jean-Sébastien Bach",
+    "Georg Friedrich Haendel",
+    "Antonio Vivaldi",
+    "Wolfgang Amadeus Mozart"
+   ],
+   "bonne": 0
+  }
+ ]
+}

@@ -1,0 +1,1626 @@
+{
+ "_lisezmoi": "Énigmes du Volcan des Gourmandises (carte des mondes), thème cuisine, desserts, fruits, épices, volcans (sans peur), spécialités gourmandes de France et du monde. 4 indices du plus vague au plus évident, 4 propositions ; la bonne réponse est toujours la première dans le fichier (« bonne »: 0) : l'appli les mélange à chaque partie. « boss »: true = coup final de Gloutonne la Dragonne. 12 étapes dont 3 énigmes : 9 énigmes d'étape et 2 de boss par niveau (le minimum, Enigme.minimumPourEtapes et Enigme.minimumBossParNiveau). Contrôle : test/domain/carte/enigmes_test.dart. Énigmes à faire juger (simplifications ou faits à revérifier) : volcan-pm-b02 (la guimauve « autrefois » faite avec la racine de la plante : vrai, mais à revérifier), volcan-pt-02 (puy de Dôme « endormi » : la Chaîne des Puys est dite endormie, non éteinte), volcan-pt-05 (la pizza Margherita nommée d'après la reine Marguerite : une tradition, dite « dit-on »), volcan-cm-01 (le Vésuve et Pompéi : à juger pour le ton, sans rien d'effrayant), volcan-cm-07 (« phare de la Méditerranée » : surnom courant du Stromboli), volcan-lf-01 (Mauna Loa plus grand volcan actif « par le volume »), volcan-lf-03 (cardamome « parmi les plus chères, après le safran et la vanille » : classement souvent cité), volcan-lf-b01 (l'âge du dragonnier d'Icod, mis au conditionnel), volcan-lf-b02 (la Sachertorte de 1832, mise au conditionnel).",
+ "monde": "volcan",
+ "enigmes": [
+  {
+   "id": "volcan-pc-01",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un fruit tout jaune quand je suis mûr.",
+    "Les singes adorent me manger.",
+    "Il faut m'éplucher avant de me croquer.",
+    "Je suis long et un peu courbé, comme un grand sourire."
+   ],
+   "propositions": [
+    "La banane",
+    "Le citron",
+    "La pomme",
+    "La poire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-02",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un petit fruit rouge qui pousse tout près du sol.",
+    "J'ai plein de petits grains sur la peau.",
+    "On me cueille au printemps et au début de l'été.",
+    "J'ai une petite collerette de feuilles vertes sur la tête."
+   ],
+   "propositions": [
+    "La fraise",
+    "La cerise",
+    "La tomate",
+    "La pomme"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-03",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me prépare pour un jour de fête.",
+    "On plante des bougies sur moi.",
+    "Tout le monde chante avant qu'on souffle les bougies.",
+    "On me partage en parts, une pour chacun, le jour où l'on a un an de plus."
+   ],
+   "propositions": [
+    "Le gâteau d'anniversaire",
+    "La soupe",
+    "Le pain",
+    "La salade"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-04",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je deviens très chaud dans la cuisine.",
+    "On ne m'ouvre jamais sans un grand pour aider.",
+    "C'est dans moi qu'on fait cuire les gâteaux et les tartes.",
+    "J'ai une porte avec une vitre pour regarder la cuisson."
+   ],
+   "propositions": [
+    "Le four",
+    "Le réfrigérateur",
+    "L'évier",
+    "Le grille-pain"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-05",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je pousse cachée sous la terre.",
+    "Je suis orange et toute longue.",
+    "Les lapins aiment bien me grignoter.",
+    "Le bonhomme de neige m'a souvent comme nez."
+   ],
+   "propositions": [
+    "La carotte",
+    "La pomme de terre",
+    "Le poireau",
+    "Le radis"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-06",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis une boisson toute blanche.",
+    "Les vaches en donnent.",
+    "On me verse sur les céréales du matin.",
+    "Avec moi, on fabrique le fromage, le beurre et les yaourts."
+   ],
+   "propositions": [
+    "Le lait",
+    "Le jus d'orange",
+    "L'eau",
+    "Le sirop"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-07",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis une montagne un peu spéciale.",
+    "Tout en haut, j'ai un grand trou qu'on appelle le cratère.",
+    "Parfois, de la fumée sort de mon sommet.",
+    "Quand je me réveille, une roche fondue, la lave, coule sur mes pentes."
+   ],
+   "propositions": [
+    "Le volcan",
+    "La colline",
+    "La falaise",
+    "Le glacier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-08",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis doux, collant et doré.",
+    "Des insectes me fabriquent avec le nectar des fleurs.",
+    "On me trouve dans les ruches.",
+    "Ce sont les abeilles qui me font."
+   ],
+   "propositions": [
+    "Le miel",
+    "La confiture",
+    "Le sirop",
+    "Le caramel"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-09",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je pousse sur un arbre, dans un verger.",
+    "Je peux être rouge, jaune ou verte.",
+    "On me croque, on me fait en compote ou en tarte.",
+    "Dans le conte, Blanche-Neige en croque une."
+   ],
+   "propositions": [
+    "La pomme",
+    "La poire",
+    "La pêche",
+    "L'abricot"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-b01",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Dans les contes, je suis une créature qui a des ailes.",
+    "Mon corps est couvert d'écailles.",
+    "On raconte que je peux souffler du feu.",
+    "Au Nouvel An chinois, on me fait danser dans les rues, en grand défilé."
+   ],
+   "propositions": [
+    "Le dragon",
+    "La licorne",
+    "La sirène",
+    "Le dinosaure"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-b02",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je travaille très tôt le matin.",
+    "Je fabrique des gâteaux, des tartes et des éclairs.",
+    "Je porte souvent une grande toque blanche.",
+    "Ma vitrine est pleine de desserts de toutes les couleurs."
+   ],
+   "propositions": [
+    "Le pâtissier",
+    "Le boucher",
+    "Le fleuriste",
+    "Le facteur"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-01",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis toute fine et toute ronde.",
+    "On me fait sauter dans la poêle.",
+    "En France, on me mange beaucoup à la Chandeleur, le 2 février.",
+    "En Bretagne, je suis sucrée ; salée et au sarrasin, on m'appelle galette."
+   ],
+   "propositions": [
+    "La crêpe",
+    "La gaufre",
+    "La brioche",
+    "Le croissant"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-02",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je viens d'une fleur, une orchidée.",
+    "On me vend en longues gousses noires.",
+    "Je parfume les crèmes, les glaces et les gâteaux.",
+    "Madagascar est l'un de mes plus grands producteurs."
+   ],
+   "propositions": [
+    "La vanille",
+    "La cannelle",
+    "Le safran",
+    "La menthe"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-03",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je pousse dans des cabosses, sur un arbre des pays chauds.",
+    "Je suis une graine bien amère quand on me goûte crue.",
+    "Une fois grillée et broyée, je donne une pâte toute brune.",
+    "Sans moi, pas de chocolat !"
+   ],
+   "propositions": [
+    "La fève de cacao",
+    "Le grain de café",
+    "La noisette",
+    "L'amande"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-04",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une roche fondue, très très chaude.",
+    "Je sors d'un volcan quand il entre en éruption.",
+    "En refroidissant, je deviens une pierre bien dure.",
+    "Sous la terre, on m'appelle le magma."
+   ],
+   "propositions": [
+    "La lave",
+    "Le sable",
+    "La boue",
+    "La glace"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-05",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une pâte feuilletée, souvent garnie de frangipane.",
+    "On me partage en janvier, pour l'Épiphanie.",
+    "Une petite fève se cache dans une de mes parts.",
+    "Celui qui trouve la fève porte une couronne."
+   ],
+   "propositions": [
+    "La galette des rois",
+    "La bûche de Noël",
+    "Le far breton",
+    "La tarte Tatin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-06",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un agrume.",
+    "Je suis jaune et très acide.",
+    "On me presse pour faire la citronnade.",
+    "Une goutte de mon jus empêche la pomme coupée de noircir trop vite."
+   ],
+   "propositions": [
+    "Le citron",
+    "L'orange",
+    "Le pamplemousse",
+    "La mandarine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-07",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une viennoiserie.",
+    "Ma forme rappelle une lune qui n'est pas pleine.",
+    "Je suis fait d'une pâte feuilletée au beurre.",
+    "Au petit-déjeuner, on me trempe parfois dans un bol de lait."
+   ],
+   "propositions": [
+    "Le croissant",
+    "Le pain au chocolat",
+    "La brioche",
+    "La baguette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-08",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis fait à partir de grains de maïs.",
+    "Quand on me chauffe, je gonfle et j'éclate : pop !",
+    "Je deviens blanc et léger comme un petit nuage.",
+    "On me grignote souvent au cinéma."
+   ],
+   "propositions": [
+    "Le pop-corn",
+    "Les chips",
+    "Les cacahuètes",
+    "Les bonbons"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-09",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une épice qui vient de l'écorce d'un arbre.",
+    "On me vend en petits bâtons tout roulés.",
+    "Je parfume la compote de pommes et le riz au lait.",
+    "Je sens bon dans les biscuits de Noël et le pain d'épices."
+   ],
+   "propositions": [
+    "La cannelle",
+    "Le poivre",
+    "La vanille",
+    "Le clou de girofle"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-b01",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis le plus grand lézard du monde.",
+    "Je vis sur quelques îles d'Indonésie.",
+    "Je peux mesurer environ 3 mètres de long.",
+    "On m'appelle « dragon », mais je ne crache pas de feu !"
+   ],
+   "propositions": [
+    "Le dragon de Komodo",
+    "L'iguane",
+    "Le caméléon",
+    "Le crocodile"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-b02",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis toute douce et toute moelleuse.",
+    "On me fait parfois griller au bout d'un bâton, au feu de camp, avec un adulte.",
+    "J'existe en rose et en blanc.",
+    "Mon nom est aussi celui d'une plante : autrefois, on me fabriquait avec sa racine."
+   ],
+   "propositions": [
+    "La guimauve",
+    "La réglisse",
+    "Le nougat",
+    "La meringue"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-01",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis l'un des volcans les plus actifs du monde.",
+    "Je me trouve sur une île française de l'océan Indien.",
+    "Mon nom fait penser à un four très chaud.",
+    "On vient me voir à La Réunion, où mes éruptions attirent les curieux."
+   ],
+   "propositions": [
+    "Le piton de la Fournaise",
+    "L'Etna",
+    "Le Vésuve",
+    "Le puy de Dôme"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-02",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un volcan endormi d'Auvergne.",
+    "Je fais partie de la Chaîne des Puys, inscrite au patrimoine mondial de l'Unesco.",
+    "Un petit train à crémaillère grimpe jusqu'à mon sommet.",
+    "Je domine la ville de Clermont-Ferrand."
+   ],
+   "propositions": [
+    "Le puy de Dôme",
+    "Le mont Ventoux",
+    "Le mont Blanc",
+    "Le Vésuve"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-03",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis l'épice la plus chère du monde.",
+    "Je viens des filaments rouges d'une fleur, un crocus.",
+    "Il faut des milliers de fleurs pour obtenir un tout petit peu de moi.",
+    "Je donne sa couleur jaune-orangé à la paella."
+   ],
+   "propositions": [
+    "Le safran",
+    "Le curcuma",
+    "Le paprika",
+    "Le cumin"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-04",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une tarte qu'on cuit à l'envers.",
+    "Mes pommes caramélisent dans le fond du moule.",
+    "On me retourne au moment de me servir.",
+    "Mon nom vient de deux sœurs qui tenaient un hôtel en Sologne."
+   ],
+   "propositions": [
+    "La tarte Tatin",
+    "Le clafoutis",
+    "Le far breton",
+    "La tarte au citron"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-05",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis née en Italie, à Naples.",
+    "Je suis une pâte ronde et fine, cuite au four.",
+    "Une de mes recettes porte, dit-on, le nom d'une reine : tomate, mozzarella et basilic.",
+    "Ma recette Margherita a les couleurs du drapeau italien."
+   ],
+   "propositions": [
+    "La pizza",
+    "Les lasagnes",
+    "Le risotto",
+    "La focaccia"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-06",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je viens du Japon.",
+    "Je suis fait de riz vinaigré.",
+    "On me garnit souvent de poisson cru ou de légumes.",
+    "On me mange avec des baguettes, parfois trempé dans la sauce soja."
+   ],
+   "propositions": [
+    "Le sushi",
+    "Le nem",
+    "Le taco",
+    "Le bagel"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-07",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis une grande plante qui ressemble à un roseau.",
+    "Je pousse dans les pays chauds, comme aux Antilles ou à La Réunion.",
+    "Dans ma tige, il y a un jus très sucré.",
+    "On me broie pour fabriquer du sucre roux."
+   ],
+   "propositions": [
+    "La canne à sucre",
+    "Le bambou",
+    "La betterave",
+    "Le maïs"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-08",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un jet d'eau chaude qui jaillit du sol.",
+    "Je jaillis de temps en temps, parfois à intervalles assez réguliers.",
+    "On me trouve dans des régions volcaniques, comme l'Islande ou le parc de Yellowstone.",
+    "Old Faithful est l'un des plus célèbres d'entre nous."
+   ],
+   "propositions": [
+    "Le geyser",
+    "La cascade",
+    "La source",
+    "Le torrent"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-09",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un plat de légumes mijotés.",
+    "Je viens de Provence, dans le sud de la France.",
+    "On me prépare avec des courgettes, des aubergines, des poivrons et des tomates.",
+    "Un film d'animation où un rat devient cuisinier porte mon nom."
+   ],
+   "propositions": [
+    "La ratatouille",
+    "Le gratin dauphinois",
+    "La bouillabaisse",
+    "Le cassoulet"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-b01",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis le plus haut volcan actif d'Italie.",
+    "Je me trouve sur une grande île de la Méditerranée.",
+    "Je suis très souvent en éruption.",
+    "Je domine la ville de Catane, en Sicile."
+   ],
+   "propositions": [
+    "L'Etna",
+    "Le Vésuve",
+    "Le Stromboli",
+    "Le Vulcano"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-b02",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je suis un petit gâteau rond à la poudre d'amande et au blanc d'œuf.",
+    "J'ai deux coques qui enferment une garniture crémeuse.",
+    "J'existe dans toutes les couleurs, de la pistache à la framboise.",
+    "On me voit en pyramides dans les vitrines des pâtisseries parisiennes."
+   ],
+   "propositions": [
+    "Le macaron",
+    "La meringue",
+    "Le chou à la crème",
+    "Le financier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-01",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je me trouve en Italie, au bord d'une grande baie.",
+    "En l'an 79, mes cendres ont recouvert plusieurs villes romaines.",
+    "Grâce à elles, Pompéi et Herculanum nous racontent la vie des Romains.",
+    "Je domine la ville de Naples."
+   ],
+   "propositions": [
+    "Le Vésuve",
+    "L'Etna",
+    "Le Stromboli",
+    "Le Krakatoa"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-02",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un fromage au lait de brebis.",
+    "Des moisissures bleues forment des veines en moi.",
+    "Je dois m'affiner dans des caves naturelles d'un village de l'Aveyron.",
+    "Je porte le nom de ce village : Roquefort-sur-Soulzon."
+   ],
+   "propositions": [
+    "Le roquefort",
+    "Le camembert",
+    "Le comté",
+    "Le brie"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-03",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un rhizome de la même famille que le gingembre.",
+    "Séché et réduit en poudre, je suis d'un jaune-orangé très vif.",
+    "Je donne sa couleur à de nombreux currys indiens.",
+    "On m'appelle parfois « safran des Indes »."
+   ],
+   "propositions": [
+    "Le curcuma",
+    "Le gingembre",
+    "Le safran",
+    "Le paprika"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-04",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une spécialité bretonne.",
+    "Mon nom veut dire « gâteau au beurre » en breton.",
+    "Je suis fait de pâte à pain, de beaucoup de beurre et de sucre.",
+    "Je suis né à Douarnenez, dans le Finistère."
+   ],
+   "propositions": [
+    "Le kouign-amann",
+    "Le far breton",
+    "Le gâteau basque",
+    "Le canelé"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-05",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un petit gâteau à la croûte caramélisée et au cœur moelleux.",
+    "Je suis parfumé à la vanille.",
+    "On me cuit dans un petit moule en cuivre à cannelures.",
+    "Je suis la grande spécialité de Bordeaux."
+   ],
+   "propositions": [
+    "Le canelé",
+    "Le financier",
+    "La madeleine",
+    "Le baba"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-06",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une épice rouge du Pays basque.",
+    "Je bénéficie d'une appellation d'origine protégée.",
+    "À l'automne, on me fait sécher en guirlandes sur les façades des maisons.",
+    "Je porte le nom d'un village des Pyrénées-Atlantiques."
+   ],
+   "propositions": [
+    "Le piment d'Espelette",
+    "Le paprika",
+    "Le poivre de Cayenne",
+    "Le safran"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-07",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un volcan qui forme une île, au nord de la Sicile.",
+    "Je fais de petites éruptions très régulières depuis des siècles.",
+    "On me surnomme « le phare de la Méditerranée ».",
+    "Un type d'éruption porte mon nom : on la dit « strombolienne »."
+   ],
+   "propositions": [
+    "Le Stromboli",
+    "Le Vésuve",
+    "L'Etna",
+    "Le Vulcano"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-08",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une confiserie blanche et tendre.",
+    "Je suis fait de miel, de blanc d'œuf et d'amandes.",
+    "On me fabrique depuis longtemps dans une ville de la Drôme.",
+    "Je suis la grande spécialité de Montélimar."
+   ],
+   "propositions": [
+    "Le nougat",
+    "Le calisson",
+    "La praline",
+    "Le berlingot"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-09",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une épice en poudre rouge.",
+    "On m'obtient en séchant et en broyant des piments doux ou des poivrons.",
+    "Je suis un ingrédient essentiel du goulasch.",
+    "La Hongrie est très fière de moi."
+   ],
+   "propositions": [
+    "Le paprika",
+    "Le cumin",
+    "La muscade",
+    "Le curcuma"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-b01",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Mon drapeau représente un dragon rouge.",
+    "Je fais partie du Royaume-Uni.",
+    "Ma capitale est Cardiff.",
+    "On y parle anglais et une langue celtique, le gallois."
+   ],
+   "propositions": [
+    "Le pays de Galles",
+    "L'Écosse",
+    "L'Irlande",
+    "La Bretagne"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-b02",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Les Aztèques me buvaient en boisson amère et épicée.",
+    "Les Espagnols m'ont rapporté d'Amérique en Europe au XVIe siècle.",
+    "En France, Bayonne a été l'une des premières villes à me travailler.",
+    "Je peux être noir, au lait ou blanc."
+   ],
+   "propositions": [
+    "Le chocolat",
+    "Le café",
+    "Le thé",
+    "La vanille"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-01",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis, par le volume, le plus grand volcan actif de la Terre.",
+    "Je me trouve sur la grande île d'Hawaï.",
+    "Mon nom signifie « longue montagne » en hawaïen.",
+    "Je suis le voisin du Mauna Kea, célèbre pour ses observatoires."
+   ],
+   "propositions": [
+    "Le Mauna Loa",
+    "Le Kilauea",
+    "Le Fuji",
+    "L'Etna"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-02",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une pâtisserie en forme de couronne.",
+    "Je suis faite de pâte à choux et garnie de crème pralinée.",
+    "J'ai été créée en 1910 en hommage à une course cycliste.",
+    "Ma forme rappelle une roue de vélo."
+   ],
+   "propositions": [
+    "Le paris-brest",
+    "Le saint-honoré",
+    "La religieuse",
+    "Le mille-feuille"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-03",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une épice de la même famille que le gingembre.",
+    "Mes graines noires se cachent dans de petites capsules vertes.",
+    "En Scandinavie, je parfume les brioches ; au Moyen-Orient, le café.",
+    "On me compte parmi les épices les plus chères, après le safran et la vanille."
+   ],
+   "propositions": [
+    "La cardamome",
+    "La badiane",
+    "Le cumin",
+    "Le fenugrec"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-04",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un dessert de meringue, croustillante dehors et moelleuse dedans.",
+    "Je suis garnie de crème fouettée et de fruits frais.",
+    "Je porte le nom d'une célèbre danseuse étoile russe.",
+    "L'Australie et la Nouvelle-Zélande se disputent mon invention."
+   ],
+   "propositions": [
+    "La pavlova",
+    "L'île flottante",
+    "Le vacherin",
+    "La charlotte"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-05",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un volcan endormi aux trois cônes : Kibo, Mawenzi et Shira.",
+    "Mon plus haut point s'appelle Uhuru Peak.",
+    "Je me trouve en Tanzanie, près de la frontière du Kenya.",
+    "Je suis le plus haut sommet d'Afrique."
+   ],
+   "propositions": [
+    "Le Kilimandjaro",
+    "Le mont Kenya",
+    "Le mont Cameroun",
+    "Le mont Elgon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-06",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis fait de fines feuilles de pâte superposées.",
+    "Entre elles, on glisse des noix, des pistaches ou des amandes hachées.",
+    "Après la cuisson, on m'arrose de sirop ou de miel.",
+    "On me déguste en Turquie, en Grèce et dans tout le Moyen-Orient."
+   ],
+   "propositions": [
+    "Le baklava",
+    "Le loukoum",
+    "Le halva",
+    "Le strudel"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-07",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une roche noire et brillante comme du verre.",
+    "Je me forme quand une lave refroidit très vite.",
+    "Mes éclats sont si tranchants que les peuples de la préhistoire en faisaient des outils.",
+    "On m'appelle parfois « verre volcanique »."
+   ],
+   "propositions": [
+    "L'obsidienne",
+    "Le basalte",
+    "La pierre ponce",
+    "Le granite"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-08",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une brioche en forme de haute couronne.",
+    "On me cuit dans un moule en terre cuite, à cheminée et aux bords torsadés.",
+    "Je contiens des raisins secs et des amandes.",
+    "Je suis une spécialité de l'Alsace."
+   ],
+   "propositions": [
+    "Le kouglof",
+    "Le baba",
+    "Le panettone",
+    "Le stollen"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-09",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis une plante de la famille du chou et de la moutarde.",
+    "Je pousse au bord de ruisseaux frais, dans les montagnes du Japon.",
+    "On râpe ma tige pour obtenir une pâte verte très piquante.",
+    "On me sert avec les sushis."
+   ],
+   "propositions": [
+    "Le wasabi",
+    "Le gingembre",
+    "Le raifort",
+    "Le shiso"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-b01",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un arbre étrange, au tronc épais et aux branches en ombrelle.",
+    "Je pousse notamment aux îles Canaries.",
+    "L'un d'entre nous, à Icod de los Vinos, aurait plusieurs siècles.",
+    "Ma sève rouge sombre porte le nom de « sang-de-dragon »."
+   ],
+   "propositions": [
+    "Le dragonnier",
+    "Le baobab",
+    "Le palmier",
+    "L'olivier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-b02",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un gâteau au chocolat né à Vienne.",
+    "Une fine couche de confiture d'abricot se cache sous mon glaçage.",
+    "J'aurais été créée en 1832 par un apprenti de 16 ans.",
+    "Je porte le nom de cet apprenti, Franz Sacher."
+   ],
+   "propositions": [
+    "La Sachertorte",
+    "La forêt-noire",
+    "Le strudel",
+    "La linzertorte"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-10",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un petit fruit rond.",
+    "J'ai une longue queue.",
+    "Je suis rouge et j'ai un noyau.",
+    "On me met sur le gâteau, et on me croque avec ma queue."
+   ],
+   "propositions": [
+    "La cerise",
+    "La prune",
+    "La groseille",
+    "La framboise"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-11",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis un fruit.",
+    "Ma peau est épaisse ; dedans, il y a des quartiers.",
+    "Je suis de la même couleur que mon nom.",
+    "Je suis ronde, et on boit mon jus le matin."
+   ],
+   "propositions": [
+    "L'orange",
+    "Le citron",
+    "La pomme",
+    "La poire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-12",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "On me prépare le matin.",
+    "Je suis une tranche de pain.",
+    "On me recouvre de beurre, de confiture ou de chocolat.",
+    "Je suis du pain avec quelque chose de bon dessus."
+   ],
+   "propositions": [
+    "La tartine",
+    "La soupe",
+    "La pizza",
+    "Le steak"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-13",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis douce et sucrée.",
+    "On me mange à la cuillère.",
+    "Je suis faite de fruits cuits et écrasés.",
+    "Je suis de la purée de pomme, souvent dans une gourde."
+   ],
+   "propositions": [
+    "La compote",
+    "La soupe",
+    "Le yaourt",
+    "Le riz"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-14",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis vert et tout rond.",
+    "Je vis à plusieurs, bien rangé.",
+    "Quand on ouvre ma maison, je roule dans l'assiette.",
+    "Mes frères et moi dormons dans une cosse."
+   ],
+   "propositions": [
+    "Les petits pois",
+    "Les haricots",
+    "Les olives",
+    "Les raisins"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-15",
+   "niveau": "petitCurieux",
+   "boss": false,
+   "indices": [
+    "Je suis très grosse et orange.",
+    "Je pousse au ras du sol dans les champs.",
+    "En automne, on me creuse pour y mettre une bougie.",
+    "Cendrillon voyage dans un carrosse fait avec moi."
+   ],
+   "propositions": [
+    "La citrouille",
+    "Le melon",
+    "La tomate",
+    "Le concombre"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pc-b03",
+   "niveau": "petitCurieux",
+   "boss": true,
+   "indices": [
+    "Je suis froide et sucrée.",
+    "Je fonds si tu me laisses au soleil.",
+    "On me mange en boule dans un cornet.",
+    "Je viens en parfums : vanille, fraise, chocolat."
+   ],
+   "propositions": [
+    "La glace",
+    "La soupe",
+    "Le pain",
+    "Le fromage"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-10",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un volcan d'Asie du Sud-Est.",
+    "Mon éruption de 1883 s'est entendue à des milliers de kilomètres.",
+    "Je me trouve en Indonésie, dans le détroit de la Sonde.",
+    "Je suis entre Java et Sumatra."
+   ],
+   "propositions": [
+    "Le Krakatoa",
+    "Le Fuji",
+    "Le mont Saint-Helens",
+    "Le Vésuve"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-11",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une ville romaine d'autrefois.",
+    "On me visite aujourd'hui comme un musée en plein air.",
+    "J'ai été recouverte de cendres il y a presque deux mille ans.",
+    "Le Vésuve veille sur moi : on y voit encore des rues, des fresques et des boulangeries."
+   ],
+   "propositions": [
+    "Pompéi",
+    "Rome",
+    "Athènes",
+    "Carthage"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-12",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis une boisson épaisse.",
+    "Je suis faite de fruits mixés.",
+    "On me sert avec une paille.",
+    "Je mélange souvent banane, fraise et yaourt, dans un blender."
+   ],
+   "propositions": [
+    "Le smoothie",
+    "Le sirop",
+    "Le thé glacé",
+    "Le soda"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-13",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un ustensile de cuisine.",
+    "J'ai un long manche et un grand creux.",
+    "On me plonge dans la marmite.",
+    "Je sers à servir la soupe."
+   ],
+   "propositions": [
+    "La louche",
+    "La spatule",
+    "Le fouet",
+    "L'écumoire"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-14",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je suis un ustensile de cuisine.",
+    "Mes fils de métal forment une cage.",
+    "On m'agite pour faire mousser.",
+    "Je bats les blancs en neige, les œufs et la crème."
+   ],
+   "propositions": [
+    "Le fouet",
+    "La passoire",
+    "L'économe",
+    "Le rouleau"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-15",
+   "niveau": "petitMalin",
+   "boss": false,
+   "indices": [
+    "Je pétille dans le verre.",
+    "Je suis faite de citron, d'eau gazeuse et de sucre.",
+    "On me boit bien fraîche l'été.",
+    "Je suis une boisson jaune et acidulée."
+   ],
+   "propositions": [
+    "La limonade",
+    "Le café",
+    "Le lait",
+    "Le jus de tomate"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pm-b03",
+   "niveau": "petitMalin",
+   "boss": true,
+   "indices": [
+    "Je suis un creux en forme d'entonnoir.",
+    "Je me trouve tout en haut d'un volcan.",
+    "C'est par moi que la lave et les gaz sortent.",
+    "Quand je suis rempli d'eau, je forme parfois un lac."
+   ],
+   "propositions": [
+    "Le cratère",
+    "Le glacier",
+    "La falaise",
+    "La grotte"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-10",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un plat québécois.",
+    "On me sert dans une barquette, avec une fourchette.",
+    "Je mêle frites, sauce brune et fromage en grains.",
+    "Le fromage en grains « couine » sous la dent."
+   ],
+   "propositions": [
+    "La poutine",
+    "La tartiflette",
+    "Le cassoulet",
+    "Le waterzooi"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-11",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "On me fait cuire entre deux plaques de fer.",
+    "J'ai des petits carrés creux pour garder la garniture.",
+    "On me sert chaude avec du sucre glace, de la chantilly ou du chocolat.",
+    "Je suis une spécialité belge."
+   ],
+   "propositions": [
+    "La gaufre",
+    "Le beignet",
+    "Le pancake",
+    "Le flan"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-12",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un plat de pommes de terre.",
+    "On me fait dorer à la poêle jusqu'à ce que je sois croustillant.",
+    "Je suis une galette de pommes de terre râpées.",
+    "Je suis une spécialité de Suisse alémanique."
+   ],
+   "propositions": [
+    "Le rösti",
+    "Le gratin dauphinois",
+    "La purée",
+    "Les pommes dauphine"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-13",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis un plat d'Afrique du Nord.",
+    "Je suis fait de petites graines de semoule.",
+    "On me cuit à la vapeur.",
+    "On me sert avec des légumes, de la viande et un bouillon épicé."
+   ],
+   "propositions": [
+    "Le couscous",
+    "Le taboulé",
+    "Le riz",
+    "Le boulgour"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-14",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je viens du Mexique.",
+    "Je suis une préparation verte et onctueuse.",
+    "Je suis faite d'avocat écrasé, de citron vert et de coriandre.",
+    "On me trempe avec des chips de maïs."
+   ],
+   "propositions": [
+    "Le guacamole",
+    "La salsa",
+    "Le houmous",
+    "Le pesto"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-15",
+   "niveau": "pilierDeTable",
+   "boss": false,
+   "indices": [
+    "Je suis à la fois un plat et le récipient qui sert à le cuire.",
+    "Mon couvercle a la forme d'un cône.",
+    "On me prépare lentement, avec de la viande, des légumes et des épices.",
+    "Je suis un plat du Maroc, de l'Algérie et de la Tunisie."
+   ],
+   "propositions": [
+    "Le tajine",
+    "Le wok",
+    "La cocotte",
+    "Le couscoussier"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-pt-b03",
+   "niveau": "pilierDeTable",
+   "boss": true,
+   "indices": [
+    "Je viens de la région de Valence, en Espagne.",
+    "On me cuit dans une grande poêle plate et ronde.",
+    "Je suis un plat de riz coloré avec du safran.",
+    "On y met parfois des fruits de mer, du poulet et des haricots."
+   ],
+   "propositions": [
+    "La paella",
+    "Le risotto",
+    "Le jambalaya",
+    "Le biryani"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-10",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un fromage de brebis, parfois mêlé de chèvre.",
+    "Je suis conservée dans de la saumure.",
+    "On me met dans la salade grecque.",
+    "Je suis blanche, friable et salée, originaire de Grèce."
+   ],
+   "propositions": [
+    "La feta",
+    "La mozzarella",
+    "Le cheddar",
+    "Le gouda"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-11",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis un fromage frais à pâte filée.",
+    "Je viens d'Italie, à l'origine du lait de bufflonne.",
+    "On me trouve sur la pizza Margherita.",
+    "Je fonds et je file sous la dent."
+   ],
+   "propositions": [
+    "La mozzarella",
+    "La ricotta",
+    "Le parmesan",
+    "Le gorgonzola"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-12",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une sauce de base.",
+    "On me prépare avec du beurre, de la farine et du lait.",
+    "Je nappe les lasagnes et le gratin.",
+    "Je suis une « sauce blanche »."
+   ],
+   "propositions": [
+    "La béchamel",
+    "La mayonnaise",
+    "La vinaigrette",
+    "La sauce tomate"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-13",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une émulsion.",
+    "On me prépare avec un jaune d'œuf, de l'huile et un peu de vinaigre.",
+    "On me bat au fouet, goutte à goutte, pour que je prenne.",
+    "On me sert avec les frites ou les œufs durs."
+   ],
+   "propositions": [
+    "La mayonnaise",
+    "Le ketchup",
+    "La béchamel",
+    "La vinaigrette"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-14",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Je suis une technique de cuisine spectaculaire.",
+    "On m'utilise avec de l'alcool chauffé.",
+    "Une flamme apparaît au-dessus de la poêle, puis s'éteint vite.",
+    "Les crêpes Suzette sont des desserts « flambés »."
+   ],
+   "propositions": [
+    "Le flambage",
+    "Le pochage",
+    "Le braisage",
+    "La friture"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-15",
+   "niveau": "championDeLaMaison",
+   "boss": false,
+   "indices": [
+    "Mon odeur est très forte : certains l'adorent, d'autres la détestent.",
+    "Je suis un gros fruit couvert de piquants, d'Asie du Sud-Est.",
+    "On m'interdit dans certains hôtels et transports à cause de mon odeur.",
+    "On me surnomme le « roi des fruits »."
+   ],
+   "propositions": [
+    "Le durian",
+    "Le litchi",
+    "La papaye",
+    "L'ananas"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-cm-b03",
+   "niveau": "championDeLaMaison",
+   "boss": true,
+   "indices": [
+    "Je suis un fromage au lait de vache, à pâte molle.",
+    "Je suis né en Normandie, dans un village.",
+    "Ma croûte est blanche et duveteuse, et on me vend dans une boîte ronde en bois.",
+    "Marie Harel m'aurait mis au point en 1791, dit-on."
+   ],
+   "propositions": [
+    "Le camembert",
+    "Le brie",
+    "Le munster",
+    "Le reblochon"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-10",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un volcan des Petites Antilles.",
+    "Je domine le sud de la Basse-Terre.",
+    "Mon nom évoque l'odeur du soufre.",
+    "Je suis le point culminant de la Guadeloupe, à 1 467 m."
+   ],
+   "propositions": [
+    "La Soufrière",
+    "La montagne Pelée",
+    "Le Karthala",
+    "Le piton de la Fournaise"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-11",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un volcan des Antilles françaises.",
+    "Mon éruption de 1902 a bouleversé la ville de Saint-Pierre.",
+    "Mon sommet culmine à environ 1 400 m.",
+    "Je suis le volcan de la Martinique."
+   ],
+   "propositions": [
+    "La montagne Pelée",
+    "La Soufrière",
+    "Le Karthala",
+    "Le piton des Neiges"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-12",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un volcan actif de l'océan Indien.",
+    "Je suis le point culminant d'un archipel francophone.",
+    "Je domine la Grande Comore.",
+    "Moroni, la capitale, est à mes pieds."
+   ],
+   "propositions": [
+    "Le Karthala",
+    "Le piton de la Fournaise",
+    "Le Nyiragongo",
+    "L'Etna"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-13",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un volcan éteint.",
+    "Je suis le plus haut sommet d'une île française de l'océan Indien.",
+    "Mon altitude est d'environ 3 070 m.",
+    "Mon voisin, plus jeune, est le piton de la Fournaise."
+   ],
+   "propositions": [
+    "Le piton des Neiges",
+    "La Soufrière",
+    "La montagne Pelée",
+    "Le Karthala"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-14",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un dessert de pâtissier.",
+    "Je suis fait de couches très fines de pâte feuilletée.",
+    "Entre elles, il y a de la crème pâtissière.",
+    "Mon nom évoque des « mille feuilles »."
+   ],
+   "propositions": [
+    "Le millefeuille",
+    "L'éclair",
+    "Le saint-honoré",
+    "Le religieux"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-15",
+   "niveau": "legendeDeLaFamille",
+   "boss": false,
+   "indices": [
+    "Je suis un gâteau de pâtissier.",
+    "J'ai de fines couches de biscuit imbibé de café.",
+    "Entre elles : crème au beurre au café et ganache au chocolat.",
+    "Je suis nappé de chocolat, et mon nom évoque un théâtre de Paris."
+   ],
+   "propositions": [
+    "L'opéra",
+    "Le Forêt-Noire",
+    "Le fraisier",
+    "Le tiramisu"
+   ],
+   "bonne": 0
+  },
+  {
+   "id": "volcan-lf-b03",
+   "niveau": "legendeDeLaFamille",
+   "boss": true,
+   "indices": [
+    "Je suis un entremets du XIXe siècle.",
+    "Mon nom est celui du saint patron des boulangers et des pâtissiers.",
+    "Sur ma base de pâte feuilletée, j'ai une couronne de choux caramélisés.",
+    "Je suis garni de crème Chiboust et de chantilly."
+   ],
+   "propositions": [
+    "Le Saint-Honoré",
+    "Le Forêt-Noire",
+    "Le baba au rhum",
+    "Le religieux"
+   ],
+   "bonne": 0
+  }
+ ]
+}

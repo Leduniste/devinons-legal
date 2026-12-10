@@ -1,0 +1,2058 @@
+[
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle soupe préfères-tu ?",
+    "devinette": "Quelle soupe préfère {nom} ?",
+    "propositions": [
+      "Tomate",
+      "Carotte",
+      "Poireau",
+      "Champignon"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle sorte de pâtes préfères-tu ?",
+    "devinette": "Quelle sorte de pâtes préfère {nom} ?",
+    "propositions": [
+      "Spaghettis",
+      "Coquillettes",
+      "Macaronis",
+      "Papillons"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Comment aimes-tu les œufs ?",
+    "devinette": "Comment aime {nom} les œufs ?",
+    "propositions": [
+      "Au plat",
+      "Brouillés",
+      "À la coque",
+      "En omelette"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle sauce préfères-tu avec les frites ?",
+    "devinette": "Quelle sauce préfère {nom} avec les frites ?",
+    "propositions": [
+      "Ketchup",
+      "Mayonnaise",
+      "Moutarde",
+      "Aucune sauce"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle tartine préfères-tu au petit-déjeuner ?",
+    "devinette": "Quelle tartine préfère {nom} au petit-déjeuner ?",
+    "propositions": [
+      "Au beurre",
+      "À la confiture",
+      "Au chocolat",
+      "Au miel"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel gâteau d'anniversaire préfères-tu ?",
+    "devinette": "Quel gâteau d'anniversaire préfère {nom} ?",
+    "propositions": [
+      "Au chocolat",
+      "Aux fruits",
+      "À la crème",
+      "Au yaourt"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel biscuit préfères-tu ?",
+    "devinette": "Quel biscuit préfère {nom} ?",
+    "propositions": [
+      "Au chocolat",
+      "Au beurre",
+      "À la cannelle",
+      "À l'avoine"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle pomme de terre préfères-tu ?",
+    "devinette": "Quelle pomme de terre préfère {nom} ?",
+    "propositions": [
+      "Les frites",
+      "En purée",
+      "Au four",
+      "Sautée"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel plat de fête te fait le plus envie ?",
+    "devinette": "Quel plat de fête fait le plus envie à {nom} ?",
+    "propositions": [
+      "Un rôti",
+      "Une grande salade",
+      "Un gratin",
+      "Des petits fours"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle salade préfères-tu ?",
+    "devinette": "Quelle salade préfère {nom} ?",
+    "propositions": [
+      "De tomates",
+      "De fruits",
+      "De pâtes",
+      "De riz"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel plat d'ailleurs aimerais-tu goûter ?",
+    "devinette": "Quel plat d'ailleurs aimerait goûter {nom} ?",
+    "propositions": [
+      "Des sushis",
+      "Un couscous",
+      "Des tacos",
+      "Une paella"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel fruit aimes-tu manger l'été ?",
+    "devinette": "Quel fruit aime {nom} manger l'été ?",
+    "propositions": [
+      "La pastèque",
+      "La pêche",
+      "Le raisin",
+      "La cerise"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel jus de fruit préfères-tu ?",
+    "devinette": "Quel jus de fruit préfère {nom} ?",
+    "propositions": [
+      "Orange",
+      "Pomme",
+      "Raisin",
+      "Ananas"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Que bois-tu quand il fait très chaud ?",
+    "devinette": "Que boit {nom} quand il fait très chaud ?",
+    "propositions": [
+      "De l'eau fraîche",
+      "Un sirop",
+      "Un jus de fruit",
+      "Une limonade"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Que bois-tu quand il fait froid ?",
+    "devinette": "Que boit {nom} quand il fait froid ?",
+    "propositions": [
+      "Un chocolat chaud",
+      "Un thé",
+      "Un café",
+      "Une tisane"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel est ton bonbon préféré ?",
+    "devinette": "Quel est le bonbon préféré de {nom} ?",
+    "propositions": [
+      "Un bonbon acidulé",
+      "Un caramel",
+      "Une guimauve",
+      "Un bonbon à la gelée"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel chocolat préfères-tu ?",
+    "devinette": "Quel chocolat préfère {nom} ?",
+    "propositions": [
+      "Au lait",
+      "Noir",
+      "Blanc",
+      "Aux noisettes"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle pizza préfères-tu partager ?",
+    "devinette": "Quelle pizza préfère {nom} partager ?",
+    "propositions": [
+      "Aux légumes",
+      "Au jambon",
+      "Au fromage",
+      "Aux olives"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel pain préfères-tu ?",
+    "devinette": "Quel pain préfère {nom} ?",
+    "propositions": [
+      "La baguette",
+      "Le pain de mie",
+      "Le pain complet",
+      "Le croissant"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle viennoiserie choisis-tu ?",
+    "devinette": "Quelle viennoiserie choisit {nom} ?",
+    "propositions": [
+      "Un croissant",
+      "Un pain au chocolat",
+      "Un chausson aux pommes",
+      "Une brioche"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel plat aimes-tu préparer ?",
+    "devinette": "Quel plat aime {nom} préparer ?",
+    "propositions": [
+      "Un gâteau",
+      "Une salade",
+      "Des pâtes",
+      "Une soupe"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Où aimes-tu manger quand il fait beau ?",
+    "devinette": "Où aime {nom} manger quand il fait beau ?",
+    "propositions": [
+      "Au jardin",
+      "Sur la terrasse",
+      "Au parc",
+      "Au bord de l'eau"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel pique-nique préfères-tu ?",
+    "devinette": "Quel pique-nique préfère {nom} ?",
+    "propositions": [
+      "Des sandwichs",
+      "Des salades",
+      "Des fruits",
+      "Des gâteaux"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel repas du soir préfères-tu ?",
+    "devinette": "Quel repas du soir préfère {nom} ?",
+    "propositions": [
+      "Une soupe",
+      "Une omelette",
+      "Des pâtes",
+      "Une pizza"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel loisir fais-tu avec du temps libre ?",
+    "devinette": "Quel loisir fait {nom} avec du temps libre ?",
+    "propositions": [
+      "Lire",
+      "Bricoler",
+      "Se promener",
+      "Jouer"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle activité créative préfères-tu ?",
+    "devinette": "Quelle activité créative préfère {nom} ?",
+    "propositions": [
+      "Dessiner",
+      "Peindre",
+      "Coller",
+      "Modeler de la pâte"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle balade préfères-tu ?",
+    "devinette": "Quelle balade préfère {nom} ?",
+    "propositions": [
+      "En forêt",
+      "À la mer",
+      "À la montagne",
+      "En ville"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel jeu de société préfères-tu ?",
+    "devinette": "Quel jeu de société préfère {nom} ?",
+    "propositions": [
+      "Un jeu de cartes",
+      "Un jeu de plateau",
+      "Un jeu de questions",
+      "Un jeu de dés"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel jeu de plein air préfères-tu ?",
+    "devinette": "Quel jeu de plein air préfère {nom} ?",
+    "propositions": [
+      "Cache-cache",
+      "Le ballon",
+      "La corde à sauter",
+      "Le vélo"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Que fais-tu volontiers au jardin ?",
+    "devinette": "Que fait volontiers {nom} au jardin ?",
+    "propositions": [
+      "Planter des fleurs",
+      "Arroser",
+      "Cueillir des fruits",
+      "Se reposer"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel jeu de construction préfères-tu ?",
+    "devinette": "Quel jeu de construction préfère {nom} ?",
+    "propositions": [
+      "Les briques",
+      "Les cubes",
+      "Les cabanes",
+      "Les puzzles"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Que fais-tu pour te détendre ?",
+    "devinette": "Que fait {nom} pour se détendre ?",
+    "propositions": [
+      "Écouter de la musique",
+      "Lire un livre",
+      "Marcher dehors",
+      "Dormir un peu"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel passe-temps te ferait plaisir à apprendre ?",
+    "devinette": "Quel passe-temps ferait plaisir à {nom} d'apprendre ?",
+    "propositions": [
+      "La cuisine",
+      "La photo",
+      "La danse",
+      "Le tricot"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel sport d'été te tente le plus ?",
+    "devinette": "Quel sport d'été tente le plus {nom} ?",
+    "propositions": [
+      "La natation",
+      "Le volley",
+      "Le tennis",
+      "Le vélo"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel sport d'hiver te tente le plus ?",
+    "devinette": "Quel sport d'hiver tente le plus {nom} ?",
+    "propositions": [
+      "Le ski",
+      "La luge",
+      "Le patin à glace",
+      "La raquette"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel album de photos aimes-tu feuilleter ?",
+    "devinette": "Quel album de photos aime {nom} feuilleter ?",
+    "propositions": [
+      "Celui des vacances",
+      "Celui des fêtes",
+      "Celui de l'enfance",
+      "Celui des animaux"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle sortie préfères-tu ?",
+    "devinette": "Quelle sortie préfère {nom} ?",
+    "propositions": [
+      "Le cinéma",
+      "Le musée",
+      "Le zoo",
+      "La fête foraine"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel spectacle aimerais-tu voir ?",
+    "devinette": "Quel spectacle aimerait voir {nom} ?",
+    "propositions": [
+      "Un cirque",
+      "Un concert",
+      "Un théâtre",
+      "Un feu d'artifice"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel jouet préférais-tu enfant ?",
+    "devinette": "Quel jouet préférait {nom} enfant ?",
+    "propositions": [
+      "Une peluche",
+      "Des petites voitures",
+      "Une poupée",
+      "Des briques"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel dessin animé aimais-tu enfant ?",
+    "devinette": "Quel genre de dessin animé aimait {nom} enfant ?",
+    "propositions": [
+      "Avec des animaux",
+      "Avec des aventures",
+      "Avec de la magie",
+      "Avec des chansons"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel était ton jeu préféré à la récré ?",
+    "devinette": "Quel était le jeu préféré de {nom} à la récré ?",
+    "propositions": [
+      "Les billes",
+      "Les cartes",
+      "Courir",
+      "Sauter à la corde"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle histoire aimais-tu entendre petit ?",
+    "devinette": "Quelle histoire aimait {nom} entendre petit ?",
+    "propositions": [
+      "Un conte de fées",
+      "Une histoire d'animaux",
+      "Une histoire de pirates",
+      "Une histoire drôle"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel cadeau d'enfance t'a le plus marqué ?",
+    "devinette": "Quel cadeau d'enfance a le plus marqué {nom} ?",
+    "propositions": [
+      "Un vélo",
+      "Une peluche",
+      "Un jeu",
+      "Un livre"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Que faisais-tu pendant les vacances d'été enfant ?",
+    "devinette": "Que faisait {nom} pendant les vacances d'été enfant ?",
+    "propositions": [
+      "Nager",
+      "Jouer dehors",
+      "Lire",
+      "Voyager"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle cachette aimais-tu enfant ?",
+    "devinette": "Quelle cachette aimait {nom} enfant ?",
+    "propositions": [
+      "Sous le lit",
+      "Dans l'armoire",
+      "Derrière un rideau",
+      "Dans le jardin"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel doudou ou objet préféré avais-tu petit ?",
+    "devinette": "Quel objet préféré avait {nom} petit ?",
+    "propositions": [
+      "Une peluche",
+      "Une couverture",
+      "Un livre",
+      "Une petite voiture"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel métier voulais-tu faire enfant ?",
+    "devinette": "Quel métier voulait {nom} faire enfant ?",
+    "propositions": [
+      "Pompier",
+      "Maître ou maîtresse",
+      "Cuisinier",
+      "Vétérinaire"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle fête d'enfance préférais-tu ?",
+    "devinette": "Quelle fête d'enfance préférait {nom} ?",
+    "propositions": [
+      "Les anniversaires",
+      "Carnaval",
+      "Noël",
+      "La fête de l'école"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle comptine te revient en tête ?",
+    "devinette": "Quelle comptine revient en tête à {nom} ?",
+    "propositions": [
+      "Au clair de la lune",
+      "Frère Jacques",
+      "Une souris verte",
+      "Alouette"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Où dormais-tu bien en vacances enfant ?",
+    "devinette": "Où dormait {nom} bien en vacances enfant ?",
+    "propositions": [
+      "Sous la tente",
+      "Chez des proches",
+      "En camping-car",
+      "En location"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Où dormirais-tu en vacances ?",
+    "devinette": "Où dormirait {nom} en vacances ?",
+    "propositions": [
+      "Dans une cabane",
+      "Sous la tente",
+      "À l'hôtel",
+      "Dans un gîte"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Comment voyages-tu le mieux ?",
+    "devinette": "Comment voyage le mieux {nom} ?",
+    "propositions": [
+      "En voiture",
+      "En train",
+      "En avion",
+      "En bateau"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Que fais-tu à la plage ?",
+    "devinette": "Que fait {nom} à la plage ?",
+    "propositions": [
+      "Se baigner",
+      "Lire",
+      "Se promener",
+      "Jouer au ballon"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel souvenir rapportes-tu de vacances ?",
+    "devinette": "Quel souvenir rapporte {nom} de vacances ?",
+    "propositions": [
+      "Des coquillages",
+      "Une carte postale",
+      "Un petit objet",
+      "Des photos"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle activité choisis-tu à la montagne ?",
+    "devinette": "Quelle activité choisit {nom} à la montagne ?",
+    "propositions": [
+      "La randonnée",
+      "La luge",
+      "Le ski",
+      "Le chocolat chaud"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel endroit visites-tu en premier en arrivant ?",
+    "devinette": "Quel endroit visite {nom} en premier en arrivant ?",
+    "propositions": [
+      "La plage",
+      "Le marché",
+      "Le centre-ville",
+      "Le parc"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Qu'est-ce qui te plaît dans un voyage ?",
+    "devinette": "Qu'est-ce qui plaît à {nom} dans un voyage ?",
+    "propositions": [
+      "Les paysages",
+      "La cuisine",
+      "Les rencontres",
+      "Les visites"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle météo rêves-tu en vacances ?",
+    "devinette": "Quelle météo rêve {nom} d'avoir en vacances ?",
+    "propositions": [
+      "Grand soleil",
+      "Un peu de nuages",
+      "Une petite fraîcheur",
+      "De la neige"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel pays aimerais-tu visiter ?",
+    "devinette": "Quel pays aimerait visiter {nom} ?",
+    "propositions": [
+      "L'Italie",
+      "Le Japon",
+      "Le Canada",
+      "Le Maroc"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle ville du monde aimerais-tu voir ?",
+    "devinette": "Quelle ville du monde aimerait voir {nom} ?",
+    "propositions": [
+      "New York",
+      "Rome",
+      "Tokyo",
+      "Rio"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel paysage préfères-tu ?",
+    "devinette": "Quel paysage préfère {nom} ?",
+    "propositions": [
+      "Une plage",
+      "Une forêt",
+      "Un champ de fleurs",
+      "Une montagne"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel animal préfères-tu observer en promenade ?",
+    "devinette": "Quel animal préfère {nom} observer en promenade ?",
+    "propositions": [
+      "Un oiseau",
+      "Un écureuil",
+      "Un papillon",
+      "Une grenouille"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel animal du zoo préfères-tu ?",
+    "devinette": "Quel animal du zoo préfère {nom} ?",
+    "propositions": [
+      "Le singe",
+      "Le manchot",
+      "La girafe",
+      "Le lion"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel animal marin préfères-tu ?",
+    "devinette": "Quel animal marin préfère {nom} ?",
+    "propositions": [
+      "Le dauphin",
+      "La tortue",
+      "La pieuvre",
+      "L'hippocampe"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel oiseau aimerais-tu voir de près ?",
+    "devinette": "Quel oiseau aimerait voir de près {nom} ?",
+    "propositions": [
+      "Un perroquet",
+      "Une chouette",
+      "Un flamant rose",
+      "Un aigle"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel petit animal du jardin trouves-tu mignon ?",
+    "devinette": "Quel petit animal du jardin trouve {nom} mignon ?",
+    "propositions": [
+      "Le hérisson",
+      "La coccinelle",
+      "L'escargot",
+      "Le papillon"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel nom donnerais-tu à un chiot ?",
+    "devinette": "Quel nom donnerait {nom} à un chiot ?",
+    "propositions": [
+      "Nuage",
+      "Biscuit",
+      "Pirate",
+      "Caramel"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel animal te fait le plus sourire ?",
+    "devinette": "Quel animal fait le plus sourire {nom} ?",
+    "propositions": [
+      "Le canard",
+      "Le chat",
+      "Le cochon",
+      "La chèvre"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel animal de la forêt aimerais-tu croiser ?",
+    "devinette": "Quel animal de la forêt aimerait croiser {nom} ?",
+    "propositions": [
+      "Un cerf",
+      "Un renard",
+      "Un hibou",
+      "Un écureuil"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel animal emmènerais-tu en voyage ?",
+    "devinette": "Quel animal emmènerait {nom} en voyage ?",
+    "propositions": [
+      "Un chien",
+      "Un perroquet",
+      "Un chameau",
+      "Un cheval"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel dinosaure aimerais-tu rencontrer ?",
+    "devinette": "Quel dinosaure aimerait rencontrer {nom} ?",
+    "propositions": [
+      "Un diplodocus",
+      "Un tricératops",
+      "Un stégosaure",
+      "Un vélociraptor"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel style de musique écoutes-tu le plus ?",
+    "devinette": "Quel style de musique écoute {nom} le plus ?",
+    "propositions": [
+      "La pop",
+      "Le rock",
+      "La musique douce",
+      "Les chansons d'avant"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quand écoutes-tu de la musique ?",
+    "devinette": "Quand écoute {nom} de la musique ?",
+    "propositions": [
+      "En voiture",
+      "En cuisinant",
+      "En se promenant",
+      "Avant de dormir"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle musique te donne envie de danser ?",
+    "devinette": "Quelle musique donne envie de danser à {nom} ?",
+    "propositions": [
+      "Le disco",
+      "La salsa",
+      "Le rock",
+      "La musique de fête"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle chanson fredonnes-tu le plus ?",
+    "devinette": "Quelle sorte de chanson fredonne {nom} le plus ?",
+    "propositions": [
+      "Une comptine",
+      "Un vieux tube",
+      "Une chanson de film",
+      "Un air du moment"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel instrument trouves-tu le plus joli ?",
+    "devinette": "Quel instrument trouve {nom} le plus joli ?",
+    "propositions": [
+      "Le piano",
+      "La guitare",
+      "Le violon",
+      "La flûte"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Avec quoi aimerais-tu faire de la musique ?",
+    "devinette": "Avec quoi aimerait {nom} faire de la musique ?",
+    "propositions": [
+      "Une batterie",
+      "Un piano",
+      "Une guitare",
+      "Sa voix"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle chanson chantes-tu en voiture ?",
+    "devinette": "Quelle sorte de chanson chante {nom} en voiture ?",
+    "propositions": [
+      "Une chanson rigolote",
+      "Une chanson douce",
+      "Une chanson de fête",
+      "Une chanson d'autrefois"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel spectacle musical préfères-tu ?",
+    "devinette": "Quel spectacle musical préfère {nom} ?",
+    "propositions": [
+      "Un concert",
+      "Une comédie musicale",
+      "Un opéra",
+      "Une fanfare"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel moment de la semaine préfères-tu ?",
+    "devinette": "Quel moment de la semaine préfère {nom} ?",
+    "propositions": [
+      "Le lundi",
+      "Le milieu de semaine",
+      "Le vendredi",
+      "Le dimanche"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Que fais-tu le dimanche matin ?",
+    "devinette": "Que fait {nom} le dimanche matin ?",
+    "propositions": [
+      "Traîner au lit",
+      "Se promener",
+      "Cuisiner",
+      "Bricoler"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle couleur choisirais-tu pour une chambre ?",
+    "devinette": "Quelle couleur choisirait {nom} pour une chambre ?",
+    "propositions": [
+      "Bleu ciel",
+      "Vert pâle",
+      "Jaune soleil",
+      "Rose clair"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel objet te rend heureux dans la maison ?",
+    "devinette": "Quel objet rend heureux {nom} dans la maison ?",
+    "propositions": [
+      "Un fauteuil",
+      "Une lampe",
+      "Un tapis",
+      "Un livre"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Comment te déplaces-tu en ville ?",
+    "devinette": "Comment se déplace {nom} en ville ?",
+    "propositions": [
+      "À pied",
+      "À vélo",
+      "En bus",
+      "En voiture"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle plante aimerais-tu avoir ?",
+    "devinette": "Quelle plante aimerait avoir {nom} ?",
+    "propositions": [
+      "Un cactus",
+      "Un rosier",
+      "Un citronnier",
+      "Un tournesol"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle fleur préfères-tu ?",
+    "devinette": "Quelle fleur préfère {nom} ?",
+    "propositions": [
+      "La rose",
+      "Le tournesol",
+      "La marguerite",
+      "La tulipe"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle saison aimes-tu pour te promener ?",
+    "devinette": "Quelle saison aime {nom} pour se promener ?",
+    "propositions": [
+      "Le printemps",
+      "L'été",
+      "L'automne",
+      "L'hiver"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Qu'emporterais-tu dans un sac de randonnée ?",
+    "devinette": "Qu'emporterait {nom} dans un sac de randonnée ?",
+    "propositions": [
+      "Des fruits secs",
+      "Un chapeau",
+      "Une gourde",
+      "Un appareil photo"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle matinée te plairait le plus ?",
+    "devinette": "Quelle matinée plairait le plus à {nom} ?",
+    "propositions": [
+      "Au lit tard",
+      "À la boulangerie",
+      "Au marché",
+      "Sur un vélo"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle soirée te plairait le plus ?",
+    "devinette": "Quelle soirée plairait le plus à {nom} ?",
+    "propositions": [
+      "Un film",
+      "Un jeu de société",
+      "Une balade",
+      "Un bon repas"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle fête organiserais-tu ?",
+    "devinette": "Quelle fête organiserait {nom} ?",
+    "propositions": [
+      "Un pique-nique",
+      "Un bal",
+      "Un goûter",
+      "Une chasse au trésor"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle décoration choisirais-tu pour une fête ?",
+    "devinette": "Quelle décoration choisirait {nom} pour une fête ?",
+    "propositions": [
+      "Des ballons",
+      "Des guirlandes",
+      "Des lanternes",
+      "Des fleurs"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel jeu d'eau préfères-tu ?",
+    "devinette": "Quel jeu d'eau préfère {nom} ?",
+    "propositions": [
+      "Le pistolet à eau",
+      "La piscine",
+      "Les vagues",
+      "Les flaques"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle collection aimerais-tu commencer ?",
+    "devinette": "Quelle collection aimerait commencer {nom} ?",
+    "propositions": [
+      "Des cartes postales",
+      "Des coquillages",
+      "Des pierres",
+      "Des timbres"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel livre préfères-tu emporter en voyage ?",
+    "devinette": "Quel livre préfère {nom} emporter en voyage ?",
+    "propositions": [
+      "Un roman",
+      "Une bande dessinée",
+      "Un guide",
+      "Un livre de jeux"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel type de livre préfères-tu ?",
+    "devinette": "Quel type de livre préfère {nom} ?",
+    "propositions": [
+      "Un roman",
+      "Une bande dessinée",
+      "Un documentaire",
+      "Un recueil de contes"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quelle émission aimes-tu regarder ?",
+    "devinette": "Quelle émission aime {nom} regarder ?",
+    "propositions": [
+      "Un documentaire",
+      "Un jeu télévisé",
+      "Un film",
+      "Une série"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel jeu de mots ou d'esprit aimes-tu ?",
+    "devinette": "Quel jeu d'esprit aime {nom} ?",
+    "propositions": [
+      "Les devinettes",
+      "Les mots croisés",
+      "Les blagues",
+      "Les énigmes"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Quel travail manuel aimes-tu ?",
+    "devinette": "Quel travail manuel aime {nom} ?",
+    "propositions": [
+      "Jardiner",
+      "Cuisiner",
+      "Bricoler",
+      "Coudre"
+    ]
+  },
+  {
+    "categorie": "devineMaReponse",
+    "secret": "Où lis-tu le mieux ?",
+    "devinette": "Où lit {nom} le mieux ?",
+    "propositions": [
+      "Dans son lit",
+      "Dans un fauteuil",
+      "Au jardin",
+      "Dans un train"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel super-pouvoir utiliserais-tu pour aider ?",
+    "propositions": [
+      "Soigner les plantes",
+      "Parler toutes les langues",
+      "Arrêter le temps",
+      "Faire fleurir le désert"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel super-pouvoir amusant choisirais-tu ?",
+    "propositions": [
+      "Faire rire tout le monde",
+      "Rebondir comme un ballon",
+      "Marcher au plafond",
+      "Changer de couleur"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel pouvoir de cuisine aimerais-tu ?",
+    "propositions": [
+      "Cuisiner en un clin d'œil",
+      "Faire surgir des gâteaux",
+      "Tout goûter à volonté",
+      "Inventer des recettes"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel pouvoir t'aiderait au quotidien ?",
+    "propositions": [
+      "Ranger d'un claquement",
+      "Se réveiller en forme",
+      "Retrouver l'introuvable",
+      "Être toujours à l'heure"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel animal magique serait ton compagnon ?",
+    "propositions": [
+      "Un dragon de poche",
+      "Un chat qui parle",
+      "Un oiseau géant",
+      "Un renard futé"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle région du monde rêves-tu de visiter ?",
+    "propositions": [
+      "Les îles du Pacifique",
+      "Les fjords du nord",
+      "Les déserts d'Afrique",
+      "Les forêts d'Asie"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel voyage rêves-tu de faire en train ?",
+    "propositions": [
+      "Traverser un continent",
+      "Longer la côte",
+      "Rouler en montagne",
+      "Visiter des capitales"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle aventure te ferait rêver ?",
+    "propositions": [
+      "Une croisière",
+      "Un safari",
+      "Un tour du monde",
+      "Une nuit dans une cabane"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle destination choisirais-tu pour un week-end ?",
+    "propositions": [
+      "Une grande ville",
+      "Un petit village",
+      "La mer",
+      "La montagne"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel climat préfères-tu pour un grand voyage ?",
+    "propositions": [
+      "Tropical",
+      "Frais et verdoyant",
+      "Sec et ensoleillé",
+      "Neigeux"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Dans quelle ville rêves-tu de te promener ?",
+    "propositions": [
+      "Paris",
+      "Rome",
+      "Montréal",
+      "Lisbonne"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel monument rêves-tu de voir ?",
+    "propositions": [
+      "La tour Eiffel",
+      "Les pyramides",
+      "La Grande Muraille",
+      "Le Taj Mahal"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel endroit nature rêves-tu de voir ?",
+    "propositions": [
+      "Les chutes du Niagara",
+      "Les aurores boréales",
+      "Un grand canyon",
+      "Une forêt tropicale"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle île rêves-tu de visiter ?",
+    "propositions": [
+      "La Corse",
+      "La Réunion",
+      "Madagascar",
+      "Hawaï"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Comment rêves-tu de traverser un océan ?",
+    "propositions": [
+      "En voilier",
+      "En paquebot",
+      "En avion",
+      "En ballon"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel hébergement de rêve choisirais-tu ?",
+    "propositions": [
+      "Une cabane dans les arbres",
+      "Un château",
+      "Un bateau",
+      "Un igloo"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel métier te ferait rêver ?",
+    "propositions": [
+      "Explorateur",
+      "Chef cuisinier",
+      "Docteur des animaux",
+      "Inventeur"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel métier en plein air t'aurait plu ?",
+    "propositions": [
+      "Jardinier",
+      "Guide de montagne",
+      "Pêcheur",
+      "Garde forestier"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel métier avec les petits aimerais-tu essayer ?",
+    "propositions": [
+      "Conteur d'histoires",
+      "Maître de cirque",
+      "Animateur de colonie",
+      "Marionnettiste"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel métier créatif te tenterait ?",
+    "propositions": [
+      "Peintre",
+      "Musicien",
+      "Écrivain",
+      "Photographe"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel métier auprès de la nature te tenterait ?",
+    "propositions": [
+      "Apiculteur",
+      "Fermier",
+      "Botaniste",
+      "Soigneur de zoo"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel métier en altitude rêverais-tu de faire ?",
+    "propositions": [
+      "Pilote",
+      "Astronaute",
+      "Parachutiste",
+      "Météorologue"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel métier gourmand préfères-tu ?",
+    "propositions": [
+      "Pâtissier",
+      "Boulanger",
+      "Glacier",
+      "Chocolatier"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel métier près de la mer choisirais-tu ?",
+    "propositions": [
+      "Capitaine de bateau",
+      "Plongeur",
+      "Biologiste marin",
+      "Gardien de phare"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel métier d'artiste te tenterait ?",
+    "propositions": [
+      "Acteur",
+      "Chanteur",
+      "Danseur",
+      "Clown"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel métier d'inventeur te tenterait ?",
+    "propositions": [
+      "Créateur de jouets",
+      "Architecte",
+      "Ingénieur",
+      "Concepteur de jeux"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel objet garderais-tu pour toujours ?",
+    "propositions": [
+      "Un vieux livre",
+      "Une photo",
+      "Un bijou",
+      "Une peluche"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel objet du quotidien t'est le plus utile ?",
+    "propositions": [
+      "Un couteau de poche",
+      "Une montre",
+      "Une lampe de poche",
+      "Un carnet"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel petit objet porte-bonheur choisirais-tu ?",
+    "propositions": [
+      "Un trèfle",
+      "Une pierre",
+      "Un coquillage",
+      "Un petit dé"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel objet ancien aimerais-tu posséder ?",
+    "propositions": [
+      "Une longue-vue",
+      "Un phonographe",
+      "Une malle de voyage",
+      "Une boussole"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel objet fabriquerais-tu à la main ?",
+    "propositions": [
+      "Une cabane",
+      "Un cerf-volant",
+      "Une étagère",
+      "Un bracelet"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel jeu emporterais-tu en voyage ?",
+    "propositions": [
+      "Des cartes",
+      "Un ballon",
+      "Un carnet de dessin",
+      "Des dés"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel instrument de musique emporterais-tu partout ?",
+    "propositions": [
+      "Une guitare",
+      "Une flûte",
+      "Un harmonica",
+      "Un petit tambour"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel jouet aimerais-tu retrouver ?",
+    "propositions": [
+      "Un ours en peluche",
+      "Un train miniature",
+      "Un jeu de cubes",
+      "Une toupie"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel accessoire de voyage préfères-tu ?",
+    "propositions": [
+      "Un grand chapeau",
+      "Un sac à dos",
+      "Une paire de jumelles",
+      "Un appareil photo"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel objet te rend de bonne humeur ?",
+    "propositions": [
+      "Une tasse préférée",
+      "Un coussin moelleux",
+      "Une bougie parfumée",
+      "Une plante"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel objet te sauverait d'un jour de pluie ?",
+    "propositions": [
+      "Un parapluie",
+      "Un bon livre",
+      "Un jeu de cartes",
+      "Un plaid"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel livre emporterais-tu en vacances ?",
+    "propositions": [
+      "Un roman d'aventures",
+      "Un policier",
+      "Un livre de cuisine",
+      "Une bande dessinée"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel déguisement choisirais-tu pour Carnaval ?",
+    "propositions": [
+      "Un clown",
+      "Un fantôme",
+      "Un chevalier",
+      "Un animal"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle fée ou quel génie aimerais-tu rencontrer ?",
+    "propositions": [
+      "Une fée gentille",
+      "Un génie de lampe",
+      "Un lutin farceur",
+      "Une sorcière douce"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle trouvaille ferait ta journée ?",
+    "propositions": [
+      "Un trèfle porte-bonheur",
+      "Un joli galet",
+      "Un joli coquillage",
+      "Une plume rare"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle récompense préfères-tu ?",
+    "propositions": [
+      "Un grand câlin",
+      "Un bon repas",
+      "Une sortie",
+      "Un petit cadeau"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel pays imaginaire visiterais-tu ?",
+    "propositions": [
+      "Le pays des bonbons",
+      "Le pays des nuages",
+      "Le pays des dragons",
+      "Le pays des jouets"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle activité choisirais-tu en pleine nature ?",
+    "propositions": [
+      "Camper",
+      "Pêcher",
+      "Cueillir des champignons",
+      "Observer les étoiles"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel gâteau aimerais-tu savoir faire ?",
+    "propositions": [
+      "Une tarte aux pommes",
+      "Un gâteau au chocolat",
+      "Un millefeuille",
+      "Des macarons"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle odeur de vacances préfères-tu ?",
+    "propositions": [
+      "La crème solaire",
+      "Le pin",
+      "Le grillé du barbecue",
+      "L'air marin"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle sieste préfères-tu ?",
+    "propositions": [
+      "Dans un hamac",
+      "Sur le canapé",
+      "Sous un arbre",
+      "Dans un train"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle météo préfères-tu pour une balade ?",
+    "propositions": [
+      "Du soleil",
+      "Un ciel gris",
+      "Un peu de brume",
+      "Une petite pluie"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Qu'aimerais-tu apprendre à faire ?",
+    "propositions": [
+      "Jongler",
+      "Plonger",
+      "Jouer d'un instrument",
+      "Parler une autre langue"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle chanson te met de bonne humeur ?",
+    "propositions": [
+      "Une chanson de vacances",
+      "Une chanson de film",
+      "Un vieux tube",
+      "Une comptine"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel sport étrange aimerais-tu essayer ?",
+    "propositions": [
+      "Le curling",
+      "Le tir à l'arc",
+      "L'escalade",
+      "Le surf"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel vêtement ne quitterais-tu jamais ?",
+    "propositions": [
+      "Un pull douillet",
+      "Une paire de baskets",
+      "Un chapeau",
+      "Une écharpe"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle fête de village préfères-tu ?",
+    "propositions": [
+      "Le bal",
+      "Le marché",
+      "Le feu d'artifice",
+      "Les jeux en plein air"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle cachette secrète choisirais-tu ?",
+    "propositions": [
+      "Une grotte",
+      "Un grenier",
+      "Un arbre creux",
+      "Un placard"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel emploi du temps rêvé choisirais-tu ?",
+    "propositions": [
+      "Se lever tôt",
+      "Faire la grasse matinée",
+      "Aller se coucher tard",
+      "Faire une grande sieste"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle boisson magique voudrais-tu ?",
+    "propositions": [
+      "Pour voler",
+      "Pour chanter juste",
+      "Pour parler aux chats",
+      "Pour rire sans fin"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel jeu inventerais-tu ?",
+    "propositions": [
+      "Un jeu de piste",
+      "Un jeu de cartes",
+      "Un jeu de ballon",
+      "Un jeu de devinettes"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel monument inventerais-tu ?",
+    "propositions": [
+      "Un toboggan géant",
+      "Une tour de ballons",
+      "Une fontaine de chocolat",
+      "Un labyrinthe de fleurs"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quel jardin rêverais-tu d'avoir ?",
+    "propositions": [
+      "Un potager",
+      "Un verger",
+      "Un jardin de fleurs",
+      "Un grand pré"
+    ]
+  },
+  {
+    "categorie": "quiARepondu",
+    "secret": "Quelle rencontre dans la forêt te plairait ?",
+    "propositions": [
+      "Un cerf",
+      "Un renard",
+      "Un hibou",
+      "Un lutin"
+    ]
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de rapporter un caillou de chaque promenade ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de rire avant la fin de sa propre blague ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de siffloter sans s'en rendre compte ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de parler à sa plante ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de ramasser un escargot pour le mettre à l'abri ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de faire le tour du jardin en pyjama ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de se déguiser sans raison ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de sauter dans toutes les flaques ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de faire un bonhomme de neige dès les premiers flocons ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de proposer un pique-nique en plein hiver ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de s'arrêter pour caresser chaque chat ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de lire jusqu'au bout de la nuit ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de rêver tout haut ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de s'endormir dans la voiture ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de faire un discours pour un anniversaire ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de rester jusqu'à la fin de la fête ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de réveiller la maison avec de la musique ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de trouver un nom rigolo à chaque objet ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de se passionner pour un nouveau passe-temps ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de commencer un puzzle de mille pièces ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de proposer une chasse au trésor ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible d'organiser une surprise pour quelqu'un ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de resservir tout le monde à table ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de se lancer dans une recette compliquée ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de rajouter du chocolat partout ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de danser en faisant la vaisselle ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible d'inventer une chanson sur le moment ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de faire des grimaces sur les photos ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de parler aux oiseaux du jardin ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de nommer tous les nuages ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de compter les étoiles ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de deviner la fin d'un film dès le début ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de s'émerveiller devant un feu d'artifice ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de faire une longue sieste au soleil ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de grimper tout en haut d'un arbre ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de construire un fort avec des coussins ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de transformer une boîte en carton en château ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de gagner à cache-cache ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de courir le plus vite ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de s'arrêter pour regarder chaque vitrine ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de tout organiser avec une liste ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de prendre mille photos d'un coucher de soleil ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de donner un surnom à tout le monde ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible d'apprendre une langue étrangère ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de proposer une balade au lever du jour ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de faire pousser un potager géant ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de bricoler un cadeau fait main ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de collectionner des cartes postales ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de partir à la découverte d'un chemin inconnu ?"
+  },
+  {
+    "categorie": "plusSusceptible",
+    "secret": "Qui est le plus susceptible de dire « encore un chapitre » sans s'arrêter ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà dormi sous une tente ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà pris un train de nuit ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà vu une aurore boréale ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà nagé dans un lac ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà pêché un poisson ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait une grande randonnée ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà visité un château ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait du bateau en famille ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà vu un spectacle de rue ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà ramassé des champignons ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait du vélo sous la pluie ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait un feu de camp ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà vu un feu d'artifice de très près ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait une chasse aux œufs ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait un bonhomme de neige énorme ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà dormi à la belle étoile ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà pris l'avion ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà inventé une recette dont on se souvient ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait des crêpes qui ont volé jusqu'au plafond ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà cueilli des fruits directement sur l'arbre ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait la fête jusqu'à tard dans la nuit ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà appris à faire du vélo sans les petites roues ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà sauté dans une piscine tout habillé ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait un tour à dos d'animal ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà vu des dauphins ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait voler un cerf-volant ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait un château de cartes qui est tombé ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà reçu une carte postale d'un lieu lointain ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà chanté en public ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà joué d'un instrument devant des invités ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà dansé toute une soirée ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà eu un fou rire dans un endroit calme ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait un tour en montgolfière ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà gardé un animal pendant des vacances ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà découvert un coin secret en promenade ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà raconté une histoire à toute la tablée ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait un pique-nique sous la pluie ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà ramené un souvenir étonnant de vacances ?"
+  },
+  {
+    "categorie": "souvenirs",
+    "secret": "Qui a déjà fait la cuisine pour tout le monde ?"
+  }
+]

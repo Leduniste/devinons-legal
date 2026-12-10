@@ -1,0 +1,14 @@
+[
+  {"domaine": "mythologie & contes", "niveau": "Petit curieux", "question": "Dans les histoires, de quelle couleur est la barbe du Père Noël ?", "propositions": ["Blanche", "Noire", "Rousse", "Bleue"], "bonne_reponse_index": 0},
+  {"domaine": "mythologie & contes", "niveau": "Petit curieux", "question": "Dans quoi le Père Noël porte-t-il les cadeaux sur son dos ?", "propositions": ["Un cartable", "Une hotte", "Une valise", "Un panier"], "bonne_reponse_index": 1},
+  {"domaine": "musique", "niveau": "Petit curieux", "question": "Quels petits objets font « ding ding » sur le traîneau du Père Noël ?", "propositions": ["Des tambours", "Des trompettes", "Des clochettes", "Des sifflets"], "bonne_reponse_index": 2},
+  {"domaine": "cinéma & séries", "niveau": "Petit curieux", "question": "Dans « Le Grinch », en quoi le Grinch se déguise-t-il pour voler Noël ?", "propositions": ["En lutin", "En renne", "En sapin", "En Père Noël"], "bonne_reponse_index": 3},
+  {"domaine": "cinéma & séries", "niveau": "Petit curieux", "question": "Dans « La Reine des neiges », de quelle saison Olaf rêve-t-il ?", "propositions": ["L'été", "L'hiver", "L'automne", "Le printemps"], "bonne_reponse_index": 0},
+  {"domaine": "cuisine & gastronomie", "niveau": "Petit curieux", "question": "Quels fruits grille-t-on sur le feu en hiver pour les manger tout chauds ?", "propositions": ["Des cerises", "Des marrons", "Des fraises", "Des bananes"], "bonne_reponse_index": 1},
+  {"domaine": "cuisine & gastronomie", "niveau": "Petit curieux", "question": "Quel bonbon de Noël a la forme d'une canne rayée de rouge et de blanc ?", "propositions": ["Le caramel", "La guimauve", "Le sucre d'orge", "Le nougat"], "bonne_reponse_index": 2},
+  {"domaine": "géographie", "niveau": "Petit curieux", "question": "Où va-t-on faire du ski pendant les vacances d'hiver ?", "propositions": ["À la mer", "Dans le désert", "En ville", "À la montagne"], "bonne_reponse_index": 3},
+  {"domaine": "sciences & nature", "niveau": "Petit curieux", "question": "Que fait un bonhomme de neige quand le soleil chauffe ?", "propositions": ["Il fond", "Il grandit", "Il gèle", "Il chante"], "bonne_reponse_index": 0},
+  {"domaine": "sciences & nature", "niveau": "Petit curieux", "question": "Comment appelle-t-on les petits morceaux de neige qui tombent du ciel ?", "propositions": ["Des plumes", "Des flocons", "Des bulles", "Des feuilles"], "bonne_reponse_index": 1},
+  {"domaine": "société & vie quotidienne", "niveau": "Petit curieux", "question": "Quelle longue décoration qui brille met-on autour du sapin ?", "propositions": ["Une écharpe", "Une ceinture", "Une guirlande", "Une corde"], "bonne_reponse_index": 2},
+  {"domaine": "société & vie quotidienne", "niveau": "Petit curieux", "question": "En décembre, qu'ouvre-t-on chaque jour, une petite case à la fois ?", "propositions": ["Un cahier", "Un placard", "Un frigo", "Un calendrier"], "bonne_reponse_index": 3}
+]
