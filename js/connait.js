@@ -65,6 +65,9 @@ export function lireConnait(etat) {
     revelee: typeof m.juste === 'boolean',
     juste: m.juste === true,
     vises: Array.isArray(m.vises) ? m.vises.map(String) : [],
+    // La devinette n'est publiée qu'à la révélation : option choisie (Devine ma
+    // réponse, Qui a répondu) ou rang du joueur désigné (votes).
+    devinette: typeof m.devinette === 'number' ? m.devinette : null,
     choixHeros: typeof m.choixHeros === 'number' ? m.choixHeros : null,
     voix: nombres(m.voix),
     gains: nombres(m.gains),
@@ -121,4 +124,41 @@ export function occupation(vue, id, uid) {
 export function avancement(vue, id, envoyees = new Set()) {
   const reste = restants(vue, id, envoyees).length;
   return reste === 0 ? 'Secrets gardés' : `Encore ${reste} secret${reste > 1 ? 's' : ''}`;
+}
+
+// Combien de joueurs ont répondu à tous leurs secrets, et combien de secrets
+// ont reçu une réponse en tout (jamais leur contenu).
+export function avanceeSecrets(vue) {
+  const avecSecrets = vue.joueurs.filter((j) => (vue.secrets[j.id] || []).length);
+  return {
+    joueurs: avecSecrets.length,
+    finis: avecSecrets.filter((j) => restants(vue, j.id).length === 0).length,
+    faits: Object.values(vue.repondus).reduce((t, l) => t + l.length, 0),
+    total: Object.values(vue.secrets).reduce((t, l) => t + l.length, 0),
+  };
+}
+
+// Sons de la télé : seulement au changement (voir sonsAJouer dans etat.js).
+export function resumeConnait(vue) {
+  return {
+    etape: vue.etape,
+    numero: vue.manche ? vue.manche.numero : 0,
+    faits: avanceeSecrets(vue).faits,
+    revelee: !!vue.manche && vue.manche.revelee,
+    juste: !!vue.manche && vue.manche.juste,
+    fin: vue.etape === 'terminee',
+  };
+}
+
+export function sonsConnait(avant, apres) {
+  if (!avant) return [{ nom: 'appui', delai: 0 }];
+  if (apres.fin) return avant.fin ? [] : [{ nom: 'victoire', delai: 0 }, { nom: 'confettis', delai: 400 }];
+  const sons = [];
+  if (apres.faits > avant.faits) sons.push({ nom: 'papier', delai: 0 });
+  if (apres.revelee && (!avant.revelee || apres.numero !== avant.numero)) {
+    sons.push({ nom: 'suspense', delai: 0 }, { nom: apres.juste ? 'juste' : 'faux', delai: 2600 });
+  } else if (!apres.revelee && apres.numero > 0 && (apres.numero !== avant.numero || apres.etape !== avant.etape)) {
+    sons.push({ nom: apres.etape === 'tirage' ? 'roulette' : 'pop', delai: 0 });
+  }
+  return sons;
 }

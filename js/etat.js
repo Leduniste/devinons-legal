@@ -8,7 +8,9 @@
 // encore les règles chiffrées.
 
 // 3 : `telephones` (joueur -> téléphone lié), chacun joue ses propres tours.
-// 4 : les cartes (`jokersMain`, `handicaps`, `boutique`, `effets`, `carteJouee`).
+// 4 : les cartes des builds 38-39 (`jokersMain`, `boutique`, `effets`…). Les
+// cartes sont retirées : cette page ignore ces clés et suit la partie comme
+// en protocole 3 ; l'appli publie encore 4 (lib/data/partage/partage_partie.dart).
 export const PROTOCOLE_CONNU = 4;
 export const PROTOCOLE_LIEN = 3;
 export const LETTRES = ['A', 'B', 'C', 'D'];
@@ -55,105 +57,33 @@ export const JOKERS = {
   appel: { nom: 'Appel', emoji: '📞' },
 };
 
-// features/tour_a_tour/cartes/cartes.dart : les noms sont ceux du protocole 4.
-// Un nom inconnu (version plus récente) est ignoré.
-export const CARTES = {
-  cinquante: { nom: '50/50', emoji: '✂️' },
-  temps: { nom: '+10 s', enfant: '+20 s', emoji: '⏱️' },
-  appel: { nom: 'Appel', emoji: '📞' },
-  echange: { nom: 'Échange', emoji: '🔄' },
-  double: { nom: 'Double ou rien', enfant: 'Double ou pareil', emoji: '🎯', avant: true },
-  zeroFaute: { nom: 'Zéro faute', emoji: '🛡️' },
-  chronoCourt: { nom: 'Chrono court', emoji: '⏱️', handicap: true },
-  gel: { nom: 'Joker gelé', emoji: '🧊', handicap: true },
-  de: { nom: 'Dé forcé', emoji: '🎲', handicap: true },
-  brouillard: { nom: 'Brouillard', emoji: '🌫️', handicap: true },
+// lib/domain/pimente/carte_pimente.dart : noms et emojis des cartes Pimenté
+export const CARTES_PIMENTE = {
+  cinquanteCinquante: { nom: '50/50', emoji: '✂️', couleur: '#00A95C' },
+  vol: { nom: 'Vol', emoji: '🦝', couleur: '#FF6C2F' },
+  bouclier: { nom: 'Bouclier', emoji: '🛡️', couleur: '#0078BF' },
+  miroir: { nom: 'Miroir', emoji: '🪞', couleur: '#914E72' },
+  parasite: { nom: 'Parasite', emoji: '🦟', couleur: '#00A95C' },
+  rejoue: { nom: 'Rejoue', emoji: '🔄', couleur: '#FF6C2F' },
+  supporter: { nom: 'Supporter', emoji: '📣', couleur: '#FFB511' },
+  doubleOuRien: { nom: 'Double ou rien', emoji: '🎲', couleur: '#914E72' },
+  secondeChance: { nom: 'Seconde chance', emoji: '💫', couleur: '#00A95C' },
+  assurance: { nom: 'Assurance', emoji: '🤝', couleur: '#FFB511' },
+  changerQuestion: { nom: 'Changer de question', emoji: '🔀', couleur: '#0078BF' },
+  braquage: { nom: 'Braquage', emoji: '💰', couleur: '#FF6C2F' },
 };
-export const BOUTIQUES = { depart: 'Boutique du départ', milieu: 'Boutique du podium' };
 
-// Nom d'une carte pour ce joueur (version Enfant).
-export function nomCarte(id, enfant = false) {
-  const c = CARTES[id];
-  return c ? (enfant && c.enfant) || c.nom : '';
-}
-
-const listeCartes = (v) => (Array.isArray(v) ? v.filter((c) => CARTES[c]) : []);
-const objet = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
-const handicapLu = (h) => (h && CARTES[h.carte] && CARTES[h.carte].handicap && typeof h.de === 'string' ? { carte: h.carte, de: h.de } : null);
-
-// Cartes publiées par le téléphone qui mène (protocole 4) ; tout est vide
-// sans elles.
-function lireCartes(etat) {
-  const actives = etat.cartesActives === true;
-  const effets = objet(etat.effets);
-  const boutique = objet(etat.boutique);
-  const jouee = objet(etat.carteJouee);
-  return {
-    actives,
-    handicapsPermis: actives && etat.handicapsPermis === true,
-    enfants: Array.isArray(etat.enfants) ? etat.enfants.map(String) : [],
-    main: actives ? Object.fromEntries(Object.entries(objet(etat.jokersMain)).map(([k, v]) => [k, listeCartes(v)])) : {},
-    offertes: Object.fromEntries(Object.entries(objet(etat.offertes)).filter(([, v]) => CARTES[v])),
-    offertesPossibles: listeCartes(etat.offertesPossibles),
-    boutique: actives && BOUTIQUES[boutique.moment] ? { moment: boutique.moment, prets: Array.isArray(boutique.prets) ? boutique.prets.map(String) : [] } : null,
-    handicaps: Object.fromEntries(Object.entries(objet(etat.handicaps)).map(([k, v]) => [k, handicapLu(v)]).filter(([, v]) => v)),
-    effets: {
-      double: effets.double === true,
-      zeroFaute: effets.zeroFaute === true,
-      flou: effets.flou === true,
-      chronoAttend: effets.chronoAttend === true,
-      handicapJoue: effets.handicapJoue === true,
-      utilises: listeCartes(effets.utilises),
-      subi: handicapLu(effets.subi),
-      niveauImpose: typeof effets.niveauImpose === 'string' ? effets.niveauImpose : null,
-    },
-    carteJouee: CARTES[jouee.carte] && typeof jouee.joueur === 'string'
-      ? { carte: jouee.carte, joueur: jouee.joueur, cible: typeof jouee.cible === 'string' ? jouee.cible : null, tour: Number(jouee.tour) }
-      : null,
-  };
-}
-
-// Joueurs qu'un handicap peut viser maintenant (comme
-// PartieTourATour.ciblesPossibles) : un autre, sans handicap en attente, qui
-// a encore une question à jouer.
-export function cibles(vue) {
-  const n = vue.joueurs.length;
-  const t = vue.tour + 1;
-  return vue.joueurs.filter((j, rang) => j.id !== vue.joueurCourant.id && !vue.cartes.handicaps[j.id]
-    && t + ((rang - (t % n) + n) % n) < vue.nombreTours);
-}
-
-// Le joueur courant peut-il jouer [carte] maintenant ? (même règle que
-// PartieTourATour.carteDisponible ; le téléphone qui mène revérifie.)
-export function carteJouable(vue, carte) {
-  const c = vue.cartes;
-  const info = CARTES[carte];
-  if (!info || !c.actives || c.boutique || !(c.main[vue.joueurCourant.id] || []).includes(carte)) return false;
-  if (info.handicap) return vue.etape === 'choixNiveau' && c.handicapsPermis && !c.effets.handicapJoue && cibles(vue).length > 0;
-  if (c.effets.subi && c.effets.subi.carte === 'gel') return false;
-  if (info.avant) return vue.etape === 'choixNiveau' && !c.effets.double;
-  return vue.etape === 'question' && !vue.appel && !c.effets.flou && !c.effets.utilises.includes(carte)
-    && !(carte === 'echange' && vue.rallonge) && !(carte === 'cinquante' && vue.retirees.length > 0);
-}
-
-// « Léa joue 🧊 Joker gelé sur Tom », pour la carte jouée à ce tour.
-export function libelleCarteJouee(vue) {
-  const j = vue.cartes.carteJouee;
-  if (!j || j.tour !== vue.tour) return null;
-  const nom = (id) => vue.joueurs.find((x) => x.id === id)?.nom;
-  const qui = nom(j.joueur);
-  if (!qui) return null;
-  const cible = j.cible ? nom(j.cible) : null;
-  return `${qui} joue ${CARTES[j.carte].emoji} ${nomCarte(j.carte, vue.cartes.enfants.includes(j.joueur))}${cible ? ` sur ${cible}` : ''}`;
-}
-
-// Handicap subi par le joueur courant : « 🧊 Joker gelé, de la part de Léa ».
-export function libelleHandicapSubi(vue) {
-  const h = vue.cartes.effets.subi;
-  if (!h) return null;
-  const de = vue.joueurs.find((x) => x.id === h.de)?.nom;
-  return `${CARTES[h.carte].emoji} ${CARTES[h.carte].nom}${de ? `, de la part de ${de}` : ''}`;
-}
+// lib/domain/pimente/etat_pimente.dart : phases du tour Pimenté
+export const PHASES_PIMENTE = {
+  defausse: 'Défausse',
+  jeuCarte: 'Joue une carte',
+  choixNiveau: 'Choisit le niveau',
+  question: 'Question en cours',
+  secondEssai: 'Seconde chance',
+  rebond: 'Rebond',
+  resolu: 'Résolu',
+  terminee: 'Partie terminée',
+};
 
 // features/tour_a_tour/regles_tour_a_tour.dart (repli pour le protocole 1).
 const CHRONOS = {
@@ -313,24 +243,67 @@ export function lirePartie(etat) {
     dureeRallongeMs,
     delaiDecisionMs: Number(etat.delaiDecisionMs) || DELAI_DECISION_MS,
     taquinerie: typeof etat.taquinerie === 'string' ? etat.taquinerie : null,
-    cartes: lireCartes(etat),
   };
+  // Mode Pimenté : `pim.etat` est EtatPimente.toJson() (lib/domain/pimente/
+  // etat_pimente.dart). On ne garde que ce que la télé affiche ; la pioche et
+  // la défausse restent chez le téléphone qui mène.
+  const pimEtat = etat.pim && typeof etat.pim === 'object' && etat.pim.etat && typeof etat.pim.etat === 'object' ? etat.pim.etat : null;
+  vue.pimente = !!pimEtat;
+  if (pimEtat) {
+    const objet = (o) => (o && typeof o === 'object' && !Array.isArray(o) ? Object.entries(o) : []);
+    const liste = (l) => (Array.isArray(l) ? l : []);
+    vue.pimJoueurs = liste(pimEtat.joueurs).map((jj) => ({ id: String(jj.id), protege: !!jj.protege }));
+    vue.pimScores = Object.fromEntries(objet(pimEtat.scores).map(([k, v]) => [k, Number(v) || 0]));
+    vue.pimPhase = typeof pimEtat.phase === 'string' ? pimEtat.phase : 'jeuCarte';
+    vue.pimTour = Number(pimEtat.tour) || 0;
+    vue.pimMains = Object.fromEntries(objet(pimEtat.mains).map(([k, v]) => [k, liste(v).filter((c) => CARTES_PIMENTE[c])]));
+    vue.pimNombrePioche = liste(pimEtat.pioche).length;
+    const te = pimEtat.tourEnCours && typeof pimEtat.tourEnCours === 'object' ? pimEtat.tourEnCours : null;
+    vue.pimTourEnCours = te ? {
+      joueur: String(te.joueur),
+      carteJouee: CARTES_PIMENTE[te.carte] ? te.carte : null,
+      cibleId: typeof te.cible === 'string' ? te.cible : null,
+      niveau: NIVEAUX.find((n) => n.id === te.niveau) || null,
+      essai: Number(te.essai) || 1,
+      bonus: !!te.bonus,
+      retirees: liste(te.retirees).map(Number),
+      rebond: typeof te.rebond === 'string' ? te.rebond : null,
+    } : null;
+    vue.pimParasites = liste(pimEtat.parasites).map((p) => ({ lanceur: String(p.lanceur), cible: String(p.cible) }));
+    vue.pimParis = liste(pimEtat.paris).map((p) => ({ lanceur: String(p.lanceur), cible: String(p.cible) }));
+    vue.pimAttaquesSubies = Object.fromEntries(objet(pimEtat.attaquesSubies).map(([k, v]) => [k, Number(v) || 0]));
+    vue.pimDernierNiveau = Object.fromEntries(objet(pimEtat.dernierNiveau).map(([k, v]) => [k, String(v)]));
+    vue.pimTerminee = vue.pimPhase === 'terminee';
+  }
+
   vue.joueurCourant = joueurs[tour % joueurs.length];
   vue.numeroQuestion = Math.floor(tour / joueurs.length) + 1;
   vue.dernierTour = tour === vue.nombreTours - 1;
   vue.derniereReponse = reponses.length ? reponses[reponses.length - 1] : null;
   vue.classement = classement(joueurs, reponses);
   vue.scorePour = (id) => reponses.filter((r) => r.joueurId === id).reduce((t, r) => t + r.points, 0);
+  if (vue.pimente) {
+    // Pimenté : les points sont ceux du moteur (cartes comprises), et le
+    // joueur du moment est celui du tour en cours.
+    const te = vue.pimTourEnCours;
+    vue.joueurCourant = (te && joueurs.find((j) => j.id === te.joueur)) || vue.joueurCourant;
+    vue.scorePour = (id) => vue.pimScores[id] || 0;
+    const lignes = joueurs.map((j, ordre) => ({
+      joueur: j, ordre, score: vue.scorePour(j.id),
+      bonnes: reponses.filter((r) => r.joueurId === j.id && r.correcte).length,
+      jouees: reponses.filter((r) => r.joueurId === j.id).length,
+    })).sort((a, b) => b.score - a.score || a.ordre - b.ordre);
+    lignes.forEach((l, i) => { l.rang = i > 0 && l.score === lignes[i - 1].score ? lignes[i - 1].rang : i + 1; });
+    vue.classement = lignes;
+  }
   vue.jokerJoue = (id, joker) => Array.isArray(vue.jokersJoues[id]) && vue.jokersJoues[id].includes(joker);
-  vue.nombreCartes = (id) => (vue.cartes.main[id] || []).length;
   return vue;
 }
 
 // Temps écoulé dans l'étape chronométrée, à [maintenant], d'après l'état
 // reçu à [recuA] (même calcul que PartieMiroir.ecouleEtape).
 export function ecouleA(vue, recuA, maintenant) {
-  // Appel à la famille, ou Brouillard d'un Enfant : le chrono attend.
-  if (vue.etape === 'question' && (vue.appel || (vue.cartes && vue.cartes.effets.chronoAttend))) return vue.ecouleMs;
+  if (vue.etape === 'question' && vue.appel) return vue.ecouleMs;
   if (vue.etape === 'question' || vue.etape === 'tempsEcoule') return vue.ecouleMs + Math.max(0, maintenant - recuA);
   return 0;
 }
@@ -352,4 +325,40 @@ export function verdict(reponse) {
 // Enjeu d'un niveau, comme sur l'étiquette : « +12 / −6 ».
 export function enjeu(e) {
   return `+${e.gain} / ${e.perte === 0 ? '0' : `−${e.perte}`}`;
+}
+
+// ---------- Sons de la télé : seulement quand quelque chose change ----------
+// `resumeEvenements(vue)` résume ce qui compte pour les sons ; `sonsAJouer(avant,
+// apres)` compare deux résumés et dit quoi jouer ({ nom, delai en ms }). Un
+// état republié à l'identique (le téléphone publie souvent) ne rejoue rien.
+
+export function resumeEvenements(vue) {
+  const d = vue.derniereReponse;
+  const te = vue.pimente ? vue.pimTourEnCours : null;
+  return {
+    tour: vue.tour,
+    etape: vue.etape,
+    // Une réponse est identifiée par son tour et son joueur.
+    reponse: d && vue.etape === 'correction' ? `${vue.tour}:${d.joueurId}` : null,
+    correcte: d ? d.correcte : null,
+    surprise: vue.surprise,
+    carte: te && te.carteJouee ? `${vue.tour}:${te.joueur}:${te.carteJouee}` : null,
+    fin: vue.etape === 'terminee' || !!vue.pimTerminee,
+  };
+}
+
+export function sonsAJouer(avant, apres) {
+  if (!avant) return [{ nom: 'appui', delai: 0 }];
+  const sons = [];
+  const neuf = (a, b) => b !== a;
+  if (apres.fin) return avant.fin ? [] : [{ nom: 'victoire', delai: 0 }, { nom: 'confettis', delai: 400 }];
+  if (apres.reponse && neuf(avant.reponse, apres.reponse)) sons.push({ nom: apres.correcte ? 'juste' : 'faux', delai: 0 });
+  else if (neuf(avant.etape, apres.etape) || neuf(avant.tour, apres.tour)) {
+    if (apres.etape === 'choixNiveau') sons.push({ nom: 'roulette', delai: 0 });
+    else if (apres.etape === 'question') sons.push({ nom: 'tic', delai: 0 });
+    else if (apres.etape === 'tempsEcoule') sons.push({ nom: 'tempsEcoule', delai: 0 });
+  }
+  if (apres.surprise && !avant.surprise) sons.push({ nom: 'boing', delai: 200 });
+  if (apres.carte && neuf(avant.carte, apres.carte)) sons.push({ nom: 'pop', delai: 0 });
+  return sons;
 }
