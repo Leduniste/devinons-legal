@@ -22,11 +22,19 @@ let qr = null;
 let connait = null; // partie On se connaît
 
 // ---------- Son de la télé -------------------------------------------------
-// Les navigateurs bloquent l'audio tant qu'aucun geste utilisateur n'a eu
-// lieu. On charge donc tous les sons à l'avance, et on les joue au premier
-// clic sur « Activer le son ». Ensuite, chaque événement de la partie
-// déclenche le bon bruitage sur la télé.
-
+// Les navigateurs bloquent le son tant que personne n'a touché la page. Sur
+// une télé, on arrive presque toujours par le lien avec le code (QR code) :
+// l'ancien bouton, montré seulement sur l'écran de saisie du code, n'était
+// donc jamais visible, et la partie restait muette (correctif du 16/12).
+// Désormais le son est actif par défaut : dès l'ouverture, la page essaie
+// de le lancer seule (Chrome sur un ordinateur où le site a déjà joué du son,
+// beaucoup de navigateurs de télé, Firefox réglé pour l'autoriser…). Si le
+// navigateur refuse, et seulement alors, un bouton « Activer le son » flotte
+// en bas à droite sur tous les écrans, et n'importe quel geste l'active
+// (clic, toucher, touche de la télécommande ou du clavier).
+// Le son passe par Web Audio : une fois le contexte débloqué pendant le
+// geste, tous les sons suivants (même déclenchés par la partie) sont joués,
+// y compris sur Safari et les navigateurs de télé.
 const SONS = {
   juste: 'sons/juste.wav',
   faux: 'sons/faux.wav',
@@ -43,29 +51,92 @@ const SONS = {
   papier: 'sons/papier.wav',
 };
 
+const ContexteAudio = window.AudioContext || window.webkitAudioContext;
+let contexte = null; // Web Audio (si le navigateur le connaît)
+const tampons = {}; // nom -> AudioBuffer décodé
+const lecteurs = {}; // repli sans Web Audio : nom -> <audio>
 let audioActif = false;
-const lecteurs = {};
 
-function chargerSon(nom, chemin) {
-  const audio = new Audio(chemin);
-  audio.preload = 'auto';
-  lecteurs[nom] = audio;
+function decoder(donnees) {
+  // Ancien Safari : decodeAudioData à rappels, sans promesse.
+  return new Promise((ok, ko) => {
+    const p = contexte.decodeAudioData(donnees, ok, ko);
+    if (p && p.then) p.then(ok, ko);
+  });
 }
 
+async function chargerTampon(nom, chemin) {
+  try {
+    const reponse = await fetch(chemin);
+    tampons[nom] = await decoder(await reponse.arrayBuffer());
+  } catch (erreur) {
+    console.warn('son', nom, erreur);
+  }
+}
+
+// Appelé pendant un geste : c'est le seul moment où le navigateur accepte.
 function activerAudio() {
+  if (ContexteAudio) {
+    if (!contexte) {
+      contexte = new ContexteAudio();
+      for (const nom in SONS) chargerTampon(nom, SONS[nom]);
+    }
+    // Un son muet joué dans le geste débloque iOS / Safari.
+    const vide = contexte.createBuffer(1, 1, 22050);
+    const source = contexte.createBufferSource();
+    source.buffer = vide;
+    source.connect(contexte.destination);
+    source.start(0);
+    const reprise = contexte.state === 'running' ? Promise.resolve() : contexte.resume();
+    Promise.resolve(reprise).then(() => {
+      if (contexte.state === 'running') sonActive();
+    }).catch(() => { /* le prochain geste réessaiera */ });
+  } else if (!audioActif) {
+    for (const nom in SONS) {
+      const audio = new Audio(SONS[nom]);
+      audio.preload = 'auto';
+      lecteurs[nom] = audio;
+    }
+    // Lancer puis couper un son pendant le geste débloque l'élément.
+    const essai = lecteurs.appui;
+    essai.muted = true;
+    essai.play().then(() => { essai.pause(); essai.muted = false; sonActive(); })
+      .catch(() => { essai.muted = false; });
+  }
+}
+
+function sonActive(confirmer = true) {
   if (audioActif) return;
   audioActif = true;
-  const bouton = document.getElementById('tele-son-activer');
-  if (bouton) bouton.remove();
-  for (const nom in SONS) chargerSon(nom, SONS[nom]);
+  majBoutonSon();
+  if (!confirmer) return;
+  // Petit « clic » de confirmation : on entend tout de suite que ça marche.
+  const essai = () => jouerSon('appui');
+  if (tampons.appui || !contexte) essai();
+  else setTimeout(essai, 400);
 }
 
 function jouerSon(nom) {
   if (!audioActif) return;
+  if (contexte) {
+    if (contexte.state !== 'running') {
+      // Mis en veille (onglet caché, télé en veille…) : on retente, sinon
+      // le bouton revient.
+      contexte.resume().catch(() => {});
+      if (contexte.state !== 'running') { audioActif = false; majBoutonSon(); return; }
+    }
+    const tampon = tampons[nom];
+    if (!tampon) return;
+    const source = contexte.createBufferSource();
+    source.buffer = tampon;
+    source.connect(contexte.destination);
+    source.start(0);
+    return;
+  }
   const audio = lecteurs[nom];
   if (!audio) return;
   audio.currentTime = 0;
-  audio.play().catch(() => { /* silencieux si le navigateur bloque encore */ });
+  audio.play().catch(() => { audioActif = false; majBoutonSon(); });
 }
 
 // Joue une liste de { nom, delai }. Le son ne se joue qu'au changement : ce
@@ -80,18 +151,50 @@ function jouerSons(liste) {
 let resumeQuiz = null;
 let resumeConnaitPrecedent = null;
 
-function boutonActiverSon() {
-  const b = h('button', {
-    id: 'tele-son-activer',
-    class: 'bouton jaune',
-    onclick: () => activerAudio(),
-  }, '🔊 Activer le son de la télé');
-  return b;
+// Le bouton vit hors de #app (que chaque rendu remplace) : il reste visible
+// sur tous les écrans tant que le son n'est pas actif.
+const boutonSon = document.createElement('button');
+boutonSon.id = 'tele-son-activer';
+boutonSon.type = 'button';
+boutonSon.className = 'bouton jaune tele-son';
+boutonSon.textContent = '🔊 Activer le son';
+boutonSon.addEventListener('click', activerAudio);
+function majBoutonSon() {
+  if (audioActif) boutonSon.remove();
+  else if (!boutonSon.isConnected && !statique) document.body.append(boutonSon);
 }
+// Son par défaut : essai sans geste à l'ouverture. Le bouton n'apparaît que
+// si le navigateur bloque encore le son au bout d'un court instant.
+function essaiSansGeste() {
+  if (!ContexteAudio || statique) { majBoutonSon(); return; }
+  try {
+    contexte = new ContexteAudio();
+  } catch (erreur) {
+    majBoutonSon();
+    return;
+  }
+  for (const nom in SONS) chargerTampon(nom, SONS[nom]);
+  const verifier = () => {
+    if (contexte.state === 'running') sonActive(false);
+    else majBoutonSon();
+  };
+  // Si le son se débloque plus tard (geste ailleurs, réglage), on le prend.
+  contexte.addEventListener?.('statechange', () => { if (contexte.state === 'running') sonActive(false); });
+  if (contexte.state === 'running') return verifier();
+  // Chrome laisse resume() en attente sans jamais répondre quand il bloque :
+  // on regarde l'état au bout d'un instant, sans attendre la promesse.
+  try { contexte.resume().catch(() => {}); } catch (erreur) { /* ancien navigateur */ }
+  setTimeout(verifier, 300);
+}
+essaiSansGeste();
 
-// Premier clic n'importe où active aussi l'audio (navigateurs bloquent
-// l'autoplay tant qu'aucun geste utilisateur n'a eu lieu).
-document.addEventListener('click', () => activerAudio(), { once: true });
+// N'importe quel geste active aussi le son (télécommande : flèches, OK…).
+for (const type of ['pointerdown', 'touchend', 'keydown', 'click']) {
+  document.addEventListener(type, () => { if (!audioActif) activerAudio(); }, { capture: true, passive: true });
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && contexte && audioActif) contexte.resume().catch(() => {});
+});
 
 // ---------- Affichage -------------------------------------
 
@@ -152,8 +255,7 @@ function ecranCode(erreur) {
         if (lu) suivre(lu);
       },
     }, champ, h('button', { class: 'bouton jaune', type: 'submit' }, 'Afficher')),
-    erreur ? h('p', { class: 'erreur' }, erreur) : null,
-    boutonActiverSon()));
+    erreur ? h('p', { class: 'erreur' }, erreur) : null));
   champ.focus();
 }
 

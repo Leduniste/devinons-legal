@@ -189,3 +189,18 @@ body.tele .bulle { font-size: calc(2 * var(--u)); max-width: calc(45 * var(--u))
 .tele-pim-joueur .cartes { font-size: calc(2.6 * var(--u)); line-height: 1; letter-spacing: calc(.2 * var(--u)); white-space: nowrap; }
 .tele-pim-joueur .bouclier { font-size: calc(2 * var(--u)); }
 .tele-pim-joueur .vide { opacity: .45; font-size: calc(1.8 * var(--u)); }
+
+/* Bouton « Activer le son » : flotte sur tous les écrans tant que le son est
+   coupé par le navigateur (disparaît au premier geste). */
+.tele-son {
+  position: fixed;
+  right: 2vmin;
+  bottom: 2vmin;
+  width: auto;
+  max-width: calc(100vw - 4vmin);
+  z-index: 50;
+  font-size: clamp(16px, 2.4vmin, 28px);
+  animation: tele-son-pulse 2s ease-in-out infinite;
+}
+@keyframes tele-son-pulse { 50% { transform: scale(1.06); } }
+@media (prefers-reduced-motion: reduce) { .tele-son { animation: none; } }
