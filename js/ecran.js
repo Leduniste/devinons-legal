@@ -270,10 +270,11 @@ function ecranTour() {
       avatar(j, true),
       h('h1', null, j.nom),
       h('p', null, libellePoints(vue.scorePour(j.id))),
-      // Dé qui roule pendant que le joueur choisit son niveau (comme sur le téléphone)
+      // Le joueur choisit son niveau sur son téléphone. Pas de dé ici (16/12) :
+      // la télé ne sait pas quand il roule (seul le niveau surprise choisi
+      // arrive, avec la question : voir le badge SURPRISE).
       h('div', { class: 'tele-de-roule' },
-        h('span', { class: 'tele-de', style: { animation: 'tele-rotation 0.4s linear infinite' } }, '🎲'),
-        h('span', null, 'Le dé roule…'))),
+        h('span', null, 'Choisit son niveau…'))),
     vue.joueurs.length > 1 && !vue.pimente ? h('div', { class: 'tele-cote' }, lignesClassement(vue.classement)) : null,
   ];
 }
@@ -295,7 +296,7 @@ function ecranQuestion() {
       avatar(j),
       h('span', { class: 'nom' }, j.nom),
       vue.niveau ? h('span', { class: 'tele-niveau', style: { background: vue.niveau.couleur, color: texteSur(vue.niveau.couleur) } }, vue.niveau.libelle) : null,
-      vue.surprise ? h('span', { class: 'tele-niveau surprise', style: { background: 'var(--jaune)', color: 'var(--encre)' } }, h('span', { style: { marginRight: 'calc(0.6 * var(--u))', display: 'inline-block', animation: 'tele-rotation 0.4s linear infinite' } }, '🎲'), 'SURPRISE') : null,
+      vue.surprise ? h('span', { class: 'tele-niveau surprise', style: { background: 'var(--jaune)', color: 'var(--encre)' } }, h('span', { style: { marginRight: 'calc(0.6 * var(--u))', display: 'inline-block', animation: 'tele-rotation 0.4s linear 4' } }, '🎲'), 'SURPRISE') : null,
       vue.rallonge ? h('span', { class: 'tele-niveau', style: { background: 'var(--jaune)' } }, 'Temps bonus') : null),
     chrono,
     vue.appel ? h('div', { class: 'carte jaune droite tele-appel' }, '📞 Appel à la famille : chrono arrêté !') : null,
