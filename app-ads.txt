@@ -1,1 +1,3 @@
 google.com, pub-3999166857421873, DIRECT, f08c47fec0942fa0
+vungle.com, 6b269b221d456b513cf12dc5, DIRECT, c107d686becd2d77
+liftoff.ai, 6b269b221d456b513cf12dc5, DIRECT, c107d686becd2d77
