@@ -17,7 +17,7 @@ import {
   codeDepuis, dureeAffichee, ecouleA, enjeu, formatPoints, libellePoints, lirePartie, texteSur, verdict,
 } from './etat.js';
 import {
-  AIDE_CONNAIT, AIDE_TOUR_A_TOUR, aide, avatar, garderEcranAllume, h, installerBoutonAide, lignesClassement as classementDe, logo, podium,
+  AIDE_CONNAIT, AIDE_TOUR_A_TOUR, aide, avatar, garderEcranAllume, h, installerBoutonAide, lignesClassement as classementDe, logo, podium, poser,
 } from './dessin.js';
 import { estConnait } from './connait.js';
 import { inviteConnait } from './invite_connait.js';
@@ -45,7 +45,7 @@ const VERSION = 'web-3'; // sait dire « Vu » (protocole 3)
 
 // --- Petits outils -------------------------------------------------------
 
-const afficher = (...noeuds) => app.replaceChildren(...noeuds.flat(Infinity).filter((n) => n !== null && n !== undefined && n !== false));
+const afficher = (...noeuds) => poser(app, ...noeuds);
 
 function memoire(cle, valeur) {
   try {
@@ -420,7 +420,10 @@ function majChrono(el) {
   const ecoule = figeCorrection ? Math.min(duree, vue.derniereReponse?.tempsMs ?? duree) : ecouleA(vue, recuA, performance.now());
   const reste = Math.max(0, duree - ecoule);
   el.querySelector('.reste').style.transform = `scaleX(${reste / duree})`;
-  el.querySelector('.secondes').textContent = `${Math.ceil(reste / 1000)} s`;
+  // Appelé à chaque image : le texte ne change qu'une fois par seconde.
+  const secondes = el.querySelector('.secondes');
+  const texte = `${Math.ceil(reste / 1000)} s`;
+  if (secondes.textContent !== texte) secondes.textContent = texte;
 }
 
 function boucleChrono() {

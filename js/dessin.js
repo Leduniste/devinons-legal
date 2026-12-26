@@ -19,6 +19,22 @@ export function h(tag, attrs, ...enfants) {
   return el;
 }
 
+// Affiche [noeuds] dans [cadre] en gardant à l'écran ceux qui n'ont pas
+// changé : redessiner toute la page à chaque nouvelle faisait peiner les
+// iPhone. Deux blocs identiques à l'œil doivent donc réagir pareil au
+// toucher ; sinon, les distinguer par un attribut data-.
+export function poser(cadre, ...noeuds) {
+  const voulus = noeuds.flat(Infinity).filter((n) => n !== null && n !== undefined && n !== false)
+    .map((n) => (n instanceof Node ? n : document.createTextNode(String(n))));
+  const presents = [...cadre.childNodes];
+  voulus.forEach((n, i) => {
+    const ancien = presents[i];
+    if (!ancien) cadre.append(n);
+    else if (!ancien.isEqualNode(n)) ancien.replaceWith(n);
+  });
+  presents.slice(voulus.length).forEach((n) => n.remove());
+}
+
 // Pastille du joueur : sa couleur, son initiale, son accessoire.
 export function avatar(joueur, grand = false) {
   const fond = couleurAvatar(joueur.couleur);

@@ -159,7 +159,8 @@ export function inviteConnait({ afficher, envoyer, uid, code, memoire, ecranMess
       h('div', { class: 'espace', style: { height: '12px' } }),
       h('div', { class: 'carte' }, h('div', { class: 'enonce' }, q.secret)),
       h('div', { class: 'espace' }),
-      h('div', { class: 'pile', 'data-choix': '' }, choix),
+      // Même liste de joueurs d'un secret à l'autre : le numéro les distingue.
+      h('div', { class: 'pile', 'data-choix': '', 'data-question': reste[0] }, choix),
       h('p', { class: 'centre petit', style: { marginTop: '16px' } }, '🤫 Personne ne verra ta réponse avant la révélation.'),
     ];
   }
